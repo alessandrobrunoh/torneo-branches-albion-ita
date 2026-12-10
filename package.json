@@ -13,6 +13,7 @@
     "test": "node --test",
     "db:init": "node --env-file-if-exists=.env.local scripts/init-db.mjs",
     "auth:admin": "node --env-file-if-exists=.env.local scripts/auth-admin.mjs",
+    "db:seed-demo": "node --env-file-if-exists=.env.local scripts/seed-demo.mjs",
     "extract:design": "node scripts/extract-design.mjs",
     "sync:weapons": "node scripts/sync-weapons.mjs"
   },
@@ -23,6 +24,7 @@
     "@libsql/kysely-libsql": "^0.4.1",
     "better-auth": "^1.7.30",
     "kysely": "^0.29.9",
+    "lucide-react": "^1.89.0",
     "next": "^16.5.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"

@@ -13,6 +13,16 @@ npm run dev -- --hostname 127.0.0.1
 
 Usa Node.js 22 e apri `http://127.0.0.1:3000`. Il database è `.data/crown-league.db`; non serve un servizio esterno. Il comando `db:init` applica lo schema e, se necessario, genera il segreto di sessione in `.env.local` (ignorato da Git). Il comando `auth:admin` chiede una password di almeno 12 caratteri senza mostrarla. Lascia vuote le variabili Turso per usare il file locale. Se usi una porta o un hostname diverso, imposta `BETTER_AUTH_URL` con l'origine esatta.
 
+Per vedere le schermate piene come nelle tavole del design, usa un database demo separato con le cinque gilde e il calendario delle tavole. Il seed funziona solo su file SQLite e su un database senza squadre:
+
+```sh
+export TURSO_DATABASE_URL=file:.data/demo.db
+npm run db:init && npm run db:seed-demo
+npm run dev -- --hostname 127.0.0.1
+```
+
+La pagina `/kit` mostra i componenti dell'interfaccia (pulsanti, marchi, card partita, campi, select, dialog) come nella tavola Components del file Pencil.
+
 ## Deploy su Vercel
 
 1. Crea un database **Turso libSQL** dedicato. Importa il repository in Vercel con preset **Next.js**, root `.` e Node.js 22.

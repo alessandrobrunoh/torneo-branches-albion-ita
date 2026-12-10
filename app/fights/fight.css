@@ -1,0 +1,241 @@
+/* Fight page (/fights/[id]): Pencil boards Fight – Summary, Kills, Players & builds, Organizer. */
+.fight-page { gap: 28px; }
+
+/* Crumb row */
+.fight-crumb { display: flex; align-items: center; gap: 16px; min-height: 44px; }
+.fight-back { display: inline-flex; align-items: center; gap: 8px; font-size: 16px; color: var(--text-2); }
+.fight-back:hover { color: var(--text); }
+.fight-actions { display: flex; align-items: center; gap: 16px; }
+.fight-actions > .btn { height: 44px; }
+
+/* Hero */
+.fight-hero { display: flex; align-items: center; gap: 40px; }
+.fight-hero-side { flex: 1; min-width: 0; display: flex; align-items: center; gap: 20px; }
+.fight-hero-side.is-away { flex-direction: row-reverse; }
+.fight-hero-text { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.fight-hero-side.is-away .fight-hero-text { align-items: flex-end; text-align: right; }
+.fight-hero-name { font: 600 40px/normal var(--font-display), sans-serif; color: var(--text); overflow-wrap: anywhere; }
+.fight-hero-side.is-dim .fight-hero-name { color: var(--text-2); }
+.fight-hero-result { font-size: 16px; color: var(--text-3); }
+.fight-hero-result.is-winner { color: var(--gold); }
+.fight-hero-score { flex: none; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.fight-score-line { display: flex; align-items: center; gap: 20px; }
+.fight-score-value { font: 700 88px/88px var(--font-display), sans-serif; color: var(--text-2); }
+.fight-score-value.is-lead { color: var(--text); }
+.fight-score-value.is-empty { color: var(--text-3); }
+.fight-score-dash { font: 700 48px/normal var(--font-display), sans-serif; color: var(--text-3); }
+.fight-score-note { font-size: 15px; color: var(--text-3); text-align: center; }
+
+/* View row: tabs + board picker */
+.fight-views { align-items: center; }
+.fight-tablist { display: flex; align-items: stretch; gap: 32px; height: 100%; }
+.fight-boards { flex: none; }
+
+.fight-alert {
+  padding: 14px 18px; border-radius: 8px; font-size: 15px; color: var(--text-2);
+  background: var(--surface-2); outline: 1px solid var(--line-strong); outline-offset: -.5px;
+}
+
+/* Panels */
+.fight-panel { display: flex; flex-direction: column; padding: 28px 32px; min-width: 0; }
+.fight-panel-title { font: 600 26px/normal var(--font-display), sans-serif; color: var(--text); }
+.fight-panel-head { display: flex; align-items: center; gap: 28px; }
+.fight-panel-count { font-size: 15px; color: var(--text-3); }
+.fight-panel-empty { padding: 24px 0; color: var(--text-3); font-size: 15px; border-top: 1px solid var(--line); }
+.fight-foot-note { font-size: 14px; color: var(--text-3); }
+
+/* Summary */
+.fight-summary { flex: 1; display: flex; gap: 28px; min-width: 0; }
+.fight-summary-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 28px; }
+
+.fight-timeline { flex: 1; gap: 16px; min-height: 388px; }
+.fight-legend { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: var(--text-2); white-space: nowrap; }
+.fight-swatch { width: 12px; height: 12px; border-radius: 3px; flex: none; }
+.fight-chart { flex: 1; display: flex; gap: 20px; min-height: 0; }
+.fight-chart-break { flex: none; width: 1px; background: var(--line); }
+.fight-chart-board { flex: 1 1 0; min-width: 200px; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.fight-bars { flex: 1; min-height: 200px; display: flex; gap: 4px; }
+.fight-bin { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
+.fight-bin-up, .fight-bin-down { flex: 1 1 0; display: flex; flex-direction: column; }
+.fight-bin-up { justify-content: flex-end; }
+.fight-axis { flex: none; height: 1px; background: var(--line-strong); }
+.fight-bar { display: block; width: 100%; }
+.fight-bar.is-up { border-radius: 2px 2px 0 0; }
+.fight-bar.is-down { border-radius: 0 0 2px 2px; }
+.fight-chart-axis { display: flex; align-items: center; gap: 12px; }
+.fight-chart-time { flex: none; font-size: 14px; color: var(--text-3); }
+.fight-chart-mid {
+  flex: 1; min-width: 0; display: flex; align-items: center; justify-content: center; gap: 10px;
+  font-size: 15px; color: var(--text-2); white-space: nowrap; overflow: hidden;
+}
+.fight-chart-mid b { font-weight: 600; color: var(--text); }
+.fight-chart-mid span { overflow: hidden; text-overflow: ellipsis; }
+
+.fight-mvps { gap: 18px; }
+.fight-mvp-row { display: flex; gap: 40px; }
+.fight-mvp { flex: 1 1 0; min-width: 0; display: flex; align-items: center; gap: 16px; }
+.fight-mvp-text { min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.fight-mvp-category { display: flex; align-items: center; gap: 6px; font-size: 14px; color: var(--text-3); white-space: nowrap; }
+.fight-mvp-category.is-crown { color: var(--gold); font-weight: 700; }
+.fight-mvp-name { display: flex; align-items: center; gap: 8px; min-width: 0; font-size: 18px; font-weight: 600; color: var(--text); }
+.fight-mvp-name span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fight-mvp-value { font: 700 22px/normal var(--font-display), sans-serif; color: var(--text-2); white-space: nowrap; }
+.fight-mvp-value.is-lead { color: var(--text); }
+.fight-mvp-sub { font-size: 14px; color: var(--text-3); white-space: nowrap; }
+
+.fight-h2h { flex: none; width: 560px; }
+.fight-h2h-head { display: flex; align-items: center; gap: 10px; padding-bottom: 16px; }
+.fight-h2h-vs { font-size: 14px; color: var(--text-3); }
+.fight-h2h-row {
+  flex: 1; min-height: 84px; display: flex; flex-direction: column; justify-content: center; gap: 10px;
+  border-top: 1px solid var(--line);
+}
+.fight-h2h-values { display: flex; align-items: center; }
+.fight-h2h-values strong { font: 700 24px/normal var(--font-display), sans-serif; color: var(--text-2); }
+.fight-h2h-values strong.is-lead { color: var(--text); }
+.fight-h2h-values span { flex: 1; text-align: center; font-size: 15px; color: var(--text-2); }
+.fight-h2h-bar { display: flex; gap: 3px; height: 6px; }
+.fight-h2h-bar span { height: 6px; border-radius: 3px; background: var(--surface-3); }
+.fight-h2h-bar span:last-child { flex: 1; }
+
+/* Kills */
+.fight-kills { flex: 1; display: flex; gap: 28px; min-width: 0; }
+.fight-feed { flex: 1; }
+.fight-feed-head { display: flex; align-items: center; gap: 16px; padding-bottom: 16px; flex-wrap: wrap; }
+.fight-filter { background: var(--bg); }
+.fight-filter a { height: 36px; }
+
+.fight-table-wrap { min-width: 0; }
+.fight-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.fight-table th, .fight-table td { padding: 0 16px 0 0; text-align: left; vertical-align: middle; font-weight: 400; }
+.fight-table th:last-child, .fight-table td:last-child { padding-right: 0; }
+.fight-table thead th { height: 36px; font-size: 14px; color: var(--text-3); white-space: nowrap; }
+.fight-table tbody tr { border-top: 1px solid var(--line); }
+.fight-table .is-num { text-align: right; }
+.fight-table-empty { height: 72px; color: var(--text-3); font-size: 15px; }
+.fight-col-time { width: 136px; }
+.fight-col-icon { width: 48px; }
+.fight-col-fame { width: 116px; }
+.fight-col-ip { width: 110px; }
+.fight-feed-table tbody tr { height: 50px; }
+.fight-feed-time { font-size: 16px; color: var(--text-2); font-variant-numeric: tabular-nums; }
+.fight-feed-icon { color: var(--text-3); }
+.fight-feed-icon svg { display: block; }
+.fight-feed-player { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.fight-feed-text { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.fight-feed-name { display: flex; align-items: center; gap: 8px; min-width: 0; font-size: 17px; font-weight: 600; color: var(--text); }
+.fight-feed-name span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fight-feed-name .is-victim { color: var(--text-2); }
+.fight-feed-weapon { font-size: 14px; color: var(--text-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fight-feed-fame { font: 700 20px/normal var(--font-display), sans-serif; color: var(--text); }
+.fight-feed-ip { font-size: 16px; color: var(--text-2); }
+.fight-feed-foot { display: flex; align-items: center; gap: 16px; padding-top: 16px; border-top: 1px solid var(--line); margin-top: auto; }
+.fight-more { height: 40px; }
+
+.fight-weapons { flex: none; width: 520px; }
+.fight-weapons-head { display: flex; flex-direction: column; gap: 4px; padding-bottom: 16px; }
+.fight-weapon-list { flex: 1; display: flex; flex-direction: column; margin: 0; padding: 0; list-style: none; }
+.fight-weapon { flex: 1; min-height: 69px; display: flex; align-items: center; gap: 16px; border-top: 1px solid var(--line); }
+.fight-weapon-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.fight-weapon-line { display: flex; align-items: center; gap: 8px; }
+.fight-weapon-name { flex: 1; min-width: 0; font-size: 17px; font-weight: 600; color: var(--text); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fight-weapon-kills { font: 700 22px/normal var(--font-display), sans-serif; color: var(--text); }
+.fight-weapon-track { display: block; height: 4px; border-radius: 2px; background: var(--surface-3); }
+.fight-weapon-track span { display: block; height: 4px; border-radius: 2px; }
+
+/* Players & builds */
+.fight-rosters { flex: 1; display: flex; gap: 28px; min-width: 0; }
+.fight-roster { flex: 1 1 0; gap: 16px; }
+.fight-roster-head { display: flex; align-items: center; gap: 14px; }
+.fight-comp { display: flex; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.fight-role {
+  flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 10px; padding: 12px 14px;
+  border-radius: 8px; background: var(--surface-2);
+}
+.fight-role-line { display: flex; align-items: center; }
+.fight-role-line span { flex: 1; font-size: 14px; color: var(--text-2); }
+.fight-role-line strong { font: 700 22px/normal var(--font-display), sans-serif; color: var(--text); }
+.fight-role-weapons { display: flex; gap: 4px; min-height: 30px; }
+.fight-roster-table thead th { height: auto; padding-top: 8px; padding-bottom: 8px; }
+.fight-roster-table tbody tr { height: 54px; }
+.fight-col-build { width: 286px; }
+.fight-col-stat { width: 72px; }
+.fight-col-big { width: 88px; }
+.fight-roster-player { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.fight-roster-name { font-size: 17px; font-weight: 600; color: var(--text); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fight-mvp-tag {
+  flex: none; display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 4px;
+  background: var(--gold-soft); color: var(--gold); font-size: 13px; font-weight: 700; white-space: nowrap;
+}
+.fight-build { display: flex; gap: 6px; }
+.fight-build .item-slot:has(.item-empty) { opacity: .5; }
+.fight-stat { font: 700 20px/normal var(--font-display), sans-serif; color: var(--text-2); }
+.fight-stat.is-strong { color: var(--text); }
+.fight-stat.is-empty { color: var(--text-3); }
+.fight-roster-foot { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; margin-top: auto; }
+.fight-roster-foot .link-gold { white-space: nowrap; }
+
+/* Add board dialog */
+.fight-preview-live { display: contents; }
+.fight-preview-live strong { white-space: nowrap; }
+.fight-dialog-row { display: flex; gap: 16px; }
+.fight-dialog-match { flex: 2 1 0; }
+.fight-dialog-region { flex: 1 1 0; }
+
+/* Narrower screens */
+@media (max-width: 1700px) {
+  .fight-rosters { flex-direction: column; }
+}
+@media (max-width: 1400px) {
+  .fight-h2h { width: 460px; }
+  .fight-weapons { width: 420px; }
+  .fight-mvp-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 40px; }
+}
+@media (max-width: 1100px) {
+  .fight-summary, .fight-kills { flex-direction: column; }
+  .fight-h2h, .fight-weapons { width: auto; }
+  .fight-views { flex-wrap: wrap; height: auto; border-bottom: 0; row-gap: 16px; }
+  .fight-tablist { width: 100%; height: 56px; border-bottom: 1px solid var(--line); overflow-x: auto; scrollbar-width: none; }
+  .fight-views > .header-spacer { display: none; }
+  .fight-boards { max-width: 100%; overflow-x: auto; scrollbar-width: none; align-self: flex-start; }
+  .fight-table-wrap { overflow-x: auto; }
+  .fight-feed-table { min-width: 860px; }
+  .fight-roster-table { min-width: 720px; }
+}
+@media (max-width: 900px) {
+  .fight-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px 16px; }
+  .fight-hero-score { grid-column: 1 / -1; grid-row: 1; }
+  .fight-hero-side { gap: 14px; }
+  .fight-hero-side .guild-mark { --mark-size: 48px !important; --mark-radius: 10px !important; --mark-font: 27px !important; }
+  .fight-hero-name { font-size: 28px; }
+  .fight-comp { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }
+}
+@media (max-width: 640px) {
+  .fight-crumb { flex-wrap: wrap; }
+  .fight-crumb > .header-spacer { display: none; }
+  .fight-actions { width: 100%; flex-wrap: wrap; gap: 12px; }
+  .fight-actions > .btn { flex: 1 1 auto; }
+  .fight-hero-side { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .fight-hero-side.is-away { flex-direction: column; align-items: flex-end; }
+  .fight-hero-name { font-size: 24px; }
+  .fight-hero-result { font-size: 14px; }
+  .fight-score-value { font-size: 64px; line-height: 64px; }
+  .fight-score-dash { font-size: 36px; }
+  .fight-score-line { gap: 14px; }
+  .fight-panel { padding: 20px; }
+  .fight-panel-head { flex-wrap: wrap; gap: 8px 16px; }
+  .fight-panel-head .header-spacer { flex-basis: 100%; height: 0; }
+  .fight-chart { flex-direction: column; gap: 16px; }
+  .fight-chart-break { width: auto; height: 1px; }
+  .fight-chart-board { flex-grow: 1 !important; }
+  .fight-bars { min-height: 160px; gap: 2px; }
+  .fight-chart-mid { flex-wrap: wrap; white-space: normal; text-align: center; gap: 2px 8px; }
+  .fight-mvp-row { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .fight-h2h-row { min-height: 72px; }
+  .fight-feed-head > .header-spacer { display: none; }
+  .fight-filter { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+  .fight-feed-foot { flex-wrap: wrap; }
+  .fight-weapon-name { font-size: 16px; }
+  .fight-dialog-row { flex-direction: column; }
+  .fight-preview-live .stat-preview { gap: 24px; }
+}

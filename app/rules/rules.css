@@ -1,0 +1,79 @@
+/* Regolamento: tavola "Rules" (ihafl). */
+.rules-row { flex: 1; display: flex; gap: 72px; min-height: 0; }
+
+.rules-list { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.rules-item { flex: 1; display: flex; align-items: center; gap: 32px; padding: 20px 0; border-top: 1px solid var(--line); }
+.rules-item:first-child { border-top: 0; }
+.rules-item-title { flex: none; width: 240px; font: 600 26px/normal var(--font-display), sans-serif; }
+.rules-item-body { flex: 0 1 660px; min-width: 0; font-size: 18px; line-height: 27px; color: var(--text-2); }
+
+.rules-panel { flex: none; width: 640px; display: flex; flex-direction: column; gap: 20px; padding: 32px 36px; }
+.rules-panel-head { display: flex; flex-direction: column; gap: 4px; }
+.rules-panel-title { font: 600 26px/normal var(--font-display), sans-serif; }
+.rules-panel-note { font-size: 15px; color: var(--text-3); }
+
+.rules-matrix { flex: 1; min-height: 0; }
+.rules-table {
+  width: calc(100% + 12px); height: calc(100% + 12px); margin: -6px; table-layout: fixed;
+  border-collapse: separate; border-spacing: 6px;
+}
+.rules-table .rules-head { height: 44px; }
+.rules-head th { padding: 0; vertical-align: middle; }
+.rules-head .guild-mark { margin: 0 auto; }
+.rules-col-label { width: 120px; }
+.rules-corner { padding: 0; }
+.rules-row-label { padding: 0; text-align: left; font-weight: 600; }
+.rules-row-label, .rules-row-label > * { vertical-align: middle; }
+.rules-row-label { white-space: nowrap; }
+.rules-row-label .guild-mark { display: inline-grid; margin-right: 10px; }
+.rules-row-name { font-size: 16px; font-weight: 600; color: var(--text); }
+
+.rules-cell {
+  position: relative; padding: 0; text-align: center; vertical-align: middle; border-radius: 6px;
+  outline: 1px solid transparent; outline-offset: -.5px;
+  font: 700 20px/normal var(--font-display), sans-serif; color: var(--text-3);
+  transition: background .15s, outline-color .15s;
+}
+.rules-cell a { color: inherit; }
+.rules-cell a::after { content: ""; position: absolute; inset: 0; border-radius: 6px; }
+.rules-cell a:focus-visible { outline: 0; }
+.rules-cell a:focus-visible::after { outline: 2px solid var(--gold); outline-offset: 2px; }
+.rules-cell.is-played { outline-color: var(--line-strong); }
+.rules-cell.is-played:hover { background: var(--surface-2); color: var(--text-2); }
+.rules-cell.is-current { background: var(--gold-soft); outline-color: var(--gold); color: var(--gold); }
+.rules-cell.is-current:hover { background: #F0A43A33; }
+.rules-cell.is-upcoming { background: var(--surface-2); color: var(--text); }
+.rules-cell.is-upcoming:hover { background: var(--surface-3); }
+.rules-cell.is-none { color: var(--text-3); font-family: var(--font-body), sans-serif; font-weight: 400; font-size: 16px; }
+
+.rules-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; margin: 0; padding: 0; list-style: none; }
+.rules-legend li { display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--text-2); }
+.rules-swatch { width: 16px; height: 16px; border-radius: 4px; outline: 1px solid transparent; outline-offset: -.5px; }
+.rules-swatch.is-played { outline-color: var(--line-strong); }
+.rules-swatch.is-current { background: var(--gold-soft); outline-color: var(--gold); }
+.rules-swatch.is-upcoming { background: var(--surface-2); }
+
+@media (max-width: 1400px) {
+  .rules-row { gap: 48px; }
+  .rules-panel { width: 560px; }
+  .rules-item-title { width: 200px; }
+}
+@media (max-width: 1200px) {
+  .rules-row { flex-direction: column; }
+  .rules-panel { width: 100%; max-width: 640px; }
+  .rules-table tr:not(.rules-head) { height: 72px; }
+}
+@media (max-width: 640px) {
+  .rules-row { gap: 28px; }
+  .rules-item { flex-direction: column; align-items: flex-start; gap: 8px; padding: 22px 0; }
+  .rules-item:first-child { padding-top: 0; }
+  .rules-item-title { width: auto; font-size: 24px; }
+  .rules-item-body { flex: none; font-size: 16px; line-height: 24px; }
+  .rules-panel { padding: 24px 20px; }
+  .rules-col-label { width: 36px; }
+  .rules-row-name { display: none; }
+  .rules-row-label .guild-mark { margin-right: 0; }
+  .rules-table { border-spacing: 4px; width: calc(100% + 8px); margin: -4px; }
+  .rules-table tr:not(.rules-head) { height: 52px; }
+  .rules-cell { font-size: 17px; }
+}

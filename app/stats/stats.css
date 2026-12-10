@@ -1,0 +1,76 @@
+/* Stats board (G54QbR). Numbers from the Pencil outline. */
+.st-page-head .st-scope { align-self: flex-end; }
+.st-columns { flex: 1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) 500px; gap: 28px; }
+.st-side { display: flex; flex-direction: column; gap: 28px; min-width: 0; }
+.st-panel { display: flex; flex-direction: column; padding: 28px 32px; }
+.st-records { flex: 1; }
+
+.st-head { display: flex; flex-direction: column; gap: 4px; padding-bottom: 12px; }
+.st-title-row { display: flex; align-items: center; gap: 8px; }
+.st-crown { flex: none; color: var(--gold); }
+.st-title { font: 600 26px/normal var(--font-display), sans-serif; }
+.st-note { font-size: 15px; line-height: 21px; color: var(--text-3); }
+.st-empty { padding-top: 20px; border-top: 1px solid var(--line); font-size: 15px; line-height: 21px; color: var(--text-3); }
+
+.st-list { display: flex; flex-direction: column; margin: 0; padding: 0; list-style: none; }
+.st-row { display: flex; align-items: center; border-top: 1px solid var(--line); min-width: 0; }
+
+/* MVP leaders */
+.st-leader { gap: 14px; min-height: 78.5px; }
+.st-rank { flex: none; width: 22px; font: 700 20px/normal var(--font-display), sans-serif; color: var(--text-3); }
+.st-rank.is-first { color: var(--gold); }
+.st-leader-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.st-leader-name { display: flex; align-items: center; gap: 8px; min-width: 0; font-size: 17px; font-weight: 600; }
+.st-leader-name > span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.st-mvps { font-size: 14px; color: var(--text-3); }
+.st-mvps.is-mvp { color: var(--gold); }
+.st-value { flex: none; display: flex; flex-direction: column; align-items: flex-end; }
+.st-value strong { font: 700 24px/normal var(--font-display), sans-serif; }
+.st-value span { font-size: 13px; color: var(--text-3); }
+
+/* Most played weapons */
+.st-weapon { gap: 16px; min-height: 81px; }
+.st-weapon-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.st-weapon-line { display: flex; align-items: center; gap: 12px; }
+.st-weapon-name { flex: 1; min-width: 0; font-size: 17px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.st-picks { font: 700 22px/normal var(--font-display), sans-serif; }
+.st-track { height: 4px; border-radius: 2px; background: var(--surface-3); }
+.st-bar { height: 100%; border-radius: 2px; background: var(--gold); }
+
+/* Guild totals */
+.st-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.st-table th, .st-table td { padding: 0 0 0 12px; text-align: right; }
+.st-table th:first-child { padding-left: 0; text-align: left; }
+.st-table thead th { height: 32px; font-size: 14px; font-weight: 400; color: var(--text-3); }
+.st-table thead th:nth-child(2), .st-table thead th:nth-child(3) { width: 76px; }
+.st-table thead th:nth-child(4) { width: 84px; }
+.st-table tbody tr { height: 47.5px; border-top: 1px solid var(--line); }
+.st-table tbody th { font-weight: 400; }
+.st-table .guild-name { font-size: 16px; }
+.st-table td { font: 700 20px/normal var(--font-display), sans-serif; color: var(--text-2); }
+.st-table td.is-strong { color: var(--text); }
+
+/* Season records */
+.st-records .st-list { flex: 1; }
+.st-record { flex: 1; gap: 16px; min-height: 72px; }
+.st-record-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.st-record-label { font-size: 16px; font-weight: 600; }
+.st-record-detail { font-size: 14px; color: var(--text-3); }
+.st-record-value { flex: none; font: 700 24px/normal var(--font-display), sans-serif; color: var(--gold); }
+.st-record-value.is-empty { color: var(--text-3); }
+
+@media (max-width: 1400px) {
+  .st-columns { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 1100px) {
+  .st-page-head { flex-direction: column; align-items: stretch; }
+  .st-page-head .st-scope { align-self: flex-start; max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+}
+@media (max-width: 760px) {
+  .st-columns { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 640px) {
+  .st-columns, .st-side { gap: 20px; }
+  .st-panel { padding: 24px 20px; }
+  .st-leader { gap: 12px; }
+}

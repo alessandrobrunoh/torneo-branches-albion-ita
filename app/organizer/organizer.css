@@ -1,0 +1,67 @@
+/* Organizzazione: pannelli e tabelle come la classifica della Panoramica. */
+.org-actions { flex: none; display: flex; align-items: center; gap: 12px; }
+.org-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+.org-grid { display: flex; align-items: flex-start; gap: 36px; }
+.org-panel { display: flex; flex-direction: column; padding: 24px 28px; }
+.org-matches { flex: 1; }
+.org-teams { flex: none; width: 620px; }
+.org-panel-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-bottom: 12px; }
+.org-note { font-size: 14px; color: var(--text-3); white-space: nowrap; }
+.org-empty { padding: 12px 0 4px; color: var(--text-2); }
+
+.org-table { width: 100%; border-collapse: collapse; }
+.org-table th {
+  height: 32px; padding: 0 12px 0 0; text-align: left; vertical-align: middle;
+  font-size: 14px; font-weight: 400; color: var(--text-3); white-space: nowrap;
+}
+.org-table td {
+  height: 44px; padding: 0 12px 0 0; vertical-align: middle; border-top: 1px solid var(--line);
+  font-size: 17px; color: var(--text-2);
+}
+.org-table th:last-child, .org-table td:last-child { padding-right: 0; }
+.org-table .guild { max-width: 100%; }
+
+.org-matches tbody tr { position: relative; transition: background .15s; }
+.org-matches tbody tr:hover { background: var(--surface-2); }
+.org-col-round { width: 64px; }
+.org-round { font: 700 20px/normal var(--font-display), sans-serif; color: var(--text-3); }
+.org-fight { display: inline-flex; align-items: center; gap: 14px; min-width: 0; }
+.org-fight::after { content: ""; position: absolute; inset: 0; }
+.org-fight:focus-visible { outline: 0; }
+.org-fight:focus-visible::after { outline: 2px solid var(--gold); outline-offset: -2px; border-radius: 6px; }
+.org-vs { font-size: 14px; color: var(--text-3); }
+.org-col-date { width: 150px; white-space: nowrap; }
+.org-col-state { width: 190px; }
+.org-col-go { width: 28px; color: var(--text-3); text-align: right; }
+.org-col-go svg { display: inline-block; vertical-align: middle; }
+.org-state { font-size: 15px; color: var(--text-3); white-space: nowrap; }
+.org-state.is-pending { color: var(--gold); font-weight: 600; }
+.org-state.is-alert { color: var(--live); font-weight: 600; }
+
+.org-captain { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 200px; }
+.org-col-num { width: 72px; text-align: right !important; }
+.org-teams td.org-col-num { font: 700 24px/normal var(--font-display), sans-serif; color: var(--text); }
+
+@media (max-width: 1400px) {
+  .org-grid { flex-direction: column; align-items: stretch; }
+  .org-teams { width: 100%; }
+}
+@media (max-width: 900px) {
+  .org-col-date { display: none; }
+}
+@media (max-width: 640px) {
+  .org-actions { flex-wrap: wrap; }
+  .org-actions .btn { flex: 1; }
+  .org-pair { grid-template-columns: 1fr; gap: 22px; }
+  .org-panel { padding: 20px; }
+  .org-col-round { width: 40px; }
+  .org-col-state { width: auto; }
+  .org-col-go { display: none; }
+  .org-matches td { padding-top: 10px; padding-bottom: 10px; }
+  .org-fight { flex-direction: column; align-items: flex-start; gap: 6px; }
+  .org-vs { display: none; }
+  .org-state { font-size: 14px; }
+  .org-captain { max-width: 110px; font-size: 15px; }
+  .org-teams th:nth-child(3), .org-teams td:nth-child(3) { display: none; }
+}

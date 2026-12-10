@@ -6,6 +6,7 @@ import { getAuth, createTournamentAccount } from "../lib/auth.js";
 import { getViewer, tournamentConfigured } from "../lib/tournament.js";
 import * as store from "../lib/tournament-store.js";
 import { getBattleSummary, normalizeRegion } from "../lib/albion.js";
+import { romeLocalToDate } from "../lib/rome-time.js";
 
 const value = (form, key) => String(form.get(key) ?? "").trim();
 const password = form => String(form.get("password") ?? "");
@@ -81,8 +82,9 @@ export async function createTeam(form) {
 
 export async function createMatch(form) {
   const scheduled = value(form,"scheduled_at");
-  const date = scheduled ? new Date(`${scheduled}Z`) : null;
-  if (date && !Number.isFinite(date.getTime())) fail("/organizer","Data non valida.");
+  // The datetime-local field holds Italian wall-clock time.
+  const date = scheduled ? romeLocalToDate(scheduled) : null;
+  if (scheduled && !date) fail("/organizer","Data non valida.");
   return write("/organizer","organizer",viewer => store.createMatch(viewer,{
     round: Number(value(form,"round")), homeId: value(form,"home_id"),
     awayId: value(form,"away_id"), scheduledAt: date?.toISOString() ?? null,

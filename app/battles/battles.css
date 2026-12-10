@@ -1,0 +1,46 @@
+/* Battaglie: ricerca nella testata, elenco come la classifica della Panoramica. */
+.battles-search { flex: none; display: flex; align-items: flex-start; gap: 12px; }
+.battles-search > .btn { margin-top: 26px; }
+.battles-region { width: 200px; }
+.battles-id { width: 300px; }
+
+.battles-panel { display: flex; flex-direction: column; padding: 24px 28px; }
+.battles-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-bottom: 12px; }
+.battles-note { font-size: 14px; color: var(--text-3); }
+
+.battles-table { width: 100%; border-collapse: collapse; }
+.battles-table th {
+  height: 32px; padding: 0 12px 0 0; text-align: left; vertical-align: middle;
+  font-size: 14px; font-weight: 400; color: var(--text-3); white-space: nowrap;
+}
+.battles-table td {
+  height: 44px; padding: 0 12px 0 0; vertical-align: middle; border-top: 1px solid var(--line);
+  font-size: 17px; color: var(--text-2); white-space: nowrap;
+}
+.battles-table th:last-child, .battles-table td:last-child { padding-right: 0; }
+.battles-table tbody tr { position: relative; transition: background .15s; }
+.battles-table tbody tr:hover { background: var(--surface-2); }
+.battles-link { font-weight: 600; color: var(--text); }
+.battles-link::after { content: ""; position: absolute; inset: 0; }
+.battles-link:focus-visible { outline: 0; }
+.battles-link:focus-visible::after { outline: 2px solid var(--gold); outline-offset: -2px; border-radius: 6px; }
+.battles-col-time { width: 160px; }
+.battles-col-num { width: 120px; text-align: right !important; }
+.battles-kills { font: 700 24px/normal var(--font-display), sans-serif; color: var(--text); }
+.battles-col-go { width: 28px; color: var(--text-3); text-align: right; }
+.battles-col-go svg { display: inline-block; vertical-align: middle; }
+
+@media (max-width: 1100px) {
+  .battles-page .page-head { flex-direction: column; align-items: stretch; }
+  .battles-search { flex-wrap: wrap; }
+}
+@media (max-width: 640px) {
+  .battles-search { display: grid; grid-template-columns: 1fr; gap: 16px; }
+  .battles-region, .battles-id { width: auto; }
+  .battles-search > .btn { margin-top: 0; }
+  .battles-panel { padding: 20px; }
+  .battles-head { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .battles-col-time { display: none; }
+  .battles-table td { font-size: 15px; }
+  .battles-col-num { width: 84px; }
+}

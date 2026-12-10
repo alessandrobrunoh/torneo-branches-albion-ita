@@ -1,0 +1,47 @@
+/* Guilds board (f7m3yh). Numbers from the Pencil outline. */
+.gd-grid { flex: 1; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; }
+.gd-card { display: flex; flex-direction: column; gap: 24px; padding-bottom: 24px; overflow: hidden; }
+
+.gd-top {
+  display: flex; flex-direction: column; gap: 16px; padding: 28px 28px 24px;
+  background: color-mix(in srgb, var(--team) 14.1%, transparent);
+}
+.gd-top-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.gd-rank { font: 700 28px/normal var(--font-display), sans-serif; color: var(--text-3); }
+.gd-rank.is-first { color: var(--gold); }
+.gd-name-block { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.gd-name { font: 600 30px/32px var(--font-display), sans-serif; overflow-wrap: anywhere; }
+.gd-captain { font-size: 15px; color: var(--text-2); }
+
+.gd-stats { display: flex; gap: 16px; margin: 0; padding: 0 28px; }
+.gd-stats div { flex: 1; min-width: 0; display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 2px; }
+.gd-stats dd { margin: 0; font: 700 28px/normal var(--font-display), sans-serif; }
+.gd-stats dt { font-size: 14px; color: var(--text-3); white-space: nowrap; }
+
+.gd-label { font-size: 14px; font-weight: 400; color: var(--text-3); }
+.gd-weapons {
+  display: flex; flex-direction: column; gap: 12px; height: 125.5px; padding: 20px 28px 0;
+  border-top: 1px solid var(--line);
+}
+.gd-weapon-row { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.gd-fights { flex: 1; display: flex; flex-direction: column; padding: 20px 28px 0; border-top: 1px solid var(--line); }
+.gd-results { display: flex; flex-direction: column; margin: 0; padding: 0; list-style: none; }
+.gd-result { display: flex; align-items: center; gap: 10px; height: 54px; min-width: 0; }
+.gd-tag { flex: none; width: 42px; font-size: 14px; font-weight: 700; }
+.gd-opponent { flex: 1; min-width: 0; font-size: 16px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gd-score { flex: none; font: 700 18px/normal var(--font-display), sans-serif; }
+.gd-result:hover .gd-opponent { text-decoration: underline; text-underline-offset: 4px; }
+.gd-result:focus-visible { outline-offset: 0; border-radius: 4px; }
+.gd-result.is-loss .gd-tag, .gd-result.is-loss .gd-score, .gd-result.is-next .gd-score { color: var(--text-3); }
+.gd-result.is-loss .gd-opponent { color: var(--text-2); }
+.gd-result.is-live .gd-tag { color: var(--live); }
+.gd-result.is-next .gd-tag { color: var(--gold); }
+
+@media (max-width: 1400px) { .gd-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 1100px) { .gd-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) {
+  .gd-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .gd-top { padding: 24px 20px 20px; }
+  .gd-stats, .gd-weapons, .gd-fights { padding-left: 20px; padding-right: 20px; }
+}

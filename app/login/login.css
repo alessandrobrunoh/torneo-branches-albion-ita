@@ -1,0 +1,25 @@
+/* Accedi: pannello centrato con le misure del dialog del kit. */
+.login-page { align-items: center; justify-content: center; }
+.login-panel {
+  width: min(600px, 100%); display: flex; flex-direction: column; gap: 28px; padding: 36px;
+  margin-bottom: 80px;
+}
+.login-head { display: flex; flex-direction: column; gap: 8px; }
+.login-title { font: 600 30px/normal var(--font-display), sans-serif; }
+.login-text { font-size: 16px; line-height: 23px; color: var(--text-2); }
+.login-form { display: flex; flex-direction: column; gap: 28px; }
+.login-actions { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.login-help { font-size: 14px; color: var(--text-3); }
+.login-off {
+  display: flex; align-items: flex-start; gap: 12px; padding: 16px 18px; border-radius: 8px;
+  background: var(--surface-2); color: var(--text-2); line-height: 23px;
+}
+.login-off svg { flex: none; margin-top: 2px; color: var(--gold); }
+
+@media (max-width: 640px) {
+  .login-page { justify-content: flex-start; }
+  .login-panel { padding: 24px; gap: 22px; margin-bottom: 0; }
+  .login-form { gap: 22px; }
+  .login-actions { flex-direction: column-reverse; align-items: stretch; }
+  .login-help { text-align: center; }
+}

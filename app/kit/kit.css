@@ -1,0 +1,15 @@
+.kit { gap: 72px; padding-top: 80px; }
+.kit-section { display: flex; flex-direction: column; gap: 24px; }
+.kit-head { display: flex; flex-direction: column; gap: 6px; }
+.kit-title { font: 600 32px/normal var(--font-display), sans-serif; }
+.kit-note { font-size: 16px; color: var(--text-2); }
+.kit-row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 16px; }
+.kit-marks { gap: 40px; }
+.kit-items { gap: 12px; }
+.kit-tabs { border-bottom: 0; }
+.kit-cards { gap: 24px; }
+.kit-cards .fight-card { width: 320px; }
+.kit-fields { gap: 32px; }
+.kit-fields .field { width: 420px; }
+.kit-selects { gap: 32px; }
+.kit-selects .select { width: 360px; }

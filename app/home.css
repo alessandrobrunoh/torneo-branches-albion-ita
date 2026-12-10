@@ -1,0 +1,100 @@
+/* Overview ("Overview" board, R4yaI). Numbers from design/outline overview.txt. */
+.home-spacer { flex: 1; min-width: 0; }
+
+.home-main { display: flex; gap: 36px; min-height: 352px; }
+
+/* Featured fight */
+.home-live { flex: 1; display: flex; flex-direction: column; padding: 32px 40px; }
+.home-live-head { display: flex; align-items: center; gap: 14px; min-height: 28px; }
+.home-live-note { font-size: 16px; color: var(--text-2); }
+.home-live-round { font-size: 16px; color: var(--text-3); white-space: nowrap; }
+.home-matchup { flex: 1; display: flex; align-items: center; gap: 32px; min-height: 0; padding: 24px 0; }
+.home-side { flex: 1; display: flex; align-items: center; gap: 20px; min-width: 0; }
+.home-side.is-end { flex-direction: row-reverse; }
+.home-side-text { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.home-side.is-end .home-side-text { align-items: flex-end; text-align: right; }
+.home-side-name { font: 600 34px/normal var(--font-display), sans-serif; color: var(--text); }
+.home-side-record { font-size: 16px; color: var(--text-3); }
+.home-score { flex: none; display: flex; align-items: center; gap: 20px; }
+.home-score-value { font: 700 104px/104px var(--font-display), sans-serif; color: var(--text); }
+.home-score-dash { font: 700 56px/normal var(--font-display), sans-serif; color: var(--text-3); }
+.home-live-foot { display: flex; align-items: center; gap: 28px; padding-top: 24px; border-top: 1px solid var(--line); }
+.home-earlier { display: flex; align-items: center; gap: 12px; min-width: 0; border-radius: 4px; }
+.home-earlier:hover .home-earlier-score { color: var(--gold); }
+.home-earlier-label { font-size: 15px; color: var(--text-3); white-space: nowrap; }
+.home-earlier-side { display: flex; align-items: center; gap: 12px; }
+.home-earlier-name { font-size: 16px; font-weight: 600; color: var(--text); white-space: nowrap; }
+.home-earlier-name.is-dim { color: var(--text-2); }
+.home-earlier-score { font: 700 22px/normal var(--font-display), sans-serif; color: var(--text); white-space: nowrap; transition: color .15s; }
+.home-live-empty { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 10px; }
+.home-live-empty-title { font: 600 34px/normal var(--font-display), sans-serif; }
+
+/* Standings */
+.home-standings { flex: none; width: 620px; display: flex; flex-direction: column; padding: 24px 28px; }
+.home-standings-head { display: flex; align-items: center; padding-bottom: 12px; }
+.home-standings-note { font-size: 14px; color: var(--text-3); }
+.home-standings-empty { color: var(--text-2); }
+.home-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.home-table th, .home-table td { padding: 0 0 0 12px; text-align: left; font-weight: 400; white-space: nowrap; }
+.home-table thead th { height: 32px; font-size: 14px; color: var(--text-3); }
+.home-table tbody th, .home-table tbody td { height: 43.5px; border-top: 1px solid var(--line); }
+.home-table .home-col-rank, .home-table .home-rank { width: 32px; padding-left: 0; }
+.home-table .home-col-num { width: 100px; text-align: right; }
+.home-table .home-col-points, .home-table .home-points { width: 76px; text-align: right; }
+.home-table tbody .home-col-num { font-size: 17px; color: var(--text-2); }
+.home-table tbody th .guild { max-width: 100%; }
+.home-rank { font: 700 20px/normal var(--font-display), sans-serif; color: var(--text-3); }
+.home-rank.is-first { color: var(--gold); }
+.home-points { font: 700 24px/normal var(--font-display), sans-serif; color: var(--text); }
+
+/* Rounds strip */
+.home-rounds { display: flex; flex-direction: column; gap: 18px; }
+.home-rounds-head { display: flex; align-items: center; }
+.home-round-cols { display: flex; gap: 24px; }
+.home-round { flex: 1; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.home-track { height: 3px; border-radius: 2px; background: var(--line); }
+.home-round.is-past .home-track { background: var(--text-3); }
+.home-round.is-current .home-track { background: var(--gold); }
+.home-round-head { display: flex; align-items: center; gap: 10px; }
+.home-round-name { font: 600 22px/normal var(--font-display), sans-serif; color: var(--text); }
+.home-round-date { font-size: 15px; color: var(--text-3); }
+.home-round.is-current .home-round-name, .home-round.is-current .home-round-date { color: var(--gold); }
+.home-round-empty {
+  padding: 18px 20px; border-radius: 8px; color: var(--text-3); font-size: 15px;
+  outline: 1px dashed var(--line-strong); outline-offset: -.5px;
+}
+.home-rest { display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--text-3); }
+.home-rest svg { flex: none; }
+
+@media (max-width: 1400px) {
+  .home-main { flex-direction: column; min-height: 0; }
+  .home-standings { width: auto; }
+  .home-round-cols { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); row-gap: 32px; }
+}
+@media (max-width: 1100px) {
+  .home-side-name { font-size: 28px; }
+  .home-score-value { font-size: 80px; line-height: 80px; }
+}
+@media (max-width: 640px) {
+  .home-live { padding: 24px 20px; }
+  .home-live-head { flex-wrap: wrap; row-gap: 8px; }
+  .home-live-head .home-spacer { display: none; }
+  .home-live-round { flex-basis: 100%; }
+  .home-matchup { flex-direction: column; align-items: stretch; gap: 16px; }
+  .home-side, .home-side.is-end { flex-direction: row; }
+  .home-side.is-end .home-side-text { align-items: flex-start; text-align: left; }
+  .home-side-name { font-size: 26px; }
+  .home-score { justify-content: center; }
+  .home-score-value { font-size: 64px; line-height: 64px; }
+  .home-score-dash { font-size: 40px; }
+  .home-live-foot { flex-direction: column; align-items: stretch; gap: 16px; }
+  .home-live-foot .home-spacer { display: none; }
+  .home-earlier { flex-wrap: wrap; }
+  .home-earlier-label { flex-basis: 100%; }
+  .home-standings { padding: 20px 16px; }
+  .home-standings-head { flex-wrap: wrap; gap: 4px 12px; }
+  .home-table .home-col-num:nth-child(4) { display: none; }
+  .home-table .home-col-num { width: 72px; }
+  .home-table .home-col-points, .home-table .home-points { width: 56px; }
+  .home-round-cols { grid-template-columns: 1fr; }
+}

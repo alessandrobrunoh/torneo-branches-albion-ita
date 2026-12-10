@@ -1,0 +1,91 @@
+/* Rounds ("Rounds" upwDB and "Rounds – Captain" kRXx7). Numbers from design/outline rounds*.txt. */
+.rnd-head { gap: 40px; }
+.rnd-callout {
+  flex: none; display: flex; align-items: center; gap: 24px; padding: 18px 24px; border-radius: 10px;
+  background: var(--gold-soft); outline: 1px solid var(--gold); outline-offset: -.5px;
+}
+.rnd-callout-text { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.rnd-callout-title { font-size: 18px; font-weight: 700; color: var(--text); }
+.rnd-callout-note { font-size: 15px; color: var(--text-2); }
+
+.rnd-list { display: flex; flex-direction: column; gap: 14px; }
+.rnd-row { display: flex; gap: 20px; min-height: 144px; }
+
+/* Round label with the colored bar: grey for past rounds, gold for the current one, line for the next ones. */
+.rnd-label {
+  flex: none; width: 218.5px; margin-left: -1.5px; padding-left: 20px; border-left: 3px solid var(--line);
+  display: flex; flex-direction: column; justify-content: center; gap: 4px;
+}
+.rnd-row.is-past .rnd-label { border-left-color: var(--text-3); }
+.rnd-row.is-current .rnd-label { border-left-color: var(--gold); }
+.rnd-name { font: 600 28px/normal var(--font-display), sans-serif; color: var(--text); }
+.rnd-date { font-size: 16px; color: var(--text-2); }
+.rnd-row.is-current .rnd-name, .rnd-row.is-current .rnd-date { color: var(--gold); }
+.rnd-rest { display: flex; align-items: center; gap: 8px; padding-top: 6px; font-size: 14px; color: var(--text-3); }
+.rnd-rest svg { flex: none; }
+.rnd-rest.is-own { color: var(--gold); }
+
+.rnd-fights { flex: 1; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 20px; }
+
+/* Wide fight card. The whole card opens the fight; the roster action sits above the link. */
+.rnd-card {
+  position: relative; min-width: 0; min-height: 144px; display: flex; align-items: center; gap: 20px; padding: 0 28px;
+  background: var(--surface); border-radius: 10px; outline: 1px solid var(--line); outline-offset: -.5px;
+  transition: background .15s, outline-color .15s;
+}
+.rnd-card:hover { background: var(--surface-2); outline-color: var(--line-strong); }
+.rnd-card.is-live { outline: 2px solid var(--live); outline-offset: -1px; }
+.rnd-card.is-own { outline: 2px solid var(--gold); outline-offset: -1px; }
+.rnd-card.is-other { opacity: .55; }
+.rnd-card.is-other:hover, .rnd-card.is-other:focus-within { opacity: .8; }
+.rnd-link { position: absolute; inset: 0; border-radius: 10px; }
+.rnd-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+.rnd-side { flex: 1; display: flex; align-items: center; gap: 14px; min-width: 0; }
+.rnd-side.is-end { flex-direction: row-reverse; }
+.rnd-side-name { min-width: 0; font-size: 20px; font-weight: 600; color: var(--text); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rnd-side.is-dim .rnd-side-name { color: var(--text-2); }
+.rnd-score { flex: none; width: 130px; display: flex; align-items: center; justify-content: center; gap: 14px; }
+.rnd-score-value { font: 700 40px/normal var(--font-display), sans-serif; color: var(--text); }
+.rnd-score-value.is-dim { color: var(--text-3); }
+.rnd-score-dash { font: 700 28px/normal var(--font-display), sans-serif; color: var(--text-3); }
+.rnd-versus { font-size: 18px; color: var(--text-3); }
+
+.rnd-meta {
+  position: relative; z-index: 1; flex: none; align-self: stretch; width: 177.5px; margin-left: -.5px; padding-left: 24px;
+  display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 8px;
+  border-left: 1px solid var(--line);
+}
+.rnd-meta > .btn { height: 40px; }
+.rnd-meta > .btn-ghost { height: auto; padding: 0; font-size: 14px; color: var(--gold); }
+.rnd-meta > .btn-ghost:hover { background: none; text-decoration: underline; text-underline-offset: 3px; }
+.rnd-note { font-size: 14px; color: var(--text-3); }
+
+.rnd-rosters { display: flex; flex-direction: column; gap: 20px; }
+.rnd-rosters-team { font-size: 17px; font-weight: 600; }
+.rnd-rosters-team span { margin-left: 8px; font-size: 14px; font-weight: 400; color: var(--text-3); }
+.rnd-rosters-list { margin-top: 6px; font-size: 15px; line-height: 22px; color: var(--text-2); }
+
+@media (max-width: 1400px) {
+  .rnd-fights { grid-template-columns: minmax(0, 1fr); }
+  .rnd-row { min-height: 0; }
+  .rnd-card { min-height: 112px; }
+}
+@media (max-width: 1100px) {
+  .rnd-head { flex-direction: column; align-items: stretch; gap: 24px; }
+  .rnd-row { flex-direction: column; gap: 14px; min-height: 0; }
+  .rnd-label { width: auto; padding: 4px 0 4px 20px; }
+}
+@media (max-width: 640px) {
+  .rnd-callout { flex-direction: column; align-items: stretch; gap: 16px; padding: 18px 20px; }
+  .rnd-card { flex-wrap: wrap; gap: 12px; min-height: 0; padding: 18px 16px 16px; }
+  .rnd-side { gap: 10px; }
+  .rnd-side-name { font-size: 17px; }
+  .rnd-score { width: auto; min-width: 64px; gap: 8px; }
+  .rnd-score-value { font-size: 32px; }
+  .rnd-score-dash { font-size: 22px; }
+  .rnd-meta {
+    flex-basis: 100%; width: auto; margin-left: 0; padding: 12px 0 0; flex-direction: row; flex-wrap: wrap; align-items: center;
+    justify-content: flex-start; gap: 8px 12px; border-left: 0; border-top: 1px solid var(--line);
+  }
+}
