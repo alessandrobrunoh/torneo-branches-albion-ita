@@ -1,0 +1,875 @@
+{
+  "type": "frame",
+  "id": "mqs05",
+  "x": 0,
+  "y": 0,
+  "name": "Foundations",
+  "clip": true,
+  "width": 1920,
+  "fill": "$bg",
+  "layout": "vertical",
+  "gap": 56,
+  "padding": 80,
+  "children": [
+    {
+      "type": "frame",
+      "id": "DAypX",
+      "name": "Foundations Head",
+      "layout": "vertical",
+      "gap": 10,
+      "children": [
+        {
+          "type": "text",
+          "id": "a8J5hv",
+          "name": "Title",
+          "fill": "$text",
+          "content": "Crown League foundations",
+          "fontFamily": "$font-display",
+          "fontSize": 56,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "d7EYx",
+          "name": "Intro",
+          "fill": "$text-2",
+          "textGrowth": "fixed-width",
+          "width": 760,
+          "content": "Dark, warm stone from the Albion world. Amber marks what is current, ember is only for the main action, and each guild owns one colour.",
+          "lineHeight": 1.45,
+          "fontFamily": "$font-body",
+          "fontSize": 18,
+          "fontWeight": "normal"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "oNGSO",
+      "name": "Foundations Row",
+      "width": "fill_container",
+      "gap": 72,
+      "children": [
+        {
+          "type": "frame",
+          "id": "dOWh9",
+          "name": "Colour Column",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 28,
+          "children": [
+            {
+              "type": "text",
+              "id": "n01KV",
+              "name": "Group Title",
+              "fill": "$text",
+              "content": "Colour",
+              "fontFamily": "$font-display",
+              "fontSize": 28,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "lQJMe",
+              "name": "Surfaces",
+              "width": "fill_container",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "aERwr",
+                  "name": "Swatch Background",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 8,
+                      "id": "uoQ5w",
+                      "name": "Chip",
+                      "fill": "$bg",
+                      "width": "fill_container",
+                      "height": 72,
+                      "stroke": "$line",
+                      "strokeWidth": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "OFPl7",
+                      "name": "Swatch Name",
+                      "fill": "$text",
+                      "content": "Background",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "TcxcO",
+                      "name": "Swatch Hex",
+                      "fill": "$text-3",
+                      "content": "#15120F",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "l8sdc",
+                  "name": "Swatch Surface",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 8,
+                      "id": "rsRNm",
+                      "name": "Chip",
+                      "fill": "$surface",
+                      "width": "fill_container",
+                      "height": 72,
+                      "stroke": "$line",
+                      "strokeWidth": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "XHlcF",
+                      "name": "Swatch Name",
+                      "fill": "$text",
+                      "content": "Surface",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "T67UG",
+                      "name": "Swatch Hex",
+                      "fill": "$text-3",
+                      "content": "#1E1A16",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "m7GFom",
+                  "name": "Swatch Raised",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 8,
+                      "id": "Je5yI",
+                      "name": "Chip",
+                      "fill": "$surface-2",
+                      "width": "fill_container",
+                      "height": 72,
+                      "stroke": "$line",
+                      "strokeWidth": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "pm9bw",
+                      "name": "Swatch Name",
+                      "fill": "$text",
+                      "content": "Raised",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "DGNIE",
+                      "name": "Swatch Hex",
+                      "fill": "$text-3",
+                      "content": "#28231E",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "zBB6M",
+                  "name": "Swatch Line",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 8,
+                      "id": "bZXzr",
+                      "name": "Chip",
+                      "fill": "$line",
+                      "width": "fill_container",
+                      "height": 72,
+                      "stroke": "$line",
+                      "strokeWidth": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "PUWoF",
+                      "name": "Swatch Name",
+                      "fill": "$text",
+                      "content": "Line",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "lRHer",
+                      "name": "Swatch Hex",
+                      "fill": "$text-3",
+                      "content": "#3A3229",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "KzURm",
+                  "name": "Swatch Text",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 8,
+                      "id": "UTomJ",
+                      "name": "Chip",
+                      "fill": "$text",
+                      "width": "fill_container",
+                      "height": 72,
+                      "stroke": "$line",
+                      "strokeWidth": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "rWx5P",
+                      "name": "Swatch Name",
+                      "fill": "$text",
+                      "content": "Text",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "wpLmJ",
+                      "name": "Swatch Hex",
+                      "fill": "$text-3",
+                      "content": "#F3EDE4",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "b4J3Ir",
+                  "name": "Swatch Secondary text",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 8,
+                      "id": "plFPs",
+                      "name": "Chip",
+                      "fill": "$text-2",
+                      "width": "fill_container",
+                      "height": 72,
+                      "stroke": "$line",
+                      "strokeWidth": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "JKkns",
+                      "name": "Swatch Name",
+                      "fill": "$text",
+                      "content": "Secondary text",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "gJo7w",
+                      "name": "Swatch Hex",
+                      "fill": "$text-3",
+                      "content": "#BCB2A3",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "phywO",
+              "name": "Accents",
+              "width": "fill_container",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "SGueV",
+                  "name": "Swatch Current, selected",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 8,
+                      "id": "dx52H",
+                      "name": "Chip",
+                      "fill": "$gold",
+                      "width": "fill_container",
+                      "height": 72,
+                      "stroke": "$line",
+                      "strokeWidth": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "OlWar",
+                      "name": "Swatch Name",
+                      "fill": "$text",
+                      "content": "Current, selected",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "BzHI2",
+                      "name": "Swatch Hex",
+                      "fill": "$text-3",
+                      "content": "#F0A43A",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Y0AH6w",
+                  "name": "Swatch Main action",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 8,
+                      "id": "NU29v",
+                      "name": "Chip",
+                      "fill": "$action",
+                      "width": "fill_container",
+                      "height": 72,
+                      "stroke": "$line",
+                      "strokeWidth": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "QzllE",
+                      "name": "Swatch Name",
+                      "fill": "$text",
+                      "content": "Main action",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ZnBKy",
+                      "name": "Swatch Hex",
+                      "fill": "$text-3",
+                      "content": "#E0552E",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Aw8Eu",
+                  "name": "Swatch Live",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 8,
+                      "id": "n9MwpX",
+                      "name": "Chip",
+                      "fill": "$live",
+                      "width": "fill_container",
+                      "height": 72,
+                      "stroke": "$line",
+                      "strokeWidth": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "x1BWIl",
+                      "name": "Swatch Name",
+                      "fill": "$text",
+                      "content": "Live",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "B4i38v",
+                      "name": "Swatch Hex",
+                      "fill": "$text-3",
+                      "content": "#F0503C",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "I8OCvx",
+                  "name": "Filler",
+                  "width": "fill_container",
+                  "height": 1
+                },
+                {
+                  "type": "frame",
+                  "id": "aOgxT",
+                  "name": "Filler",
+                  "width": "fill_container",
+                  "height": 1
+                },
+                {
+                  "type": "frame",
+                  "id": "HCc6B",
+                  "name": "Filler",
+                  "width": "fill_container",
+                  "height": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "RwbwP",
+              "name": "Guild Colours",
+              "width": "fill_container",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "CwyGf",
+                  "name": "Swatch Wolves",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 8,
+                      "id": "js5VR",
+                      "name": "Chip",
+                      "fill": "$g-wolves",
+                      "width": "fill_container",
+                      "height": 72,
+                      "stroke": "$line",
+                      "strokeWidth": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "w1Zdd",
+                      "name": "Swatch Name",
+                      "fill": "$text",
+                      "content": "Wolves",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ihgpX",
+                  "name": "Swatch Ravens",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 8,
+                      "id": "BAmoL",
+                      "name": "Chip",
+                      "fill": "$g-ravens",
+                      "width": "fill_container",
+                      "height": 72,
+                      "stroke": "$line",
+                      "strokeWidth": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "uUzgd",
+                      "name": "Swatch Name",
+                      "fill": "$text",
+                      "content": "Ravens",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "t3V7t",
+                  "name": "Swatch Lions",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 8,
+                      "id": "viDrd",
+                      "name": "Chip",
+                      "fill": "$g-lions",
+                      "width": "fill_container",
+                      "height": 72,
+                      "stroke": "$line",
+                      "strokeWidth": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "KjlBV",
+                      "name": "Swatch Name",
+                      "fill": "$text",
+                      "content": "Lions",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "V1oD8",
+                  "name": "Swatch Bears",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 8,
+                      "id": "UbJAT",
+                      "name": "Chip",
+                      "fill": "$g-bears",
+                      "width": "fill_container",
+                      "height": 72,
+                      "stroke": "$line",
+                      "strokeWidth": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "W0xS0J",
+                      "name": "Swatch Name",
+                      "fill": "$text",
+                      "content": "Bears",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ePp7n",
+                  "name": "Swatch Foxes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 8,
+                      "id": "ct3mN",
+                      "name": "Chip",
+                      "fill": "$g-foxes",
+                      "width": "fill_container",
+                      "height": 72,
+                      "stroke": "$line",
+                      "strokeWidth": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "F3ojnz",
+                      "name": "Swatch Name",
+                      "fill": "$text",
+                      "content": "Foxes",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Lu8Jl",
+                  "name": "Filler",
+                  "width": "fill_container",
+                  "height": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "HjPOX",
+          "name": "Type Column",
+          "width": 640,
+          "layout": "vertical",
+          "gap": 24,
+          "children": [
+            {
+              "type": "text",
+              "id": "g0hwX",
+              "name": "Group Title",
+              "fill": "$text",
+              "content": "Type",
+              "fontFamily": "$font-display",
+              "fontSize": 28,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "G4Ddc",
+              "name": "Type Sample",
+              "width": "fill_container",
+              "stroke": "$line",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "layout": "vertical",
+              "gap": 4,
+              "padding": [
+                0,
+                0,
+                16,
+                0
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "b82Vu",
+                  "name": "Sample",
+                  "fill": "$text",
+                  "content": "Round 4 is on tonight",
+                  "fontFamily": "$font-display",
+                  "fontSize": 56,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "FYW2u",
+                  "name": "Spec",
+                  "fill": "$text-3",
+                  "content": "Barlow Condensed 600, 56, page titles",
+                  "fontFamily": "$font-body",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "XskWE",
+              "name": "Type Sample",
+              "width": "fill_container",
+              "stroke": "$line",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "layout": "vertical",
+              "gap": 4,
+              "padding": [
+                0,
+                0,
+                16,
+                0
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "b7jxz",
+                  "name": "Sample",
+                  "fill": "$text",
+                  "content": "Standings",
+                  "fontFamily": "$font-display",
+                  "fontSize": 28,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "ynDYM",
+                  "name": "Spec",
+                  "fill": "$text-3",
+                  "content": "Barlow Condensed 600, 26–28, panel titles",
+                  "fontFamily": "$font-body",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "iXqWD",
+              "name": "Type Sample",
+              "width": "fill_container",
+              "stroke": "$line",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "layout": "vertical",
+              "gap": 4,
+              "padding": [
+                0,
+                0,
+                16,
+                0
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Fgim5",
+                  "name": "Sample",
+                  "fill": "$text",
+                  "content": "96 – 71",
+                  "fontFamily": "$font-display",
+                  "fontSize": 48,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "w0ygmt",
+                  "name": "Spec",
+                  "fill": "$text-3",
+                  "content": "Barlow Condensed 700, scores and numbers",
+                  "fontFamily": "$font-body",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "peIML",
+              "name": "Type Sample",
+              "width": "fill_container",
+              "stroke": "$line",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "layout": "vertical",
+              "gap": 4,
+              "padding": [
+                0,
+                0,
+                16,
+                0
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "jkxCV",
+                  "name": "Sample",
+                  "fill": "$text",
+                  "content": "Martlock Wolves",
+                  "fontFamily": "$font-body",
+                  "fontSize": 17,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "K5kIUA",
+                  "name": "Spec",
+                  "fill": "$text-3",
+                  "content": "Barlow 600, 17, names and labels",
+                  "fontFamily": "$font-body",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "xiDTo",
+              "name": "Type Sample",
+              "width": "fill_container",
+              "stroke": "$line",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "layout": "vertical",
+              "gap": 4,
+              "padding": [
+                0,
+                0,
+                16,
+                0
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "lvTDE",
+                  "name": "Sample",
+                  "fill": "$text-2",
+                  "content": "Board 2 in progress, started 21:41",
+                  "fontFamily": "$font-body",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "F5a1Dh",
+                  "name": "Spec",
+                  "fill": "$text-3",
+                  "content": "Barlow 400, 15–18, body and notes",
+                  "fontFamily": "$font-body",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

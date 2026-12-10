@@ -1,0 +1,2402 @@
+{
+  "type": "frame",
+  "id": "upwDB",
+  "x": 2040,
+  "y": 0,
+  "name": "Rounds",
+  "clip": true,
+  "width": 1920,
+  "height": 1080,
+  "fill": "$bg",
+  "layout": "vertical",
+  "children": [
+    {
+      "id": "nnbH0",
+      "type": "ref",
+      "ref": "e4ymdZ",
+      "name": "Site Header",
+      "width": "fill_container",
+      "descendants": {
+        "l5Oajd": {
+          "variant": {
+            "state": "inactive"
+          }
+        },
+        "z2hNx": {
+          "variant": {
+            "state": "active"
+          }
+        },
+        "l1mTr": {
+          "variant": {
+            "state": "inactive"
+          }
+        },
+        "NPXlb": {
+          "variant": {
+            "state": "inactive"
+          }
+        },
+        "HZ3Ur": {
+          "variant": {
+            "state": "inactive"
+          }
+        }
+      }
+    },
+    {
+      "type": "frame",
+      "id": "BiFQY",
+      "name": "Body",
+      "width": "fill_container",
+      "height": "fill_container",
+      "layout": "vertical",
+      "gap": 36,
+      "padding": [
+        44,
+        72,
+        52,
+        72
+      ],
+      "children": [
+        {
+          "type": "frame",
+          "id": "GGPt8",
+          "name": "Title Row",
+          "width": "fill_container",
+          "gap": 40,
+          "alignItems": "end",
+          "children": [
+            {
+              "type": "frame",
+              "id": "nbw9N",
+              "name": "Page Title",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 10,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "P5WFWe",
+                  "name": "Title",
+                  "fill": "$text",
+                  "content": "Rounds",
+                  "lineHeight": 1.05,
+                  "fontFamily": "$font-display",
+                  "fontSize": 56,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "VdWtI",
+                  "name": "Subtitle",
+                  "fill": "$text-2",
+                  "content": "Ten fights over five rounds. Each round has two fights while one guild rests.",
+                  "fontFamily": "$font-body",
+                  "fontSize": 18,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Lvc6L",
+          "name": "Round List",
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "gap": 14,
+          "children": [
+            {
+              "type": "frame",
+              "id": "fCk6e",
+              "name": "Round 1 Row",
+              "width": "fill_container",
+              "height": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "dB5j2",
+                  "name": "Round Label",
+                  "width": 220,
+                  "height": "fill_container",
+                  "stroke": "$text-3",
+                  "strokeWidth": {
+                    "left": 3
+                  },
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    0,
+                    0,
+                    0,
+                    20
+                  ],
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "bGZjh",
+                      "name": "Round Name",
+                      "fill": "$text",
+                      "content": "Round 1",
+                      "fontFamily": "$font-display",
+                      "fontSize": 28,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Nx9m2",
+                      "name": "Round Date",
+                      "fill": "$text-2",
+                      "content": "Sun 6 Dec",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BYt66",
+                      "name": "Resting",
+                      "gap": 8,
+                      "padding": [
+                        6,
+                        0,
+                        0,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "IBopF",
+                          "name": "Rest Icon",
+                          "width": 16,
+                          "height": 16,
+                          "icon": "moon",
+                          "library": "lucide",
+                          "fill": "$text-3"
+                        },
+                        {
+                          "type": "text",
+                          "id": "wRUqv",
+                          "name": "Rest Label",
+                          "fill": "$text-3",
+                          "content": "Foxes rest",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LeIOH",
+                  "name": "Fight Wolves vs Ravens",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 10,
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "gap": 20,
+                  "padding": [
+                    0,
+                    28
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "YzMoY",
+                      "name": "Side Wolves",
+                      "width": "fill_container",
+                      "gap": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "PrlwS",
+                          "name": "Mark Wolves",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$g-wolves",
+                          "cornerRadius": 7,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "yVC5T",
+                              "name": "Mark Letter",
+                              "fill": "#FFFFFF",
+                              "content": "W",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "p7IDf",
+                          "name": "Side Name",
+                          "fill": "$text",
+                          "content": "Wolves",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "JQAgx",
+                      "name": "Score",
+                      "width": 130,
+                      "gap": 14,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "z8KKgp",
+                          "name": "Score A",
+                          "fill": "$text",
+                          "content": "32",
+                          "fontFamily": "$font-display",
+                          "fontSize": 40,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "M5PfGk",
+                          "name": "Score Dash",
+                          "fill": "$text-3",
+                          "content": "–",
+                          "fontFamily": "$font-display",
+                          "fontSize": 28,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "u3JYn",
+                          "name": "Score B",
+                          "fill": "$text-3",
+                          "content": "24",
+                          "fontFamily": "$font-display",
+                          "fontSize": 40,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "W8b0d",
+                      "name": "Side Ravens",
+                      "width": "fill_container",
+                      "gap": 14,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "OkN43",
+                          "name": "Side Name",
+                          "fill": "$text-2",
+                          "content": "Ravens",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "wExP6",
+                          "name": "Mark Ravens",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$g-ravens",
+                          "cornerRadius": 7,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "cxPND",
+                              "name": "Mark Letter",
+                              "fill": "#FFFFFF",
+                              "content": "R",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "FcWLo",
+                      "name": "Fight Meta",
+                      "width": 178,
+                      "height": "fill_container",
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "left": 1
+                      },
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        0,
+                        0,
+                        24
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "id": "FyWKI",
+                          "type": "ref",
+                          "ref": "of2Cg",
+                          "name": "Fight Status",
+                          "variant": {
+                            "status": "final"
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "t6quC",
+                          "name": "Fight Boards",
+                          "fill": "$text-3",
+                          "content": "2 boards",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "dLyyz",
+                  "name": "Fight Lions vs Bears",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 10,
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "gap": 20,
+                  "padding": [
+                    0,
+                    28
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "vASkf",
+                      "name": "Side Lions",
+                      "width": "fill_container",
+                      "gap": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Gvxh5",
+                          "name": "Mark Lions",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$g-lions",
+                          "cornerRadius": 7,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "IkLDS",
+                              "name": "Mark Letter",
+                              "fill": "#FFFFFF",
+                              "content": "L",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "UcdkY",
+                          "name": "Side Name",
+                          "fill": "$text-2",
+                          "content": "Lions",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "h7QXI",
+                      "name": "Score",
+                      "width": 130,
+                      "gap": 14,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "qwv0a",
+                          "name": "Score A",
+                          "fill": "$text-3",
+                          "content": "21",
+                          "fontFamily": "$font-display",
+                          "fontSize": 40,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "iNK8V",
+                          "name": "Score Dash",
+                          "fill": "$text-3",
+                          "content": "–",
+                          "fontFamily": "$font-display",
+                          "fontSize": 28,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Vcxjr",
+                          "name": "Score B",
+                          "fill": "$text",
+                          "content": "23",
+                          "fontFamily": "$font-display",
+                          "fontSize": 40,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "fUs6I",
+                      "name": "Side Bears",
+                      "width": "fill_container",
+                      "gap": 14,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Q93LD",
+                          "name": "Side Name",
+                          "fill": "$text",
+                          "content": "Bears",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "JHdBY",
+                          "name": "Mark Bears",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$g-bears",
+                          "cornerRadius": 7,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "JcBRt",
+                              "name": "Mark Letter",
+                              "fill": "#FFFFFF",
+                              "content": "B",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "zGUHl",
+                      "name": "Fight Meta",
+                      "width": 178,
+                      "height": "fill_container",
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "left": 1
+                      },
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        0,
+                        0,
+                        24
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "id": "w5yBHT",
+                          "type": "ref",
+                          "ref": "of2Cg",
+                          "name": "Fight Status",
+                          "variant": {
+                            "status": "final"
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "TDwb1",
+                          "name": "Fight Boards",
+                          "fill": "$text-3",
+                          "content": "1 board",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "i0yjLx",
+              "name": "Round 2 Row",
+              "width": "fill_container",
+              "height": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "w1kGo",
+                  "name": "Round Label",
+                  "width": 220,
+                  "height": "fill_container",
+                  "stroke": "$text-3",
+                  "strokeWidth": {
+                    "left": 3
+                  },
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    0,
+                    0,
+                    0,
+                    20
+                  ],
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "X5oqm",
+                      "name": "Round Name",
+                      "fill": "$text",
+                      "content": "Round 2",
+                      "fontFamily": "$font-display",
+                      "fontSize": 28,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "oQGlu",
+                      "name": "Round Date",
+                      "fill": "$text-2",
+                      "content": "Wed 9 Dec",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "LT7Sn",
+                      "name": "Resting",
+                      "gap": 8,
+                      "padding": [
+                        6,
+                        0,
+                        0,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "ZIw59",
+                          "name": "Rest Icon",
+                          "width": 16,
+                          "height": 16,
+                          "icon": "moon",
+                          "library": "lucide",
+                          "fill": "$text-3"
+                        },
+                        {
+                          "type": "text",
+                          "id": "n1S7A1",
+                          "name": "Rest Label",
+                          "fill": "$text-3",
+                          "content": "Bears rest",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "c6hGT",
+                  "name": "Fight Wolves vs Lions",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 10,
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "gap": 20,
+                  "padding": [
+                    0,
+                    28
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Av0sh",
+                      "name": "Side Wolves",
+                      "width": "fill_container",
+                      "gap": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "aJ8NA",
+                          "name": "Mark Wolves",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$g-wolves",
+                          "cornerRadius": 7,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "g8LGT",
+                              "name": "Mark Letter",
+                              "fill": "#FFFFFF",
+                              "content": "W",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "sqmMG",
+                          "name": "Side Name",
+                          "fill": "$text",
+                          "content": "Wolves",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "fNSY0",
+                      "name": "Score",
+                      "width": 130,
+                      "gap": 14,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "qwSpS",
+                          "name": "Score A",
+                          "fill": "$text",
+                          "content": "38",
+                          "fontFamily": "$font-display",
+                          "fontSize": 40,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Hpun3",
+                          "name": "Score Dash",
+                          "fill": "$text-3",
+                          "content": "–",
+                          "fontFamily": "$font-display",
+                          "fontSize": 28,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "SEQRU",
+                          "name": "Score B",
+                          "fill": "$text-3",
+                          "content": "27",
+                          "fontFamily": "$font-display",
+                          "fontSize": 40,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "S70Gy",
+                      "name": "Side Lions",
+                      "width": "fill_container",
+                      "gap": 14,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "r5Akjh",
+                          "name": "Side Name",
+                          "fill": "$text-2",
+                          "content": "Lions",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "uFvMS",
+                          "name": "Mark Lions",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$g-lions",
+                          "cornerRadius": 7,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "KKffl",
+                              "name": "Mark Letter",
+                              "fill": "#FFFFFF",
+                              "content": "L",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "o4wFG",
+                      "name": "Fight Meta",
+                      "width": 178,
+                      "height": "fill_container",
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "left": 1
+                      },
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        0,
+                        0,
+                        24
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "id": "uq1Xd",
+                          "type": "ref",
+                          "ref": "of2Cg",
+                          "name": "Fight Status",
+                          "variant": {
+                            "status": "final"
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "I0VeI",
+                          "name": "Fight Boards",
+                          "fill": "$text-3",
+                          "content": "1 board",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LR6uZ",
+                  "name": "Fight Ravens vs Foxes",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 10,
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "gap": 20,
+                  "padding": [
+                    0,
+                    28
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "qQH3s",
+                      "name": "Side Ravens",
+                      "width": "fill_container",
+                      "gap": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "rvkIh",
+                          "name": "Mark Ravens",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$g-ravens",
+                          "cornerRadius": 7,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ukzLF",
+                              "name": "Mark Letter",
+                              "fill": "#FFFFFF",
+                              "content": "R",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "v9NBZ5",
+                          "name": "Side Name",
+                          "fill": "$text",
+                          "content": "Ravens",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "q9Woj8",
+                      "name": "Score",
+                      "width": 130,
+                      "gap": 14,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "z9Nyl",
+                          "name": "Score A",
+                          "fill": "$text",
+                          "content": "26",
+                          "fontFamily": "$font-display",
+                          "fontSize": 40,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "SUKfG",
+                          "name": "Score Dash",
+                          "fill": "$text-3",
+                          "content": "–",
+                          "fontFamily": "$font-display",
+                          "fontSize": 28,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "fbgF1",
+                          "name": "Score B",
+                          "fill": "$text-3",
+                          "content": "18",
+                          "fontFamily": "$font-display",
+                          "fontSize": 40,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "i52OVJ",
+                      "name": "Side Foxes",
+                      "width": "fill_container",
+                      "gap": 14,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "W2CU2O",
+                          "name": "Side Name",
+                          "fill": "$text-2",
+                          "content": "Foxes",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "rcZzK",
+                          "name": "Mark Foxes",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$g-foxes",
+                          "cornerRadius": 7,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "axsUX",
+                              "name": "Mark Letter",
+                              "fill": "#FFFFFF",
+                              "content": "F",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xDxfw",
+                      "name": "Fight Meta",
+                      "width": 178,
+                      "height": "fill_container",
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "left": 1
+                      },
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        0,
+                        0,
+                        24
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "id": "Alswl",
+                          "type": "ref",
+                          "ref": "of2Cg",
+                          "name": "Fight Status",
+                          "variant": {
+                            "status": "final"
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "K1nYa",
+                          "name": "Fight Boards",
+                          "fill": "$text-3",
+                          "content": "1 board",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Q0diXR",
+              "name": "Round 3 Row",
+              "width": "fill_container",
+              "height": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "hE3Ju",
+                  "name": "Round Label",
+                  "width": 220,
+                  "height": "fill_container",
+                  "stroke": "$text-3",
+                  "strokeWidth": {
+                    "left": 3
+                  },
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    0,
+                    0,
+                    0,
+                    20
+                  ],
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "SUgr7",
+                      "name": "Round Name",
+                      "fill": "$text",
+                      "content": "Round 3",
+                      "fontFamily": "$font-display",
+                      "fontSize": 28,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Ybz66",
+                      "name": "Round Date",
+                      "fill": "$text-2",
+                      "content": "Sun 13 Dec",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "zzaG5",
+                      "name": "Resting",
+                      "gap": 8,
+                      "padding": [
+                        6,
+                        0,
+                        0,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "ZHaIn",
+                          "name": "Rest Icon",
+                          "width": 16,
+                          "height": 16,
+                          "icon": "moon",
+                          "library": "lucide",
+                          "fill": "$text-3"
+                        },
+                        {
+                          "type": "text",
+                          "id": "hLDx8",
+                          "name": "Rest Label",
+                          "fill": "$text-3",
+                          "content": "Lions rest",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Z1ICHC",
+                  "name": "Fight Ravens vs Bears",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 10,
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "gap": 20,
+                  "padding": [
+                    0,
+                    28
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "BbK91",
+                      "name": "Side Ravens",
+                      "width": "fill_container",
+                      "gap": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "xM1SA",
+                          "name": "Mark Ravens",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$g-ravens",
+                          "cornerRadius": 7,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "WnfZz",
+                              "name": "Mark Letter",
+                              "fill": "#FFFFFF",
+                              "content": "R",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "La172",
+                          "name": "Side Name",
+                          "fill": "$text",
+                          "content": "Ravens",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "b0Rur",
+                      "name": "Score",
+                      "width": 130,
+                      "gap": 14,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "D37L6",
+                          "name": "Score A",
+                          "fill": "$text",
+                          "content": "30",
+                          "fontFamily": "$font-display",
+                          "fontSize": 40,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "jnN6j",
+                          "name": "Score Dash",
+                          "fill": "$text-3",
+                          "content": "–",
+                          "fontFamily": "$font-display",
+                          "fontSize": 28,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "qDHwD",
+                          "name": "Score B",
+                          "fill": "$text-3",
+                          "content": "28",
+                          "fontFamily": "$font-display",
+                          "fontSize": 40,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "X1qA10",
+                      "name": "Side Bears",
+                      "width": "fill_container",
+                      "gap": 14,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "b2XlD",
+                          "name": "Side Name",
+                          "fill": "$text-2",
+                          "content": "Bears",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "LFr19",
+                          "name": "Mark Bears",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$g-bears",
+                          "cornerRadius": 7,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Q0LS1",
+                              "name": "Mark Letter",
+                              "fill": "#FFFFFF",
+                              "content": "B",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "YUosN",
+                      "name": "Fight Meta",
+                      "width": 178,
+                      "height": "fill_container",
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "left": 1
+                      },
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        0,
+                        0,
+                        24
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "id": "y69lmC",
+                          "type": "ref",
+                          "ref": "of2Cg",
+                          "name": "Fight Status",
+                          "variant": {
+                            "status": "final"
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "S2YJsh",
+                          "name": "Fight Boards",
+                          "fill": "$text-3",
+                          "content": "2 boards",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "u5j5G",
+                  "name": "Fight Wolves vs Foxes",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 10,
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "gap": 20,
+                  "padding": [
+                    0,
+                    28
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "T2ryzV",
+                      "name": "Side Wolves",
+                      "width": "fill_container",
+                      "gap": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "We0AQ",
+                          "name": "Mark Wolves",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$g-wolves",
+                          "cornerRadius": 7,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "BakUF",
+                              "name": "Mark Letter",
+                              "fill": "#FFFFFF",
+                              "content": "W",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "C4gOq",
+                          "name": "Side Name",
+                          "fill": "$text-2",
+                          "content": "Wolves",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "CUrPk",
+                      "name": "Score",
+                      "width": 130,
+                      "gap": 14,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Cf4XW",
+                          "name": "Score A",
+                          "fill": "$text-3",
+                          "content": "19",
+                          "fontFamily": "$font-display",
+                          "fontSize": 40,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "GDHOD",
+                          "name": "Score Dash",
+                          "fill": "$text-3",
+                          "content": "–",
+                          "fontFamily": "$font-display",
+                          "fontSize": 28,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "GQGxP",
+                          "name": "Score B",
+                          "fill": "$text",
+                          "content": "22",
+                          "fontFamily": "$font-display",
+                          "fontSize": 40,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "GT4vi",
+                      "name": "Side Foxes",
+                      "width": "fill_container",
+                      "gap": 14,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "PW6lh",
+                          "name": "Side Name",
+                          "fill": "$text",
+                          "content": "Foxes",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ASSkX",
+                          "name": "Mark Foxes",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$g-foxes",
+                          "cornerRadius": 7,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "bvWt2",
+                              "name": "Mark Letter",
+                              "fill": "#FFFFFF",
+                              "content": "F",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "nOYLY",
+                      "name": "Fight Meta",
+                      "width": 178,
+                      "height": "fill_container",
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "left": 1
+                      },
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        0,
+                        0,
+                        24
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "id": "EsUS2",
+                          "type": "ref",
+                          "ref": "of2Cg",
+                          "name": "Fight Status",
+                          "variant": {
+                            "status": "final"
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "gvaPo",
+                          "name": "Fight Boards",
+                          "fill": "$text-3",
+                          "content": "1 board",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "D8ltdv",
+              "name": "Round 4 Row",
+              "width": "fill_container",
+              "height": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "EQxr7",
+                  "name": "Round Label",
+                  "width": 220,
+                  "height": "fill_container",
+                  "stroke": "$gold",
+                  "strokeWidth": {
+                    "left": 3
+                  },
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    0,
+                    0,
+                    0,
+                    20
+                  ],
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "PUX2t",
+                      "name": "Round Name",
+                      "fill": "$gold",
+                      "content": "Round 4",
+                      "fontFamily": "$font-display",
+                      "fontSize": 28,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "q6o32",
+                      "name": "Round Date",
+                      "fill": "$gold",
+                      "content": "Tonight",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "HqaKJ",
+                      "name": "Resting",
+                      "gap": 8,
+                      "padding": [
+                        6,
+                        0,
+                        0,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "C6u1BV",
+                          "name": "Rest Icon",
+                          "width": 16,
+                          "height": 16,
+                          "icon": "moon",
+                          "library": "lucide",
+                          "fill": "$text-3"
+                        },
+                        {
+                          "type": "text",
+                          "id": "u9t82S",
+                          "name": "Rest Label",
+                          "fill": "$text-3",
+                          "content": "Ravens rest",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "o4fvmL",
+                  "name": "Fight Lions vs Foxes",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 10,
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "gap": 20,
+                  "padding": [
+                    0,
+                    28
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "YNPpy",
+                      "name": "Side Lions",
+                      "width": "fill_container",
+                      "gap": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "YXoxn",
+                          "name": "Mark Lions",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$g-lions",
+                          "cornerRadius": 7,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "M5h3RU",
+                              "name": "Mark Letter",
+                              "fill": "#FFFFFF",
+                              "content": "L",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "P5Y8j",
+                          "name": "Side Name",
+                          "fill": "$text",
+                          "content": "Lions",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "lqP0e",
+                      "name": "Score",
+                      "width": 130,
+                      "gap": 14,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "dCgEA",
+                          "name": "Score A",
+                          "fill": "$text",
+                          "content": "34",
+                          "fontFamily": "$font-display",
+                          "fontSize": 40,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "oGflv",
+                          "name": "Score Dash",
+                          "fill": "$text-3",
+                          "content": "–",
+                          "fontFamily": "$font-display",
+                          "fontSize": 28,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "f1p8u6",
+                          "name": "Score B",
+                          "fill": "$text-3",
+                          "content": "25",
+                          "fontFamily": "$font-display",
+                          "fontSize": 40,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "cn2sH",
+                      "name": "Side Foxes",
+                      "width": "fill_container",
+                      "gap": 14,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "t3VeE",
+                          "name": "Side Name",
+                          "fill": "$text-2",
+                          "content": "Foxes",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "fXCNf",
+                          "name": "Mark Foxes",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$g-foxes",
+                          "cornerRadius": 7,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "FJ5HK",
+                              "name": "Mark Letter",
+                              "fill": "#FFFFFF",
+                              "content": "F",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ncpmV",
+                      "name": "Fight Meta",
+                      "width": 178,
+                      "height": "fill_container",
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "left": 1
+                      },
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        0,
+                        0,
+                        24
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "id": "YMzwv",
+                          "type": "ref",
+                          "ref": "of2Cg",
+                          "name": "Fight Status",
+                          "variant": {
+                            "status": "final"
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "LJInJ",
+                          "name": "Fight Boards",
+                          "fill": "$text-3",
+                          "content": "1 board",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "a8DXEm",
+                  "name": "Fight Wolves vs Bears",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 10,
+                  "stroke": "$live",
+                  "strokeWidth": 2,
+                  "gap": 20,
+                  "padding": [
+                    0,
+                    28
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ZH5GL",
+                      "name": "Side Wolves",
+                      "width": "fill_container",
+                      "gap": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "g0eKm",
+                          "name": "Mark Wolves",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$g-wolves",
+                          "cornerRadius": 7,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "jhMxG",
+                              "name": "Mark Letter",
+                              "fill": "#FFFFFF",
+                              "content": "W",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "rAwd9",
+                          "name": "Side Name",
+                          "fill": "$text",
+                          "content": "Wolves",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "k3uzw3",
+                      "name": "Score",
+                      "width": 130,
+                      "gap": 14,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "tjxJv",
+                          "name": "Score A",
+                          "fill": "$text",
+                          "content": "12",
+                          "fontFamily": "$font-display",
+                          "fontSize": 40,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "suHOg",
+                          "name": "Score Dash",
+                          "fill": "$text-3",
+                          "content": "–",
+                          "fontFamily": "$font-display",
+                          "fontSize": 28,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Z7Pxt",
+                          "name": "Score B",
+                          "fill": "$text",
+                          "content": "9",
+                          "fontFamily": "$font-display",
+                          "fontSize": 40,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Odq2W",
+                      "name": "Side Bears",
+                      "width": "fill_container",
+                      "gap": 14,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "L01itR",
+                          "name": "Side Name",
+                          "fill": "$text",
+                          "content": "Bears",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "u3DDw1",
+                          "name": "Mark Bears",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$g-bears",
+                          "cornerRadius": 7,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "E9PZX",
+                              "name": "Mark Letter",
+                              "fill": "#FFFFFF",
+                              "content": "B",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "S9iSsL",
+                      "name": "Fight Meta",
+                      "width": 178,
+                      "height": "fill_container",
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "left": 1
+                      },
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        0,
+                        0,
+                        24
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "id": "PYtml",
+                          "type": "ref",
+                          "ref": "of2Cg",
+                          "name": "Fight Status",
+                          "variant": {
+                            "status": "live"
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "xuw1u",
+                          "name": "Fight Boards",
+                          "fill": "$text-3",
+                          "content": "Board 2 live",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "yb395",
+              "name": "Round 5 Row",
+              "width": "fill_container",
+              "height": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "paMDk",
+                  "name": "Round Label",
+                  "width": 220,
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "left": 3
+                  },
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    0,
+                    0,
+                    0,
+                    20
+                  ],
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "cojdm",
+                      "name": "Round Name",
+                      "fill": "$text",
+                      "content": "Round 5",
+                      "fontFamily": "$font-display",
+                      "fontSize": 28,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "X2aR1",
+                      "name": "Round Date",
+                      "fill": "$text-2",
+                      "content": "Sun 20 Dec",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Y0d4DG",
+                      "name": "Resting",
+                      "gap": 8,
+                      "padding": [
+                        6,
+                        0,
+                        0,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "vDLuB",
+                          "name": "Rest Icon",
+                          "width": 16,
+                          "height": 16,
+                          "icon": "moon",
+                          "library": "lucide",
+                          "fill": "$text-3"
+                        },
+                        {
+                          "type": "text",
+                          "id": "gGyP9",
+                          "name": "Rest Label",
+                          "fill": "$text-3",
+                          "content": "Wolves rest",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "P8389c",
+                  "name": "Fight Ravens vs Lions",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 10,
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "gap": 20,
+                  "padding": [
+                    0,
+                    28
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "XI1jm",
+                      "name": "Side Ravens",
+                      "width": "fill_container",
+                      "gap": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "q9kQR",
+                          "name": "Mark Ravens",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$g-ravens",
+                          "cornerRadius": 7,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "AwSZ8",
+                              "name": "Mark Letter",
+                              "fill": "#FFFFFF",
+                              "content": "R",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "apFmR",
+                          "name": "Side Name",
+                          "fill": "$text",
+                          "content": "Ravens",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "EtTJO",
+                      "name": "Score",
+                      "width": 130,
+                      "gap": 14,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "KdTNx",
+                          "name": "Versus",
+                          "fill": "$text-3",
+                          "content": "vs",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "FSZou",
+                      "name": "Side Lions",
+                      "width": "fill_container",
+                      "gap": 14,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "qaesD",
+                          "name": "Side Name",
+                          "fill": "$text",
+                          "content": "Lions",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "P40GYK",
+                          "name": "Mark Lions",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$g-lions",
+                          "cornerRadius": 7,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "dJBSU",
+                              "name": "Mark Letter",
+                              "fill": "#FFFFFF",
+                              "content": "L",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "E8Rte",
+                      "name": "Fight Meta",
+                      "width": 178,
+                      "height": "fill_container",
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "left": 1
+                      },
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        0,
+                        0,
+                        24
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "id": "eJKGJ",
+                          "type": "ref",
+                          "ref": "of2Cg",
+                          "name": "Fight Status",
+                          "variant": {
+                            "status": "upcoming"
+                          },
+                          "descendants": {
+                            "S2Yot": {
+                              "content": "21:00"
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "laCKT",
+                          "name": "Fight Boards",
+                          "fill": "$text-3",
+                          "content": "Starts 21:00",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Z5gEdA",
+                  "name": "Fight Foxes vs Bears",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 10,
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "gap": 20,
+                  "padding": [
+                    0,
+                    28
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ukp2g",
+                      "name": "Side Foxes",
+                      "width": "fill_container",
+                      "gap": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "IQmPy",
+                          "name": "Mark Foxes",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$g-foxes",
+                          "cornerRadius": 7,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "p6mUD8",
+                              "name": "Mark Letter",
+                              "fill": "#FFFFFF",
+                              "content": "F",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "f4neNR",
+                          "name": "Side Name",
+                          "fill": "$text",
+                          "content": "Foxes",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "hljsW",
+                      "name": "Score",
+                      "width": 130,
+                      "gap": 14,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "QfXLN",
+                          "name": "Versus",
+                          "fill": "$text-3",
+                          "content": "vs",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "CbzbJ",
+                      "name": "Side Bears",
+                      "width": "fill_container",
+                      "gap": 14,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "V4I3VC",
+                          "name": "Side Name",
+                          "fill": "$text",
+                          "content": "Bears",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "IbNXN",
+                          "name": "Mark Bears",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$g-bears",
+                          "cornerRadius": 7,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Ciq6H",
+                              "name": "Mark Letter",
+                              "fill": "#FFFFFF",
+                              "content": "B",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "dDyXS",
+                      "name": "Fight Meta",
+                      "width": 178,
+                      "height": "fill_container",
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "left": 1
+                      },
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        0,
+                        0,
+                        24
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "id": "pq8Gu",
+                          "type": "ref",
+                          "ref": "of2Cg",
+                          "name": "Fight Status",
+                          "variant": {
+                            "status": "upcoming"
+                          },
+                          "descendants": {
+                            "S2Yot": {
+                              "content": "21:00"
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "LNL7L",
+                          "name": "Fight Boards",
+                          "fill": "$text-3",
+                          "content": "Starts 22:30",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

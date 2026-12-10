@@ -1,0 +1,4766 @@
+{
+  "type": "frame",
+  "id": "zwPnc",
+  "x": 4080,
+  "y": 1240,
+  "name": "Fight – Players & builds",
+  "clip": true,
+  "width": 1920,
+  "height": 1080,
+  "fill": "$bg",
+  "layout": "vertical",
+  "children": [
+    {
+      "id": "tIwqQ",
+      "type": "ref",
+      "ref": "e4ymdZ",
+      "name": "Site Header",
+      "width": "fill_container",
+      "descendants": {
+        "l5Oajd": {
+          "variant": {
+            "state": "inactive"
+          }
+        },
+        "z2hNx": {
+          "variant": {
+            "state": "active"
+          }
+        },
+        "l1mTr": {
+          "variant": {
+            "state": "inactive"
+          }
+        },
+        "NPXlb": {
+          "variant": {
+            "state": "inactive"
+          }
+        },
+        "HZ3Ur": {
+          "variant": {
+            "state": "inactive"
+          }
+        }
+      }
+    },
+    {
+      "type": "frame",
+      "id": "lvp8s",
+      "name": "Body",
+      "width": "fill_container",
+      "height": "fill_container",
+      "layout": "vertical",
+      "gap": 28,
+      "padding": [
+        44,
+        72,
+        52,
+        72
+      ],
+      "children": [
+        {
+          "type": "frame",
+          "id": "YONFI",
+          "name": "Crumb Row",
+          "width": "fill_container",
+          "height": 44,
+          "gap": 16,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "FbPZ7",
+              "name": "Back Link",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "bWOMV",
+                  "name": "Back Icon",
+                  "width": 18,
+                  "height": 18,
+                  "icon": "arrow-left",
+                  "library": "lucide",
+                  "fill": "$text-2"
+                },
+                {
+                  "type": "text",
+                  "id": "DmVYD",
+                  "name": "Back Label",
+                  "fill": "$text-2",
+                  "content": "Round 1, Sun 6 Dec",
+                  "fontFamily": "$font-body",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "hHdwJ",
+              "name": "Spacer",
+              "width": "fill_container",
+              "height": 1
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Ka2W3",
+          "name": "Fight Hero",
+          "width": "fill_container",
+          "gap": 40,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "BbWNJ",
+              "name": "Hero Wolves",
+              "width": "fill_container",
+              "gap": 20,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "rQJ4x",
+                  "name": "Mark Wolves",
+                  "width": 64,
+                  "height": 64,
+                  "fill": "$g-wolves",
+                  "cornerRadius": 13,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "vcYcS",
+                      "name": "Mark Letter",
+                      "fill": "#FFFFFF",
+                      "content": "W",
+                      "fontFamily": "$font-display",
+                      "fontSize": 36,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "d6e27",
+                  "name": "Hero Text",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "XXGeW",
+                      "name": "Hero Name",
+                      "fill": "$text",
+                      "content": "Martlock Wolves",
+                      "fontFamily": "$font-display",
+                      "fontSize": 40,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "PIj7b",
+                      "name": "Hero Result",
+                      "fill": "$gold",
+                      "content": "Winner, +3 points",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "U6YCJ",
+              "name": "Hero Score",
+              "layout": "vertical",
+              "gap": 2,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "JzF8N",
+                  "name": "Score Line",
+                  "gap": 20,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "o1t04T",
+                      "name": "Score A",
+                      "fill": "$text",
+                      "content": "32",
+                      "lineHeight": 1,
+                      "fontFamily": "$font-display",
+                      "fontSize": 88,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "pyPjl",
+                      "name": "Score Dash",
+                      "fill": "$text-3",
+                      "content": "–",
+                      "fontFamily": "$font-display",
+                      "fontSize": 48,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "M3VmPP",
+                      "name": "Score B",
+                      "fill": "$text-2",
+                      "content": "24",
+                      "lineHeight": 1,
+                      "fontFamily": "$font-display",
+                      "fontSize": 88,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "bh4Xl",
+                  "name": "Score Note",
+                  "fill": "$text-3",
+                  "content": "Kills across 2 boards, 58 minutes",
+                  "fontFamily": "$font-body",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "GnCOb",
+              "name": "Hero Ravens",
+              "width": "fill_container",
+              "gap": 20,
+              "justifyContent": "end",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Z77Eh",
+                  "name": "Hero Text",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "FyPj3",
+                      "name": "Hero Name",
+                      "fill": "$text-2",
+                      "content": "Black Ravens",
+                      "fontFamily": "$font-display",
+                      "fontSize": 40,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "XXXZZ",
+                      "name": "Hero Result",
+                      "fill": "$text-3",
+                      "content": "0 points",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Wk6xs",
+                  "name": "Mark Ravens",
+                  "width": 64,
+                  "height": 64,
+                  "fill": "$g-ravens",
+                  "cornerRadius": 13,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Nok2M",
+                      "name": "Mark Letter",
+                      "fill": "#FFFFFF",
+                      "content": "R",
+                      "fontFamily": "$font-display",
+                      "fontSize": 36,
+                      "fontWeight": "700"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "L6faO",
+          "name": "View Row",
+          "width": "fill_container",
+          "stroke": "$line",
+          "strokeWidth": {
+            "bottom": 1
+          },
+          "gap": 32,
+          "alignItems": "center",
+          "children": [
+            {
+              "id": "L5il58",
+              "type": "ref",
+              "ref": "N4dgO",
+              "name": "Tab Summary",
+              "variant": {
+                "state": "inactive"
+              },
+              "descendants": {
+                "fXYl0": {
+                  "content": "Summary"
+                }
+              }
+            },
+            {
+              "id": "n8ZNh",
+              "type": "ref",
+              "ref": "N4dgO",
+              "name": "Tab Kills",
+              "variant": {
+                "state": "inactive"
+              },
+              "descendants": {
+                "fXYl0": {
+                  "content": "Kills"
+                }
+              }
+            },
+            {
+              "id": "ru94k",
+              "type": "ref",
+              "ref": "N4dgO",
+              "name": "Tab Players & builds",
+              "variant": {
+                "state": "active"
+              },
+              "descendants": {
+                "G3eWhA": {
+                  "content": "Players & builds"
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "i9ADh3",
+              "name": "Spacer",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "zckra",
+              "name": "Board Picker",
+              "fill": "$surface",
+              "cornerRadius": 8,
+              "stroke": "$line",
+              "strokeWidth": 1,
+              "gap": 4,
+              "padding": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "q8J1y",
+                  "name": "Board Option",
+                  "height": 40,
+                  "fill": "$surface-3",
+                  "cornerRadius": 6,
+                  "gap": 8,
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "xbBn2",
+                      "name": "Option Label",
+                      "fill": "$text",
+                      "content": "All boards",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "pxVmR",
+                  "name": "Board Option",
+                  "height": 40,
+                  "fill": "#00000000",
+                  "cornerRadius": 6,
+                  "gap": 8,
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "JrItg",
+                      "name": "Option Label",
+                      "fill": "$text-2",
+                      "content": "Board 1",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "WhYCl",
+                      "name": "Option Time",
+                      "fill": "$text-3",
+                      "content": "21:04–21:38",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "sP7Rx",
+                  "name": "Board Option",
+                  "height": 40,
+                  "fill": "#00000000",
+                  "cornerRadius": 6,
+                  "gap": 8,
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "vwpFa",
+                      "name": "Option Label",
+                      "fill": "$text-2",
+                      "content": "Board 2",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "l9S57",
+                      "name": "Option Time",
+                      "fill": "$text-3",
+                      "content": "21:41–22:02",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "cNKqP",
+          "name": "Players Content",
+          "width": "fill_container",
+          "height": "fill_container",
+          "gap": 28,
+          "children": [
+            {
+              "type": "frame",
+              "id": "z0XrpB",
+              "name": "Wolves Roster Panel",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "$surface",
+              "cornerRadius": 12,
+              "stroke": "$line",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "gap": 16,
+              "padding": [
+                28,
+                32
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "CRR2y",
+                  "name": "Roster Head",
+                  "width": "fill_container",
+                  "gap": 14,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "XVppi",
+                      "name": "Mark Wolves",
+                      "width": 32,
+                      "height": 32,
+                      "fill": "$g-wolves",
+                      "cornerRadius": 6,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "YVoZm",
+                          "name": "Mark Letter",
+                          "fill": "#FFFFFF",
+                          "content": "W",
+                          "fontFamily": "$font-display",
+                          "fontSize": 18,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "rGgFy",
+                      "name": "Roster Title",
+                      "fill": "$text",
+                      "content": "Martlock Wolves",
+                      "fontFamily": "$font-display",
+                      "fontSize": 26,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mDksu",
+                      "name": "Spacer",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "kQrNa",
+                      "name": "Roster Count",
+                      "fill": "$text-3",
+                      "content": "15 players",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jxYGC",
+                  "name": "Comp",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "M3mYM0",
+                      "name": "Role Tanks",
+                      "width": "fill_container",
+                      "fill": "$surface-2",
+                      "cornerRadius": 8,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": [
+                        12,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "C0AV9u",
+                          "name": "Role Line",
+                          "width": "fill_container",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "PSifW",
+                              "name": "Role Name",
+                              "fill": "$text-2",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Tanks",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "EJBqh",
+                              "name": "Role Count",
+                              "fill": "$text",
+                              "content": "2",
+                              "fontFamily": "$font-display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "X6MiSM",
+                          "name": "Role Weapons",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "id": "arUvw",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 30,
+                              "height": 30,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_MAIN_ROCKMACE_KEEPER.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "rpqQ4",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 30,
+                              "height": 30,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_HAMMER_AVALON.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "P3avo",
+                      "name": "Role Healers",
+                      "width": "fill_container",
+                      "fill": "$surface-2",
+                      "cornerRadius": 8,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": [
+                        12,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "OHyfr",
+                          "name": "Role Line",
+                          "width": "fill_container",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "EFmGa",
+                              "name": "Role Name",
+                              "fill": "$text-2",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Healers",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "e5QvkF",
+                              "name": "Role Count",
+                              "fill": "$text",
+                              "content": "3",
+                              "fontFamily": "$font-display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Gd2vw",
+                          "name": "Role Weapons",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "id": "Hw5QH",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 30,
+                              "height": 30,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_MAIN_HOLYSTAFF_AVALON.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "q3Hset",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 30,
+                              "height": 30,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_HOLYSTAFF_HELL.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "T1WDZ0",
+                      "name": "Role Support",
+                      "width": "fill_container",
+                      "fill": "$surface-2",
+                      "cornerRadius": 8,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": [
+                        12,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "dQRmp",
+                          "name": "Role Line",
+                          "width": "fill_container",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "w4vKev",
+                              "name": "Role Name",
+                              "fill": "$text-2",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Support",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "e9HrMM",
+                              "name": "Role Count",
+                              "fill": "$text",
+                              "content": "2",
+                              "fontFamily": "$font-display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "w595QB",
+                          "name": "Role Weapons",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "id": "BVzqm",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 30,
+                              "height": 30,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_ENIGMATICORB_MORGANA.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "xx0X1",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 30,
+                              "height": 30,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_ARCANESTAFF.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "H6ym00",
+                      "name": "Role Melee",
+                      "width": "fill_container",
+                      "fill": "$surface-2",
+                      "cornerRadius": 8,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": [
+                        12,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "jwmhq",
+                          "name": "Role Line",
+                          "width": "fill_container",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "f3MbwE",
+                              "name": "Role Name",
+                              "fill": "$text-2",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Melee",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Iu1Sp",
+                              "name": "Role Count",
+                              "fill": "$text",
+                              "content": "4",
+                              "fontFamily": "$font-display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ORErI",
+                          "name": "Role Weapons",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "id": "hxslg",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 30,
+                              "height": 30,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_CLEAVER_HELL.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "bef3c",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 30,
+                              "height": 30,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_AXE_AVALON.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "SZ12S",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 30,
+                              "height": 30,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_DUALMACE_AVALON.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "B5LTr",
+                      "name": "Role Ranged",
+                      "width": "fill_container",
+                      "fill": "$surface-2",
+                      "cornerRadius": 8,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": [
+                        12,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "hje0u",
+                          "name": "Role Line",
+                          "width": "fill_container",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "q739uy",
+                              "name": "Role Name",
+                              "fill": "$text-2",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Ranged",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "C3Umc",
+                              "name": "Role Count",
+                              "fill": "$text",
+                              "content": "4",
+                              "fontFamily": "$font-display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "pt7Wa",
+                          "name": "Role Weapons",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "id": "FOcLF",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 30,
+                              "height": 30,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_ICECRYSTAL_UNDEAD.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "IlN1T",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 30,
+                              "height": 30,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_BOW_HELL.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "lDukx",
+                  "name": "Roster Table Head",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    8,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "mAIkJ",
+                      "name": "Head Player",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "QNRd7",
+                          "name": "Head Label",
+                          "fill": "$text-3",
+                          "content": "Player",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xNAKU",
+                      "name": "Head Build",
+                      "width": 270,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "y8rPlQ",
+                          "name": "Head Label",
+                          "fill": "$text-3",
+                          "content": "Build",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "NZznB",
+                      "name": "Head Kills",
+                      "width": 56,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "KmpQb",
+                          "name": "Head Label",
+                          "fill": "$text-3",
+                          "content": "Kills",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "h4MKO",
+                      "name": "Head Deaths",
+                      "width": 56,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "RTWEd",
+                          "name": "Head Label",
+                          "fill": "$text-3",
+                          "content": "Deaths",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "cwNZG",
+                      "name": "Head Fame",
+                      "width": 72,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "HE362",
+                          "name": "Head Label",
+                          "fill": "$text-3",
+                          "content": "Damage",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "JKxki",
+                      "name": "Head Healing",
+                      "width": 72,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "StWfZ",
+                          "name": "Head Label",
+                          "fill": "$text-3",
+                          "content": "Healing",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ZTC4E",
+                  "name": "Roster Rows",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Hel6C",
+                      "name": "Player Brakkus",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Y6za6",
+                          "name": "Player Cell",
+                          "width": "fill_container",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "deaDZ",
+                              "name": "Player Name",
+                              "fill": "$text",
+                              "content": "Brakkus",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "ZT3eT",
+                              "name": "MVP Tag",
+                              "fill": "$gold-soft",
+                              "cornerRadius": 4,
+                              "gap": 5,
+                              "padding": [
+                                3,
+                                8
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "IbqtV",
+                                  "name": "MVP Tag Icon",
+                                  "width": 13,
+                                  "height": 13,
+                                  "icon": "crown",
+                                  "library": "lucide",
+                                  "fill": "$gold"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "xELZI",
+                                  "name": "MVP Tag Label",
+                                  "fill": "$gold",
+                                  "content": "MVP DPS",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 13,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "KTHRb",
+                          "name": "Build Cell",
+                          "width": 270,
+                          "gap": 6,
+                          "children": [
+                            {
+                              "id": "QsE2O",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_CLEAVER_HELL.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "QpGvO",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "opacity": 0.5,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": "#00000000"
+                                }
+                              }
+                            },
+                            {
+                              "id": "beDFx",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_HEAD_PLATE_SET3.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "GKU5p",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_ARMOR_PLATE_SET1.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "Qkinn",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_SHOES_PLATE_SET1.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "c7qPwV",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_CAPEITEM_FW_MARTLOCK.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "eq5nZ",
+                          "name": "Kills Cell",
+                          "width": 56,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ngu6x",
+                              "name": "Kills",
+                              "fill": "$text",
+                              "content": "9",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "cldo4",
+                          "name": "Deaths Cell",
+                          "width": 56,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "j41MMA",
+                              "name": "Deaths",
+                              "fill": "$text-2",
+                              "content": "1",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "s2jXd",
+                          "name": "Damage Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "qStMF",
+                              "name": "Damage",
+                              "fill": "$text-2",
+                              "content": "412k",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "KcCfu",
+                          "name": "Healing Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Xg3eU",
+                              "name": "Healing",
+                              "fill": "$text-3",
+                              "content": "–",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "v69N4",
+                      "name": "Player Velmora",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "NXxQj",
+                          "name": "Player Cell",
+                          "width": "fill_container",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "SLNvR",
+                              "name": "Player Name",
+                              "fill": "$text",
+                              "content": "Velmora",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "gwEXs",
+                          "name": "Build Cell",
+                          "width": 270,
+                          "gap": 6,
+                          "children": [
+                            {
+                              "id": "GpsLZ",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_AXE_AVALON.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "bxZ4i",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "opacity": 0.5,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": "#00000000"
+                                }
+                              }
+                            },
+                            {
+                              "id": "Tkiia",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_HEAD_PLATE_SET1.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "JYFUm",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_ARMOR_LEATHER_SET3.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "XYs3k",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_SHOES_LEATHER_SET2.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "V0Rwfa",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_CAPEITEM_UNDEAD.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "boSd5",
+                          "name": "Kills Cell",
+                          "width": 56,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "lxEqa",
+                              "name": "Kills",
+                              "fill": "$text",
+                              "content": "7",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "mM7Zy",
+                          "name": "Deaths Cell",
+                          "width": 56,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "jpz0v",
+                              "name": "Deaths",
+                              "fill": "$text-2",
+                              "content": "2",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "tfqoJ",
+                          "name": "Damage Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "aIJbE",
+                              "name": "Damage",
+                              "fill": "$text-2",
+                              "content": "365k",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "YPdKK",
+                          "name": "Healing Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "fT4iM",
+                              "name": "Healing",
+                              "fill": "$text-3",
+                              "content": "–",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "sjGvs",
+                      "name": "Player Odric",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "M2jEV",
+                          "name": "Player Cell",
+                          "width": "fill_container",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "rHzI5",
+                              "name": "Player Name",
+                              "fill": "$text",
+                              "content": "Odric",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "HPkkg",
+                          "name": "Build Cell",
+                          "width": 270,
+                          "gap": 6,
+                          "children": [
+                            {
+                              "id": "mKVbf",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_ICECRYSTAL_UNDEAD.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "SWYQG",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "opacity": 0.5,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": "#00000000"
+                                }
+                              }
+                            },
+                            {
+                              "id": "V7YBM",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_HEAD_CLOTH_SET2.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "pDN3D",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_ARMOR_CLOTH_SET1.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "jvVVB",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_SHOES_CLOTH_SET1.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "yuL81",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_CAPEITEM_FW_LYMHURST.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "rs2gZ",
+                          "name": "Kills Cell",
+                          "width": 56,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "vKZWa",
+                              "name": "Kills",
+                              "fill": "$text",
+                              "content": "6",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "nTE9t",
+                          "name": "Deaths Cell",
+                          "width": 56,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "cBEB5",
+                              "name": "Deaths",
+                              "fill": "$text-2",
+                              "content": "2",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Ma1d0",
+                          "name": "Damage Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "J4yCBp",
+                              "name": "Damage",
+                              "fill": "$text-2",
+                              "content": "298k",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "VqRWa",
+                          "name": "Healing Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "k8YDN4",
+                              "name": "Healing",
+                              "fill": "$text-2",
+                              "content": "12k",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "tRWU0",
+                      "name": "Player Hadrik",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "EnaIx",
+                          "name": "Player Cell",
+                          "width": "fill_container",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Etsnk",
+                              "name": "Player Name",
+                              "fill": "$text",
+                              "content": "Hadrik",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "I07Zn",
+                          "name": "Build Cell",
+                          "width": 270,
+                          "gap": 6,
+                          "children": [
+                            {
+                              "id": "dvuwx",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_HAMMER_AVALON.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "x4O7p7",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "opacity": 0.5,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": "#00000000"
+                                }
+                              }
+                            },
+                            {
+                              "id": "rzPEL",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_HEAD_PLATE_SET3.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "iA31w",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_ARMOR_PLATE_SET1.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "SQde4",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_SHOES_PLATE_SET1.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "F5bdmW",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_CAPEITEM_FW_MARTLOCK.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "kcmtQ",
+                          "name": "Kills Cell",
+                          "width": 56,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "IaVHA",
+                              "name": "Kills",
+                              "fill": "$text",
+                              "content": "2",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "AtmSn",
+                          "name": "Deaths Cell",
+                          "width": 56,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Nt3JW",
+                              "name": "Deaths",
+                              "fill": "$text-2",
+                              "content": "3",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "gv4KR",
+                          "name": "Damage Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "rR3kg",
+                              "name": "Damage",
+                              "fill": "$text-2",
+                              "content": "140k",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "trmgR",
+                          "name": "Healing Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "l5Isu",
+                              "name": "Healing",
+                              "fill": "$text-3",
+                              "content": "–",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "f80yE",
+                      "name": "Player Sable",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "pZIul",
+                          "name": "Player Cell",
+                          "width": "fill_container",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "O9hjW7",
+                              "name": "Player Name",
+                              "fill": "$text",
+                              "content": "Sable",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "xCbF9",
+                          "name": "Build Cell",
+                          "width": 270,
+                          "gap": 6,
+                          "children": [
+                            {
+                              "id": "iiy4n",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_DUALMACE_AVALON.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "ve6Cr",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "opacity": 0.5,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": "#00000000"
+                                }
+                              }
+                            },
+                            {
+                              "id": "eJAUh",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_HEAD_PLATE_SET1.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "o76qRt",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_ARMOR_CLOTH_SET2.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "uzvGZ",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_SHOES_LEATHER_SET2.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "srs5d",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_CAPEITEM_UNDEAD.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "iYSOw",
+                          "name": "Kills Cell",
+                          "width": 56,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Swnff",
+                              "name": "Kills",
+                              "fill": "$text",
+                              "content": "2",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "E9LBr",
+                          "name": "Deaths Cell",
+                          "width": 56,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ed8MW",
+                              "name": "Deaths",
+                              "fill": "$text-2",
+                              "content": "2",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "uOFMR",
+                          "name": "Damage Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "K5I6R8",
+                              "name": "Damage",
+                              "fill": "$text-2",
+                              "content": "188k",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "hdJ3J",
+                          "name": "Healing Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Q4HQd",
+                              "name": "Healing",
+                              "fill": "$text-3",
+                              "content": "–",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "h5EhZD",
+                      "name": "Player Fenna",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "pJQeh",
+                          "name": "Player Cell",
+                          "width": "fill_container",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "GXEUd",
+                              "name": "Player Name",
+                              "fill": "$text",
+                              "content": "Fenna",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "k40Fv7",
+                          "name": "Build Cell",
+                          "width": 270,
+                          "gap": 6,
+                          "children": [
+                            {
+                              "id": "C1xOP",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_MAIN_HOLYSTAFF_AVALON.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "q5hpPc",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_OFF_BOOK.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "PB95O",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_HEAD_CLOTH_SET2.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "i11zim",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_ARMOR_CLOTH_SET1.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "LSSOh",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_SHOES_CLOTH_SET1.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "G0Xoa",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_CAPEITEM_FW_LYMHURST.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "oHScb",
+                          "name": "Kills Cell",
+                          "width": 56,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "LKBZg",
+                              "name": "Kills",
+                              "fill": "$text",
+                              "content": "0",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "HuZuA",
+                          "name": "Deaths Cell",
+                          "width": 56,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "KT4AV",
+                              "name": "Deaths",
+                              "fill": "$text-2",
+                              "content": "1",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "UsbZB",
+                          "name": "Damage Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "By1OU",
+                              "name": "Damage",
+                              "fill": "$text-2",
+                              "content": "21k",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Glai5",
+                          "name": "Healing Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "gcPnk",
+                              "name": "Healing",
+                              "fill": "$text-2",
+                              "content": "341k",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GerwT",
+                  "name": "Roster Foot",
+                  "width": "fill_container",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "P0yWy",
+                      "name": "Roster Shown",
+                      "fill": "$text-3",
+                      "content": "Top 6 of 15 by kills",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "HRmYJ",
+                      "name": "Spacer",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "I4U5pr",
+                      "name": "All Link",
+                      "gap": 6,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "h4xR2",
+                          "name": "All Label",
+                          "fill": "$gold",
+                          "content": "See all 15",
+                          "fontFamily": "$font-body",
+                          "fontSize": 15,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "icon",
+                          "id": "qCFTL",
+                          "name": "All Icon",
+                          "width": 16,
+                          "height": 16,
+                          "icon": "chevron-right",
+                          "library": "lucide",
+                          "fill": "$gold"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "zX5FB",
+              "name": "Ravens Roster Panel",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "$surface",
+              "cornerRadius": 12,
+              "stroke": "$line",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "gap": 16,
+              "padding": [
+                28,
+                32
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "SFVVR",
+                  "name": "Roster Head",
+                  "width": "fill_container",
+                  "gap": 14,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "vO9KL",
+                      "name": "Mark Ravens",
+                      "width": 32,
+                      "height": 32,
+                      "fill": "$g-ravens",
+                      "cornerRadius": 6,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "C6tdF",
+                          "name": "Mark Letter",
+                          "fill": "#FFFFFF",
+                          "content": "R",
+                          "fontFamily": "$font-display",
+                          "fontSize": 18,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "AESFo",
+                      "name": "Roster Title",
+                      "fill": "$text",
+                      "content": "Black Ravens",
+                      "fontFamily": "$font-display",
+                      "fontSize": 26,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "sNi46",
+                      "name": "Spacer",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "cmFdD",
+                      "name": "Roster Count",
+                      "fill": "$text-3",
+                      "content": "14 players",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "NtPm4",
+                  "name": "Comp",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "tTpzl",
+                      "name": "Role Tanks",
+                      "width": "fill_container",
+                      "fill": "$surface-2",
+                      "cornerRadius": 8,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": [
+                        12,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Q3l2Be",
+                          "name": "Role Line",
+                          "width": "fill_container",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Aman5",
+                              "name": "Role Name",
+                              "fill": "$text-2",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Tanks",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "O8vcPb",
+                              "name": "Role Count",
+                              "fill": "$text",
+                              "content": "2",
+                              "fontFamily": "$font-display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "h5OyK",
+                          "name": "Role Weapons",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "id": "ksshi",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 30,
+                              "height": 30,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_RAM_KEEPER.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "gQa3h",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 30,
+                              "height": 30,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_MAIN_MACE_HELL.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "TuhVY",
+                      "name": "Role Healers",
+                      "width": "fill_container",
+                      "fill": "$surface-2",
+                      "cornerRadius": 8,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": [
+                        12,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "RwYmr",
+                          "name": "Role Line",
+                          "width": "fill_container",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "f5ZvOd",
+                              "name": "Role Name",
+                              "fill": "$text-2",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Healers",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "QfiGh",
+                              "name": "Role Count",
+                              "fill": "$text",
+                              "content": "3",
+                              "fontFamily": "$font-display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ZkUIp",
+                          "name": "Role Weapons",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "id": "NFfot",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 30,
+                              "height": 30,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_MAIN_HOLYSTAFF_AVALON.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "j50QHk",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 30,
+                              "height": 30,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_NATURESTAFF_HELL.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "XnsZs",
+                      "name": "Role Support",
+                      "width": "fill_container",
+                      "fill": "$surface-2",
+                      "cornerRadius": 8,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": [
+                        12,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ZpoIP",
+                          "name": "Role Line",
+                          "width": "fill_container",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "xsEqD",
+                              "name": "Role Name",
+                              "fill": "$text-2",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Support",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "yoIKP",
+                              "name": "Role Count",
+                              "fill": "$text",
+                              "content": "2",
+                              "fontFamily": "$font-display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "nZnX3",
+                          "name": "Role Weapons",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "id": "McnmF",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 30,
+                              "height": 30,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_ARCANESTAFF.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "wXGNC",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 30,
+                              "height": 30,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_CURSEDSTAFF_MORGANA.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "p9CMEy",
+                      "name": "Role Melee",
+                      "width": "fill_container",
+                      "fill": "$surface-2",
+                      "cornerRadius": 8,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": [
+                        12,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "WpDRe",
+                          "name": "Role Line",
+                          "width": "fill_container",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "RO85p",
+                              "name": "Role Name",
+                              "fill": "$text-2",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Melee",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "H8fYlC",
+                              "name": "Role Count",
+                              "fill": "$text",
+                              "content": "3",
+                              "fontFamily": "$font-display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Cc9vB",
+                          "name": "Role Weapons",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "id": "VvtKf",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 30,
+                              "height": 30,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_HARPOON_HELL.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "Q4wc7k",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 30,
+                              "height": 30,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_DUALMACE_AVALON.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "D2dx7a",
+                      "name": "Role Ranged",
+                      "width": "fill_container",
+                      "fill": "$surface-2",
+                      "cornerRadius": 8,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": [
+                        12,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "vNodL",
+                          "name": "Role Line",
+                          "width": "fill_container",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Rs51l",
+                              "name": "Role Name",
+                              "fill": "$text-2",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Ranged",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "z0WyN",
+                              "name": "Role Count",
+                              "fill": "$text",
+                              "content": "4",
+                              "fontFamily": "$font-display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "y6p3fQ",
+                          "name": "Role Weapons",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "id": "z1WLi",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 30,
+                              "height": 30,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_BOW_KEEPER.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "a1Ty0",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 30,
+                              "height": 30,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_BOW_HELL.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "N3XVm",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 30,
+                              "height": 30,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_ICECRYSTAL_UNDEAD.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "dx7fF",
+                  "name": "Roster Table Head",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    8,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "AXo69",
+                      "name": "Head Player",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "VTHqn",
+                          "name": "Head Label",
+                          "fill": "$text-3",
+                          "content": "Player",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Z9oLX5",
+                      "name": "Head Build",
+                      "width": 270,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "x3tvH",
+                          "name": "Head Label",
+                          "fill": "$text-3",
+                          "content": "Build",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "syHRm",
+                      "name": "Head Kills",
+                      "width": 56,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "B6bfC",
+                          "name": "Head Label",
+                          "fill": "$text-3",
+                          "content": "Kills",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "CyjV2",
+                      "name": "Head Deaths",
+                      "width": 56,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "p3RNQE",
+                          "name": "Head Label",
+                          "fill": "$text-3",
+                          "content": "Deaths",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "tZ4JY",
+                      "name": "Head Fame",
+                      "width": 72,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "CwKEj",
+                          "name": "Head Label",
+                          "fill": "$text-3",
+                          "content": "Damage",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "cDHOr",
+                      "name": "Head Healing",
+                      "width": 72,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "hoC7J",
+                          "name": "Head Label",
+                          "fill": "$text-3",
+                          "content": "Healing",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "VzsuR",
+                  "name": "Roster Rows",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "kZwVF",
+                      "name": "Player Kestrel",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "REfZW",
+                          "name": "Player Cell",
+                          "width": "fill_container",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "f5XJiV",
+                              "name": "Player Name",
+                              "fill": "$text",
+                              "content": "Kestrel",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "A9ikqa",
+                          "name": "Build Cell",
+                          "width": 270,
+                          "gap": 6,
+                          "children": [
+                            {
+                              "id": "bNpo0",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_HARPOON_HELL.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "lDLDD",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "opacity": 0.5,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": "#00000000"
+                                }
+                              }
+                            },
+                            {
+                              "id": "VuHjn",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_HEAD_LEATHER_SET1.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "KZ741",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_ARMOR_LEATHER_SET3.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "a0Go53",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_SHOES_LEATHER_SET2.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "I31Epf",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_CAPEITEM_UNDEAD.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "WrsOo",
+                          "name": "Kills Cell",
+                          "width": 56,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "A8qUaK",
+                              "name": "Kills",
+                              "fill": "$text",
+                              "content": "7",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "AfL9a",
+                          "name": "Deaths Cell",
+                          "width": 56,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "eSgMB",
+                              "name": "Deaths",
+                              "fill": "$text-2",
+                              "content": "3",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "bEDgd",
+                          "name": "Damage Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "RlsRg",
+                              "name": "Damage",
+                              "fill": "$text-2",
+                              "content": "318k",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Q7c1RO",
+                          "name": "Healing Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "t0U3Gq",
+                              "name": "Healing",
+                              "fill": "$text-3",
+                              "content": "–",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "lkZyb",
+                      "name": "Player Thorne",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "U9hv5",
+                          "name": "Player Cell",
+                          "width": "fill_container",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "aPM2w",
+                              "name": "Player Name",
+                              "fill": "$text",
+                              "content": "Thorne",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "I8GEi",
+                          "name": "Build Cell",
+                          "width": 270,
+                          "gap": 6,
+                          "children": [
+                            {
+                              "id": "q8R8G",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_BOW_KEEPER.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "T39bN",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "opacity": 0.5,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": "#00000000"
+                                }
+                              }
+                            },
+                            {
+                              "id": "m8Ocx6",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_HEAD_LEATHER_SET1.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "a0WhZ",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_ARMOR_LEATHER_SET3.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "k9wdl",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_SHOES_LEATHER_SET2.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "xTXPO",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_CAPEITEM_FW_LYMHURST.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "lFtj3",
+                          "name": "Kills Cell",
+                          "width": 56,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "oCAfL",
+                              "name": "Kills",
+                              "fill": "$text",
+                              "content": "6",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "OJGj9",
+                          "name": "Deaths Cell",
+                          "width": 56,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "E3abOP",
+                              "name": "Deaths",
+                              "fill": "$text-2",
+                              "content": "3",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Is93Y",
+                          "name": "Damage Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "MA2ou",
+                              "name": "Damage",
+                              "fill": "$text-2",
+                              "content": "287k",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Z0gjRs",
+                          "name": "Healing Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "cvErq",
+                              "name": "Healing",
+                              "fill": "$text-3",
+                              "content": "–",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SneV2",
+                      "name": "Player Nyssa",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "k5l6ak",
+                          "name": "Player Cell",
+                          "width": "fill_container",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Ss1py",
+                              "name": "Player Name",
+                              "fill": "$text",
+                              "content": "Nyssa",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "v74xgW",
+                          "name": "Build Cell",
+                          "width": 270,
+                          "gap": 6,
+                          "children": [
+                            {
+                              "id": "DiK1x",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_ARCANESTAFF.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "syD4K",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "opacity": 0.5,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": "#00000000"
+                                }
+                              }
+                            },
+                            {
+                              "id": "q8TPpu",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_HEAD_CLOTH_SET2.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "jz1Nk",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_ARMOR_CLOTH_SET1.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "HWWQe",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_SHOES_CLOTH_SET1.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "C1s9m",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_CAPEITEM_FW_LYMHURST.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Iabee",
+                          "name": "Kills Cell",
+                          "width": 56,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "h1pj8",
+                              "name": "Kills",
+                              "fill": "$text",
+                              "content": "3",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "VI22W",
+                          "name": "Deaths Cell",
+                          "width": 56,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "d1Q6PY",
+                              "name": "Deaths",
+                              "fill": "$text-2",
+                              "content": "3",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "aA8oJ",
+                          "name": "Damage Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "H9zFXg",
+                              "name": "Damage",
+                              "fill": "$text-2",
+                              "content": "96k",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "hpKak",
+                          "name": "Healing Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "izbr9",
+                              "name": "Healing",
+                              "fill": "$text-2",
+                              "content": "88k",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "saPLN",
+                      "name": "Player Grimhold",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "a6qSf",
+                          "name": "Player Cell",
+                          "width": "fill_container",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "t4S50I",
+                              "name": "Player Name",
+                              "fill": "$text",
+                              "content": "Grimhold",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ETuvG",
+                          "name": "Build Cell",
+                          "width": 270,
+                          "gap": 6,
+                          "children": [
+                            {
+                              "id": "PqIXL",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_RAM_KEEPER.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "G6xplj",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "opacity": 0.5,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": "#00000000"
+                                }
+                              }
+                            },
+                            {
+                              "id": "coIpC",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_HEAD_PLATE_SET3.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "CmkdS",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_ARMOR_PLATE_SET1.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "yvlvy",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_SHOES_PLATE_SET1.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "b60lPp",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_CAPEITEM_FW_MARTLOCK.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "gJSOx",
+                          "name": "Kills Cell",
+                          "width": 56,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "EKEXb",
+                              "name": "Kills",
+                              "fill": "$text",
+                              "content": "1",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "X7oue",
+                          "name": "Deaths Cell",
+                          "width": 56,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Rk8zf",
+                              "name": "Deaths",
+                              "fill": "$text-2",
+                              "content": "3",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "q5SDyw",
+                          "name": "Damage Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "TUN7U",
+                              "name": "Damage",
+                              "fill": "$text-2",
+                              "content": "74k",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "rTuHx",
+                          "name": "Healing Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "TXAaT",
+                              "name": "Healing",
+                              "fill": "$text-3",
+                              "content": "–",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "RADE3",
+                      "name": "Player Isolde",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "AV1tP",
+                          "name": "Player Cell",
+                          "width": "fill_container",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "owHDm",
+                              "name": "Player Name",
+                              "fill": "$text",
+                              "content": "Isolde",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "E193sk",
+                              "name": "MVP Tag",
+                              "fill": "$gold-soft",
+                              "cornerRadius": 4,
+                              "gap": 5,
+                              "padding": [
+                                3,
+                                8
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "uQopA",
+                                  "name": "MVP Tag Icon",
+                                  "width": 13,
+                                  "height": 13,
+                                  "icon": "crown",
+                                  "library": "lucide",
+                                  "fill": "$gold"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "w5fVa",
+                                  "name": "MVP Tag Label",
+                                  "fill": "$gold",
+                                  "content": "MVP Healer",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 13,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "lWkOs",
+                          "name": "Build Cell",
+                          "width": 270,
+                          "gap": 6,
+                          "children": [
+                            {
+                              "id": "Q0tpw",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_MAIN_HOLYSTAFF_AVALON.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "wqHfZ",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_OFF_TORCH.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "ZEl0p",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_HEAD_CLOTH_SET2.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "qEZaf",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_ARMOR_CLOTH_SET2.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "ikjxk",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_SHOES_CLOTH_SET1.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "xYHY8",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_CAPEITEM_UNDEAD.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ZR6jG",
+                          "name": "Kills Cell",
+                          "width": 56,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "REcEX",
+                              "name": "Kills",
+                              "fill": "$text",
+                              "content": "0",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ruLxI",
+                          "name": "Deaths Cell",
+                          "width": 56,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "mhgeI",
+                              "name": "Deaths",
+                              "fill": "$text-2",
+                              "content": "2",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "OWXfM",
+                          "name": "Damage Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "dicT0",
+                              "name": "Damage",
+                              "fill": "$text-2",
+                              "content": "9k",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "IWIKN",
+                          "name": "Healing Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "mfGwQ",
+                              "name": "Healing",
+                              "fill": "$text-2",
+                              "content": "386k",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mQcM1",
+                      "name": "Player Corvin",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "oTcRV",
+                          "name": "Player Cell",
+                          "width": "fill_container",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "HoFL4",
+                              "name": "Player Name",
+                              "fill": "$text",
+                              "content": "Corvin",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "X20YS",
+                          "name": "Build Cell",
+                          "width": 270,
+                          "gap": 6,
+                          "children": [
+                            {
+                              "id": "QaVlD",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_NATURESTAFF_HELL.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "G4e7dK",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "opacity": 0.5,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": "#00000000"
+                                }
+                              }
+                            },
+                            {
+                              "id": "ARpEM",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_HEAD_CLOTH_SET2.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "Fz0ie",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_ARMOR_CLOTH_SET2.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "ZKHtu",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_SHOES_CLOTH_SET1.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "id": "UKJK2",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Slot",
+                              "width": 40,
+                              "height": 40,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_CAPEITEM_UNDEAD.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "t913CF",
+                          "name": "Kills Cell",
+                          "width": 56,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "j4UuuD",
+                              "name": "Kills",
+                              "fill": "$text",
+                              "content": "0",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "x6ppW",
+                          "name": "Deaths Cell",
+                          "width": 56,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "h6HxRb",
+                              "name": "Deaths",
+                              "fill": "$text-2",
+                              "content": "3",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "SI7Ub",
+                          "name": "Damage Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "mqUOK",
+                              "name": "Damage",
+                              "fill": "$text-2",
+                              "content": "30k",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ADjh6",
+                          "name": "Healing Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "wV5mT",
+                              "name": "Healing",
+                              "fill": "$text-2",
+                              "content": "262k",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UK8yo",
+                  "name": "Roster Foot",
+                  "width": "fill_container",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ao63u",
+                      "name": "Roster Shown",
+                      "fill": "$text-3",
+                      "content": "Top 6 of 14 by kills",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "p76E0r",
+                      "name": "Spacer",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "o28OK6",
+                      "name": "All Link",
+                      "gap": 6,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "nBzdz",
+                          "name": "All Label",
+                          "fill": "$gold",
+                          "content": "See all 14",
+                          "fontFamily": "$font-body",
+                          "fontSize": 15,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "icon",
+                          "id": "zWYIv",
+                          "name": "All Icon",
+                          "width": 16,
+                          "height": 16,
+                          "icon": "chevron-right",
+                          "library": "lucide",
+                          "fill": "$gold"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

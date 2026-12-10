@@ -1,0 +1,3948 @@
+{
+  "type": "frame",
+  "id": "ug5l6",
+  "x": 2040,
+  "y": 1240,
+  "name": "Fight – Kills",
+  "clip": true,
+  "width": 1920,
+  "height": 1080,
+  "fill": "$bg",
+  "layout": "vertical",
+  "children": [
+    {
+      "id": "RtbDe",
+      "type": "ref",
+      "ref": "e4ymdZ",
+      "name": "Site Header",
+      "width": "fill_container",
+      "descendants": {
+        "l5Oajd": {
+          "variant": {
+            "state": "inactive"
+          }
+        },
+        "z2hNx": {
+          "variant": {
+            "state": "active"
+          }
+        },
+        "l1mTr": {
+          "variant": {
+            "state": "inactive"
+          }
+        },
+        "NPXlb": {
+          "variant": {
+            "state": "inactive"
+          }
+        },
+        "HZ3Ur": {
+          "variant": {
+            "state": "inactive"
+          }
+        }
+      }
+    },
+    {
+      "type": "frame",
+      "id": "jNqgn",
+      "name": "Body",
+      "width": "fill_container",
+      "height": "fill_container",
+      "layout": "vertical",
+      "gap": 28,
+      "padding": [
+        44,
+        72,
+        52,
+        72
+      ],
+      "children": [
+        {
+          "type": "frame",
+          "id": "CyiZ5",
+          "name": "Crumb Row",
+          "width": "fill_container",
+          "height": 44,
+          "gap": 16,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "aWLRf",
+              "name": "Back Link",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "r8tMTd",
+                  "name": "Back Icon",
+                  "width": 18,
+                  "height": 18,
+                  "icon": "arrow-left",
+                  "library": "lucide",
+                  "fill": "$text-2"
+                },
+                {
+                  "type": "text",
+                  "id": "eomj4",
+                  "name": "Back Label",
+                  "fill": "$text-2",
+                  "content": "Round 1, Sun 6 Dec",
+                  "fontFamily": "$font-body",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "dUFxM",
+              "name": "Spacer",
+              "width": "fill_container",
+              "height": 1
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "S5Ejw",
+          "name": "Fight Hero",
+          "width": "fill_container",
+          "gap": 40,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "fAWmF",
+              "name": "Hero Wolves",
+              "width": "fill_container",
+              "gap": 20,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "SexZ0",
+                  "name": "Mark Wolves",
+                  "width": 64,
+                  "height": 64,
+                  "fill": "$g-wolves",
+                  "cornerRadius": 13,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "xXe0W",
+                      "name": "Mark Letter",
+                      "fill": "#FFFFFF",
+                      "content": "W",
+                      "fontFamily": "$font-display",
+                      "fontSize": 36,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UFT8u",
+                  "name": "Hero Text",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "RbY0x",
+                      "name": "Hero Name",
+                      "fill": "$text",
+                      "content": "Martlock Wolves",
+                      "fontFamily": "$font-display",
+                      "fontSize": 40,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "U3eQt1",
+                      "name": "Hero Result",
+                      "fill": "$gold",
+                      "content": "Winner, +3 points",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "I772ra",
+              "name": "Hero Score",
+              "layout": "vertical",
+              "gap": 2,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "F5IIB",
+                  "name": "Score Line",
+                  "gap": 20,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "c7CDx",
+                      "name": "Score A",
+                      "fill": "$text",
+                      "content": "32",
+                      "lineHeight": 1,
+                      "fontFamily": "$font-display",
+                      "fontSize": 88,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "xwzNG",
+                      "name": "Score Dash",
+                      "fill": "$text-3",
+                      "content": "–",
+                      "fontFamily": "$font-display",
+                      "fontSize": 48,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "RumQ9",
+                      "name": "Score B",
+                      "fill": "$text-2",
+                      "content": "24",
+                      "lineHeight": 1,
+                      "fontFamily": "$font-display",
+                      "fontSize": 88,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "OTBa8",
+                  "name": "Score Note",
+                  "fill": "$text-3",
+                  "content": "Kills across 2 boards, 58 minutes",
+                  "fontFamily": "$font-body",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "lmHfu",
+              "name": "Hero Ravens",
+              "width": "fill_container",
+              "gap": 20,
+              "justifyContent": "end",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "vFkUX",
+                  "name": "Hero Text",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "D5q2O",
+                      "name": "Hero Name",
+                      "fill": "$text-2",
+                      "content": "Black Ravens",
+                      "fontFamily": "$font-display",
+                      "fontSize": 40,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "r5e5gY",
+                      "name": "Hero Result",
+                      "fill": "$text-3",
+                      "content": "0 points",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Zf5HY",
+                  "name": "Mark Ravens",
+                  "width": 64,
+                  "height": 64,
+                  "fill": "$g-ravens",
+                  "cornerRadius": 13,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "fboHD",
+                      "name": "Mark Letter",
+                      "fill": "#FFFFFF",
+                      "content": "R",
+                      "fontFamily": "$font-display",
+                      "fontSize": 36,
+                      "fontWeight": "700"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "xvAyK",
+          "name": "View Row",
+          "width": "fill_container",
+          "stroke": "$line",
+          "strokeWidth": {
+            "bottom": 1
+          },
+          "gap": 32,
+          "alignItems": "center",
+          "children": [
+            {
+              "id": "KCSce",
+              "type": "ref",
+              "ref": "N4dgO",
+              "name": "Tab Summary",
+              "variant": {
+                "state": "inactive"
+              },
+              "descendants": {
+                "fXYl0": {
+                  "content": "Summary"
+                }
+              }
+            },
+            {
+              "id": "uq0uy",
+              "type": "ref",
+              "ref": "N4dgO",
+              "name": "Tab Kills",
+              "variant": {
+                "state": "active"
+              },
+              "descendants": {
+                "G3eWhA": {
+                  "content": "Kills"
+                }
+              }
+            },
+            {
+              "id": "q5qHIs",
+              "type": "ref",
+              "ref": "N4dgO",
+              "name": "Tab Players & builds",
+              "variant": {
+                "state": "inactive"
+              },
+              "descendants": {
+                "fXYl0": {
+                  "content": "Players & builds"
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "vArKG",
+              "name": "Spacer",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "GtiX6",
+              "name": "Board Picker",
+              "fill": "$surface",
+              "cornerRadius": 8,
+              "stroke": "$line",
+              "strokeWidth": 1,
+              "gap": 4,
+              "padding": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Z1Pop8",
+                  "name": "Board Option",
+                  "height": 40,
+                  "fill": "$surface-3",
+                  "cornerRadius": 6,
+                  "gap": 8,
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "VKdYy",
+                      "name": "Option Label",
+                      "fill": "$text",
+                      "content": "All boards",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "WEmwn",
+                  "name": "Board Option",
+                  "height": 40,
+                  "fill": "#00000000",
+                  "cornerRadius": 6,
+                  "gap": 8,
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "a3WmK",
+                      "name": "Option Label",
+                      "fill": "$text-2",
+                      "content": "Board 1",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "C6Idn",
+                      "name": "Option Time",
+                      "fill": "$text-3",
+                      "content": "21:04–21:38",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "H4eYVO",
+                  "name": "Board Option",
+                  "height": 40,
+                  "fill": "#00000000",
+                  "cornerRadius": 6,
+                  "gap": 8,
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Kz0DS",
+                      "name": "Option Label",
+                      "fill": "$text-2",
+                      "content": "Board 2",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "T1rcJ",
+                      "name": "Option Time",
+                      "fill": "$text-3",
+                      "content": "21:41–22:02",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "dWnry",
+          "name": "Kills Content",
+          "width": "fill_container",
+          "height": "fill_container",
+          "gap": 28,
+          "children": [
+            {
+              "type": "frame",
+              "id": "wJ7QL",
+              "name": "Kill Feed Panel",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "$surface",
+              "cornerRadius": 12,
+              "stroke": "$line",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "padding": [
+                28,
+                32
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "eieGX",
+                  "name": "Feed Head",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    0,
+                    0,
+                    16,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "AVqQg",
+                      "name": "Feed Title",
+                      "fill": "$text",
+                      "content": "Kill feed",
+                      "fontFamily": "$font-display",
+                      "fontSize": 26,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "tOPVe",
+                      "name": "Feed Count",
+                      "fill": "$text-3",
+                      "content": "56 kills, newest last",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "y2pIK",
+                      "name": "Spacer",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xlWXo",
+                      "name": "Guild Filter",
+                      "fill": "$bg",
+                      "cornerRadius": 8,
+                      "stroke": "$line",
+                      "strokeWidth": 1,
+                      "gap": 4,
+                      "padding": 4,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "tl8Zl",
+                          "name": "Filter Option",
+                          "height": 36,
+                          "fill": "$surface-3",
+                          "cornerRadius": 6,
+                          "padding": [
+                            0,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "CmeWr",
+                              "name": "Filter Label",
+                              "fill": "$text",
+                              "content": "Both guilds",
+                              "fontFamily": "$font-body",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "cMrVb",
+                          "name": "Filter Option",
+                          "height": 36,
+                          "fill": "#00000000",
+                          "cornerRadius": 6,
+                          "padding": [
+                            0,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "hz2GA",
+                              "name": "Filter Label",
+                              "fill": "$text-2",
+                              "content": "Wolves kills",
+                              "fontFamily": "$font-body",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "nPaDC",
+                          "name": "Filter Option",
+                          "height": 36,
+                          "fill": "#00000000",
+                          "cornerRadius": 6,
+                          "padding": [
+                            0,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "KjICg",
+                              "name": "Filter Label",
+                              "fill": "$text-2",
+                              "content": "Ravens kills",
+                              "fontFamily": "$font-body",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "AJnDt",
+                  "name": "Feed Table Head",
+                  "width": "fill_container",
+                  "height": 36,
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "T8N50Y",
+                      "name": "Head Time",
+                      "width": 120,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "wh74k",
+                          "name": "Head Label",
+                          "fill": "$text-3",
+                          "content": "Time",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "WWODe",
+                      "name": "Head Killer",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "TkJIH",
+                          "name": "Head Label",
+                          "fill": "$text-3",
+                          "content": "Killer",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "rqM6k",
+                      "name": "Head Arrow",
+                      "width": 32,
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "FO5YX",
+                      "name": "Head Victim",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "OCOb9",
+                          "name": "Head Label",
+                          "fill": "$text-3",
+                          "content": "Victim",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "V2laYk",
+                      "name": "Head Fame",
+                      "width": 100,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "b5Lobz",
+                          "name": "Head Label",
+                          "fill": "$text-3",
+                          "content": "Fame",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "q2cAo9",
+                      "name": "Head Victim IP",
+                      "width": 110,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "NELcv",
+                          "name": "Head Label",
+                          "fill": "$text-3",
+                          "content": "Victim IP",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "PsOrB",
+                  "name": "Kill 21:06:12",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "CVIlQ",
+                      "name": "Time Cell",
+                      "width": 120,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "wR710",
+                          "name": "Kill Time",
+                          "fill": "$text-2",
+                          "content": "21:06:12",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "rW14q",
+                      "name": "Killer Cell",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "fAOuu",
+                          "name": "Player",
+                          "width": "fill_container",
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "bKEYV",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Weapon",
+                              "width": 44,
+                              "height": 44,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_CLEAVER_HELL.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Cc5as",
+                              "name": "Player Text",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "M4qbf",
+                                  "name": "Player Name Row",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "hi8zT",
+                                      "name": "Mark Wolves",
+                                      "width": 16,
+                                      "height": 16,
+                                      "fill": "$g-wolves",
+                                      "cornerRadius": 3,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "KNrZq",
+                                          "name": "Mark Letter",
+                                          "fill": "#FFFFFF",
+                                          "content": "W",
+                                          "fontFamily": "$font-display",
+                                          "fontSize": 9,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "sWrZY",
+                                      "name": "Player Name",
+                                      "fill": "$text",
+                                      "content": "Brakkus",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 17,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "DOUd1",
+                                  "name": "Weapon Name",
+                                  "fill": "$text-3",
+                                  "content": "Carving Sword",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Qb4GR",
+                      "name": "Arrow Cell",
+                      "width": 32,
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "udOT0",
+                          "name": "Kill Icon",
+                          "width": 18,
+                          "height": 18,
+                          "icon": "swords",
+                          "library": "lucide",
+                          "fill": "$text-3"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "CAQkh",
+                      "name": "Victim Cell",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Z0V7vh",
+                          "name": "Player",
+                          "width": "fill_container",
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "Z7RaG",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Weapon",
+                              "width": 44,
+                              "height": 44,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_ARCANESTAFF.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "lefbS",
+                              "name": "Player Text",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "kWryk",
+                                  "name": "Player Name Row",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "nbHU7",
+                                      "name": "Mark Ravens",
+                                      "width": 16,
+                                      "height": 16,
+                                      "fill": "$g-ravens",
+                                      "cornerRadius": 3,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "m0rSzZ",
+                                          "name": "Mark Letter",
+                                          "fill": "#FFFFFF",
+                                          "content": "R",
+                                          "fontFamily": "$font-display",
+                                          "fontSize": 9,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "y2DAjz",
+                                      "name": "Player Name",
+                                      "fill": "$text-2",
+                                      "content": "Nyssa",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 17,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "fwiYM",
+                                  "name": "Weapon Name",
+                                  "fill": "$text-3",
+                                  "content": "Great Arcane Staff",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "U4xYc8",
+                      "name": "Fame Cell",
+                      "width": 100,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "a0NSWH",
+                          "name": "Kill Fame",
+                          "fill": "$text",
+                          "content": "412k",
+                          "fontFamily": "$font-display",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "a5yIp9",
+                      "name": "IP Cell",
+                      "width": 110,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "bLJUP",
+                          "name": "Victim IP",
+                          "fill": "$text-2",
+                          "content": "1,421",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Sxe07",
+                  "name": "Kill 21:06:40",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Rc3C3",
+                      "name": "Time Cell",
+                      "width": 120,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "QMPTZ",
+                          "name": "Kill Time",
+                          "fill": "$text-2",
+                          "content": "21:06:40",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "dnP1i",
+                      "name": "Killer Cell",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "zFHqO",
+                          "name": "Player",
+                          "width": "fill_container",
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "J7CAa",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Weapon",
+                              "width": 44,
+                              "height": 44,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_AXE_AVALON.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "mjbnk",
+                              "name": "Player Text",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "VmoPo",
+                                  "name": "Player Name Row",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "w8ooCh",
+                                      "name": "Mark Wolves",
+                                      "width": 16,
+                                      "height": 16,
+                                      "fill": "$g-wolves",
+                                      "cornerRadius": 3,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "rhi3e",
+                                          "name": "Mark Letter",
+                                          "fill": "#FFFFFF",
+                                          "content": "W",
+                                          "fontFamily": "$font-display",
+                                          "fontSize": 9,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "WxSjE",
+                                      "name": "Player Name",
+                                      "fill": "$text",
+                                      "content": "Velmora",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 17,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "IXQEt",
+                                  "name": "Weapon Name",
+                                  "fill": "$text-3",
+                                  "content": "Realmbreaker",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "cjPz5",
+                      "name": "Arrow Cell",
+                      "width": 32,
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "xMLeh",
+                          "name": "Kill Icon",
+                          "width": 18,
+                          "height": 18,
+                          "icon": "swords",
+                          "library": "lucide",
+                          "fill": "$text-3"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "d3QlDH",
+                      "name": "Victim Cell",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "KIZOn",
+                          "name": "Player",
+                          "width": "fill_container",
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "hCQgu",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Weapon",
+                              "width": 44,
+                              "height": 44,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_NATURESTAFF_HELL.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "J5p59",
+                              "name": "Player Text",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "C022Ka",
+                                  "name": "Player Name Row",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "IQtH3",
+                                      "name": "Mark Ravens",
+                                      "width": 16,
+                                      "height": 16,
+                                      "fill": "$g-ravens",
+                                      "cornerRadius": 3,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "s83YO1",
+                                          "name": "Mark Letter",
+                                          "fill": "#FFFFFF",
+                                          "content": "R",
+                                          "fontFamily": "$font-display",
+                                          "fontSize": 9,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "yrW7N",
+                                      "name": "Player Name",
+                                      "fill": "$text-2",
+                                      "content": "Corvin",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 17,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "I9V5oU",
+                                  "name": "Weapon Name",
+                                  "fill": "$text-3",
+                                  "content": "Blight Staff",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "JyGag",
+                      "name": "Fame Cell",
+                      "width": 100,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "vJvfA",
+                          "name": "Kill Fame",
+                          "fill": "$text",
+                          "content": "388k",
+                          "fontFamily": "$font-display",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "M6Sz6h",
+                      "name": "IP Cell",
+                      "width": 110,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "LSxbT",
+                          "name": "Victim IP",
+                          "fill": "$text-2",
+                          "content": "1,398",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "lbxcH",
+                  "name": "Kill 21:07:03",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "wacjI",
+                      "name": "Time Cell",
+                      "width": 120,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "xnaPn",
+                          "name": "Kill Time",
+                          "fill": "$text-2",
+                          "content": "21:07:03",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Fahqn",
+                      "name": "Killer Cell",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "jsUyA",
+                          "name": "Player",
+                          "width": "fill_container",
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "Y2XCKO",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Weapon",
+                              "width": 44,
+                              "height": 44,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_BOW_KEEPER.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "f8vQiU",
+                              "name": "Player Text",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "jwdag",
+                                  "name": "Player Name Row",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "q2h69",
+                                      "name": "Mark Ravens",
+                                      "width": 16,
+                                      "height": 16,
+                                      "fill": "$g-ravens",
+                                      "cornerRadius": 3,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "vBiPF",
+                                          "name": "Mark Letter",
+                                          "fill": "#FFFFFF",
+                                          "content": "R",
+                                          "fontFamily": "$font-display",
+                                          "fontSize": 9,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "fCArl",
+                                      "name": "Player Name",
+                                      "fill": "$text",
+                                      "content": "Thorne",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 17,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "v6pyo",
+                                  "name": "Weapon Name",
+                                  "fill": "$text-3",
+                                  "content": "Bow of Badon",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "i2llH",
+                      "name": "Arrow Cell",
+                      "width": 32,
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "VziTk",
+                          "name": "Kill Icon",
+                          "width": 18,
+                          "height": 18,
+                          "icon": "swords",
+                          "library": "lucide",
+                          "fill": "$text-3"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Gkszj",
+                      "name": "Victim Cell",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ubw3e",
+                          "name": "Player",
+                          "width": "fill_container",
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "POwSi",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Weapon",
+                              "width": 44,
+                              "height": 44,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_HAMMER_AVALON.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "VN464",
+                              "name": "Player Text",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "RDOyY",
+                                  "name": "Player Name Row",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "EKdaH",
+                                      "name": "Mark Wolves",
+                                      "width": 16,
+                                      "height": 16,
+                                      "fill": "$g-wolves",
+                                      "cornerRadius": 3,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "g5uua",
+                                          "name": "Mark Letter",
+                                          "fill": "#FFFFFF",
+                                          "content": "W",
+                                          "fontFamily": "$font-display",
+                                          "fontSize": 9,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "zomiR",
+                                      "name": "Player Name",
+                                      "fill": "$text-2",
+                                      "content": "Hadrik",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 17,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "HPdQK",
+                                  "name": "Weapon Name",
+                                  "fill": "$text-3",
+                                  "content": "Hand of Justice",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "aZJVH",
+                      "name": "Fame Cell",
+                      "width": 100,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "HOIu0",
+                          "name": "Kill Fame",
+                          "fill": "$text",
+                          "content": "455k",
+                          "fontFamily": "$font-display",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "VRQ22",
+                      "name": "IP Cell",
+                      "width": 110,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "uL1Z2",
+                          "name": "Victim IP",
+                          "fill": "$text-2",
+                          "content": "1,440",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "XnYyh",
+                  "name": "Kill 21:07:31",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "gYoaO",
+                      "name": "Time Cell",
+                      "width": 120,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "vio2y",
+                          "name": "Kill Time",
+                          "fill": "$text-2",
+                          "content": "21:07:31",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "usXPj",
+                      "name": "Killer Cell",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "QBdCE",
+                          "name": "Player",
+                          "width": "fill_container",
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "rhZiJ",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Weapon",
+                              "width": 44,
+                              "height": 44,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_CLEAVER_HELL.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "eTsCu",
+                              "name": "Player Text",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "BKjp2",
+                                  "name": "Player Name Row",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "oBpMr",
+                                      "name": "Mark Wolves",
+                                      "width": 16,
+                                      "height": 16,
+                                      "fill": "$g-wolves",
+                                      "cornerRadius": 3,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "wXY6v",
+                                          "name": "Mark Letter",
+                                          "fill": "#FFFFFF",
+                                          "content": "W",
+                                          "fontFamily": "$font-display",
+                                          "fontSize": 9,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "zOLVi",
+                                      "name": "Player Name",
+                                      "fill": "$text",
+                                      "content": "Brakkus",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 17,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "jkEIh",
+                                  "name": "Weapon Name",
+                                  "fill": "$text-3",
+                                  "content": "Carving Sword",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "K2inW",
+                      "name": "Arrow Cell",
+                      "width": 32,
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "v130oT",
+                          "name": "Kill Icon",
+                          "width": 18,
+                          "height": 18,
+                          "icon": "swords",
+                          "library": "lucide",
+                          "fill": "$text-3"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Uypk6",
+                      "name": "Victim Cell",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "I8jsK",
+                          "name": "Player",
+                          "width": "fill_container",
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "Xhjbp",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Weapon",
+                              "width": 44,
+                              "height": 44,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_ENIGMATICORB_MORGANA.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "lSZJg",
+                              "name": "Player Text",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "msyyI",
+                                  "name": "Player Name Row",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "YLKCF",
+                                      "name": "Mark Ravens",
+                                      "width": 16,
+                                      "height": 16,
+                                      "fill": "$g-ravens",
+                                      "cornerRadius": 3,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "s7GhP",
+                                          "name": "Mark Letter",
+                                          "fill": "#FFFFFF",
+                                          "content": "R",
+                                          "fontFamily": "$font-display",
+                                          "fontSize": 9,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "PkjhZ",
+                                      "name": "Player Name",
+                                      "fill": "$text-2",
+                                      "content": "Elowen",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 17,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "tqpUT",
+                                  "name": "Weapon Name",
+                                  "fill": "$text-3",
+                                  "content": "Locus",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Q8yKQ",
+                      "name": "Fame Cell",
+                      "width": 100,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "qsF1G",
+                          "name": "Kill Fame",
+                          "fill": "$text",
+                          "content": "367k",
+                          "fontFamily": "$font-display",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "LTKiH",
+                      "name": "IP Cell",
+                      "width": 110,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "V6cji",
+                          "name": "Victim IP",
+                          "fill": "$text-2",
+                          "content": "1,377",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "xS4qU",
+                  "name": "Kill 21:08:02",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "klBLV",
+                      "name": "Time Cell",
+                      "width": 120,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "tkPxe",
+                          "name": "Kill Time",
+                          "fill": "$text-2",
+                          "content": "21:08:02",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "CeJUx",
+                      "name": "Killer Cell",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "i2C6Z",
+                          "name": "Player",
+                          "width": "fill_container",
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "v6M3d",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Weapon",
+                              "width": 44,
+                              "height": 44,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_RAM_KEEPER.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Eyr8v",
+                              "name": "Player Text",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "yC5vT",
+                                  "name": "Player Name Row",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "aEiYp",
+                                      "name": "Mark Ravens",
+                                      "width": 16,
+                                      "height": 16,
+                                      "fill": "$g-ravens",
+                                      "cornerRadius": 3,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "ZLUWa",
+                                          "name": "Mark Letter",
+                                          "fill": "#FFFFFF",
+                                          "content": "R",
+                                          "fontFamily": "$font-display",
+                                          "fontSize": 9,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "UQTw1",
+                                      "name": "Player Name",
+                                      "fill": "$text",
+                                      "content": "Grimhold",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 17,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "ZHjqv",
+                                  "name": "Weapon Name",
+                                  "fill": "$text-3",
+                                  "content": "Grovekeeper",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "S5GHZI",
+                      "name": "Arrow Cell",
+                      "width": 32,
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "Vl5O1",
+                          "name": "Kill Icon",
+                          "width": 18,
+                          "height": 18,
+                          "icon": "swords",
+                          "library": "lucide",
+                          "fill": "$text-3"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ntyRy",
+                      "name": "Victim Cell",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ZGkHC",
+                          "name": "Player",
+                          "width": "fill_container",
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "M3k0A",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Weapon",
+                              "width": 44,
+                              "height": 44,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_DUALMACE_AVALON.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "V4xVaE",
+                              "name": "Player Text",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "dASh4",
+                                  "name": "Player Name Row",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "h3T7In",
+                                      "name": "Mark Wolves",
+                                      "width": 16,
+                                      "height": 16,
+                                      "fill": "$g-wolves",
+                                      "cornerRadius": 3,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "gteZf",
+                                          "name": "Mark Letter",
+                                          "fill": "#FFFFFF",
+                                          "content": "W",
+                                          "fontFamily": "$font-display",
+                                          "fontSize": 9,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "P63lF",
+                                      "name": "Player Name",
+                                      "fill": "$text-2",
+                                      "content": "Sable",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 17,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "k5DRg",
+                                  "name": "Weapon Name",
+                                  "fill": "$text-3",
+                                  "content": "Oathkeepers",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "oOiuz",
+                      "name": "Fame Cell",
+                      "width": 100,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "eH5OD",
+                          "name": "Kill Fame",
+                          "fill": "$text",
+                          "content": "402k",
+                          "fontFamily": "$font-display",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "abtCU",
+                      "name": "IP Cell",
+                      "width": 110,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "hBkaP",
+                          "name": "Victim IP",
+                          "fill": "$text-2",
+                          "content": "1,409",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CL9KB",
+                  "name": "Kill 21:08:15",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "cL2RV",
+                      "name": "Time Cell",
+                      "width": 120,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Hb2L4",
+                          "name": "Kill Time",
+                          "fill": "$text-2",
+                          "content": "21:08:15",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "O4vxh4",
+                      "name": "Killer Cell",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "suo19",
+                          "name": "Player",
+                          "width": "fill_container",
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "Trqls",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Weapon",
+                              "width": 44,
+                              "height": 44,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_ICECRYSTAL_UNDEAD.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "q2v9w",
+                              "name": "Player Text",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "DKOTQ",
+                                  "name": "Player Name Row",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "ju7zT",
+                                      "name": "Mark Wolves",
+                                      "width": 16,
+                                      "height": 16,
+                                      "fill": "$g-wolves",
+                                      "cornerRadius": 3,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "B5GsNc",
+                                          "name": "Mark Letter",
+                                          "fill": "#FFFFFF",
+                                          "content": "W",
+                                          "fontFamily": "$font-display",
+                                          "fontSize": 9,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "Lvcz8",
+                                      "name": "Player Name",
+                                      "fill": "$text",
+                                      "content": "Odric",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 17,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "XaNsO",
+                                  "name": "Weapon Name",
+                                  "fill": "$text-3",
+                                  "content": "Permafrost Prism",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "v7sO7a",
+                      "name": "Arrow Cell",
+                      "width": 32,
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "hLBav",
+                          "name": "Kill Icon",
+                          "width": 18,
+                          "height": 18,
+                          "icon": "swords",
+                          "library": "lucide",
+                          "fill": "$text-3"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "tOThL",
+                      "name": "Victim Cell",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "SA2Cg",
+                          "name": "Player",
+                          "width": "fill_container",
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "Khy3L",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Weapon",
+                              "width": 44,
+                              "height": 44,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_BOW_KEEPER.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "bp9WV",
+                              "name": "Player Text",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "IZD1C",
+                                  "name": "Player Name Row",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "lq3Bd",
+                                      "name": "Mark Ravens",
+                                      "width": 16,
+                                      "height": 16,
+                                      "fill": "$g-ravens",
+                                      "cornerRadius": 3,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "pdU4m",
+                                          "name": "Mark Letter",
+                                          "fill": "#FFFFFF",
+                                          "content": "R",
+                                          "fontFamily": "$font-display",
+                                          "fontSize": 9,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "t6uXS",
+                                      "name": "Player Name",
+                                      "fill": "$text-2",
+                                      "content": "Thorne",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 17,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "a4Xm5",
+                                  "name": "Weapon Name",
+                                  "fill": "$text-3",
+                                  "content": "Bow of Badon",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "r9xHYH",
+                      "name": "Fame Cell",
+                      "width": 100,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "mZBRJ",
+                          "name": "Kill Fame",
+                          "fill": "$text",
+                          "content": "421k",
+                          "fontFamily": "$font-display",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "gZ4hp",
+                      "name": "IP Cell",
+                      "width": 110,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "AGICw",
+                          "name": "Victim IP",
+                          "fill": "$text-2",
+                          "content": "1,415",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "h3Oyi",
+                  "name": "Kill 21:08:47",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "e8eZD",
+                      "name": "Time Cell",
+                      "width": 120,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Eiz51",
+                          "name": "Kill Time",
+                          "fill": "$text-2",
+                          "content": "21:08:47",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "fzplg",
+                      "name": "Killer Cell",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ew7Sw",
+                          "name": "Player",
+                          "width": "fill_container",
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "OhXUu",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Weapon",
+                              "width": 44,
+                              "height": 44,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_AXE_AVALON.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Wgzn8",
+                              "name": "Player Text",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "AoMtk",
+                                  "name": "Player Name Row",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "CcYCz",
+                                      "name": "Mark Wolves",
+                                      "width": 16,
+                                      "height": 16,
+                                      "fill": "$g-wolves",
+                                      "cornerRadius": 3,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "X6RvgS",
+                                          "name": "Mark Letter",
+                                          "fill": "#FFFFFF",
+                                          "content": "W",
+                                          "fontFamily": "$font-display",
+                                          "fontSize": 9,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "jIJQf",
+                                      "name": "Player Name",
+                                      "fill": "$text",
+                                      "content": "Velmora",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 17,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "URivU",
+                                  "name": "Weapon Name",
+                                  "fill": "$text-3",
+                                  "content": "Realmbreaker",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "UT1wL",
+                      "name": "Arrow Cell",
+                      "width": 32,
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "RONjj",
+                          "name": "Kill Icon",
+                          "width": 18,
+                          "height": 18,
+                          "icon": "swords",
+                          "library": "lucide",
+                          "fill": "$text-3"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "d80Xi",
+                      "name": "Victim Cell",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "doqFk",
+                          "name": "Player",
+                          "width": "fill_container",
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "cy3d5",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Weapon",
+                              "width": 44,
+                              "height": 44,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_HOLYSTAFF_HELL.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "x19n0r",
+                              "name": "Player Text",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "lCiVv",
+                                  "name": "Player Name Row",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "P9RMlh",
+                                      "name": "Mark Ravens",
+                                      "width": 16,
+                                      "height": 16,
+                                      "fill": "$g-ravens",
+                                      "cornerRadius": 3,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "o5RoXf",
+                                          "name": "Mark Letter",
+                                          "fill": "#FFFFFF",
+                                          "content": "R",
+                                          "fontFamily": "$font-display",
+                                          "fontSize": 9,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "e3UaMN",
+                                      "name": "Player Name",
+                                      "fill": "$text-2",
+                                      "content": "Mirelle",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 17,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "Qczdj",
+                                  "name": "Weapon Name",
+                                  "fill": "$text-3",
+                                  "content": "Fallen Staff",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "k13Ce",
+                      "name": "Fame Cell",
+                      "width": 100,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "aQLQI",
+                          "name": "Kill Fame",
+                          "fill": "$text",
+                          "content": "398k",
+                          "fontFamily": "$font-display",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "H02Jj7",
+                      "name": "IP Cell",
+                      "width": 110,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "NeK1q",
+                          "name": "Victim IP",
+                          "fill": "$text-2",
+                          "content": "1,402",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "DBjBu",
+                  "name": "Kill 21:09:20",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "SnvIE",
+                      "name": "Time Cell",
+                      "width": 120,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "mdElZ",
+                          "name": "Kill Time",
+                          "fill": "$text-2",
+                          "content": "21:09:20",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "AWKPk",
+                      "name": "Killer Cell",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "O9hDm",
+                          "name": "Player",
+                          "width": "fill_container",
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "ffHpz",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Weapon",
+                              "width": 44,
+                              "height": 44,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_HARPOON_HELL.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Ee5fb",
+                              "name": "Player Text",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "b1iwH",
+                                  "name": "Player Name Row",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "Hw54i",
+                                      "name": "Mark Ravens",
+                                      "width": 16,
+                                      "height": 16,
+                                      "fill": "$g-ravens",
+                                      "cornerRadius": 3,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "D3ZdVX",
+                                          "name": "Mark Letter",
+                                          "fill": "#FFFFFF",
+                                          "content": "R",
+                                          "fontFamily": "$font-display",
+                                          "fontSize": 9,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "M8wJi",
+                                      "name": "Player Name",
+                                      "fill": "$text",
+                                      "content": "Kestrel",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 17,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "XdVot",
+                                  "name": "Weapon Name",
+                                  "fill": "$text-3",
+                                  "content": "Spirithunter",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ZGHWK",
+                      "name": "Arrow Cell",
+                      "width": 32,
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "nivG6",
+                          "name": "Kill Icon",
+                          "width": 18,
+                          "height": 18,
+                          "icon": "swords",
+                          "library": "lucide",
+                          "fill": "$text-3"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "oNlWu",
+                      "name": "Victim Cell",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "qLDoU",
+                          "name": "Player",
+                          "width": "fill_container",
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "au6rZ",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Weapon",
+                              "width": 44,
+                              "height": 44,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_ICECRYSTAL_UNDEAD.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "hen8m",
+                              "name": "Player Text",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "pSXZE",
+                                  "name": "Player Name Row",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "wZbMm",
+                                      "name": "Mark Wolves",
+                                      "width": 16,
+                                      "height": 16,
+                                      "fill": "$g-wolves",
+                                      "cornerRadius": 3,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "aInGS",
+                                          "name": "Mark Letter",
+                                          "fill": "#FFFFFF",
+                                          "content": "W",
+                                          "fontFamily": "$font-display",
+                                          "fontSize": 9,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "CxTvY",
+                                      "name": "Player Name",
+                                      "fill": "$text-2",
+                                      "content": "Odric",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 17,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "nxLUk",
+                                  "name": "Weapon Name",
+                                  "fill": "$text-3",
+                                  "content": "Permafrost Prism",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "VWZ4o",
+                      "name": "Fame Cell",
+                      "width": 100,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "KvgiT",
+                          "name": "Kill Fame",
+                          "fill": "$text",
+                          "content": "433k",
+                          "fontFamily": "$font-display",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "i7CAOw",
+                      "name": "IP Cell",
+                      "width": 110,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "E03G5N",
+                          "name": "Victim IP",
+                          "fill": "$text-2",
+                          "content": "1,428",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "aIpTK",
+                  "name": "Feed Foot",
+                  "width": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "padding": [
+                    16,
+                    0,
+                    0,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "xAuyZ",
+                      "name": "Feed Shown",
+                      "fill": "$text-3",
+                      "content": "Showing 8 of 56",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "CCXvp",
+                      "name": "Spacer",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "id": "q0M02Q",
+                      "type": "ref",
+                      "ref": "oUkDz",
+                      "name": "Show 25 more Button",
+                      "variant": {
+                        "tone": "secondary",
+                        "state": "default"
+                      },
+                      "height": 40,
+                      "descendants": {
+                        "D0xZpB": {
+                          "content": "Show 25 more"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "lKUQb",
+              "name": "Weapons Panel",
+              "width": 520,
+              "height": "fill_container",
+              "fill": "$surface",
+              "cornerRadius": 12,
+              "stroke": "$line",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "padding": [
+                28,
+                32
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "YIxD0",
+                  "name": "Weapons Head",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    0,
+                    0,
+                    16,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Y51eM",
+                      "name": "Weapons Title",
+                      "fill": "$text",
+                      "content": "Deadliest weapons",
+                      "fontFamily": "$font-display",
+                      "fontSize": 26,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "r81eq",
+                      "name": "Weapons Note",
+                      "fill": "$text-3",
+                      "content": "Kills by the killer's main weapon",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "S1WD8",
+                  "name": "Weapon Carving Sword",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "QhvaM",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Weapon",
+                      "width": 48,
+                      "height": 48,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_CLEAVER_HELL.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "OEINv",
+                      "name": "Weapon Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "w3GrkG",
+                          "name": "Weapon Line",
+                          "width": "fill_container",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "YdubM",
+                              "name": "Mark Wolves",
+                              "width": 16,
+                              "height": 16,
+                              "fill": "$g-wolves",
+                              "cornerRadius": 3,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "HeCQS",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "W",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 9,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "S9SyP",
+                              "name": "Weapon Name",
+                              "fill": "$text",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Carving Sword",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "l2BmHY",
+                              "name": "Weapon Kills",
+                              "fill": "$text",
+                              "content": "24",
+                              "fontFamily": "$font-display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Kg6M4",
+                          "name": "Weapon Bar Track",
+                          "width": "fill_container",
+                          "height": 4,
+                          "fill": "$surface-3",
+                          "cornerRadius": 2,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 2,
+                              "id": "h6ZFd",
+                              "name": "Weapon Bar",
+                              "fill": "$g-wolves",
+                              "width": 380,
+                              "height": 4
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "FlbmY",
+                  "name": "Weapon Realmbreaker",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "Wp5Oe",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Weapon",
+                      "width": 48,
+                      "height": 48,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_AXE_AVALON.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "W9PmA",
+                      "name": "Weapon Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ZUMHP",
+                          "name": "Weapon Line",
+                          "width": "fill_container",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "sZB5W",
+                              "name": "Mark Wolves",
+                              "width": 16,
+                              "height": 16,
+                              "fill": "$g-wolves",
+                              "cornerRadius": 3,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "G49UCt",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "W",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 9,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "EQCQu",
+                              "name": "Weapon Name",
+                              "fill": "$text",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Realmbreaker",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "wuJZt",
+                              "name": "Weapon Kills",
+                              "fill": "$text",
+                              "content": "19",
+                              "fontFamily": "$font-display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "NpplZ",
+                          "name": "Weapon Bar Track",
+                          "width": "fill_container",
+                          "height": 4,
+                          "fill": "$surface-3",
+                          "cornerRadius": 2,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 2,
+                              "id": "CXUjs",
+                              "name": "Weapon Bar",
+                              "fill": "$g-wolves",
+                              "width": 301,
+                              "height": 4
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "xdylJ",
+                  "name": "Weapon Permafrost Prism",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "nhnTW",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Weapon",
+                      "width": 48,
+                      "height": 48,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_ICECRYSTAL_UNDEAD.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "NUZaK",
+                      "name": "Weapon Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "kw3Oa",
+                          "name": "Weapon Line",
+                          "width": "fill_container",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "I2mUh",
+                              "name": "Mark Wolves",
+                              "width": 16,
+                              "height": 16,
+                              "fill": "$g-wolves",
+                              "cornerRadius": 3,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "KYzZk",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "W",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 9,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "bscgw",
+                              "name": "Weapon Name",
+                              "fill": "$text",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Permafrost Prism",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "s8piH4",
+                              "name": "Weapon Kills",
+                              "fill": "$text",
+                              "content": "16",
+                              "fontFamily": "$font-display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "FrG6G",
+                          "name": "Weapon Bar Track",
+                          "width": "fill_container",
+                          "height": 4,
+                          "fill": "$surface-3",
+                          "cornerRadius": 2,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 2,
+                              "id": "bBEqy",
+                              "name": "Weapon Bar",
+                              "fill": "$g-wolves",
+                              "width": 253,
+                              "height": 4
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "fqmzN",
+                  "name": "Weapon Spirithunter",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "FCW74",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Weapon",
+                      "width": 48,
+                      "height": 48,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_HARPOON_HELL.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "OJsEq",
+                      "name": "Weapon Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Ug0Vf",
+                          "name": "Weapon Line",
+                          "width": "fill_container",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "m0vsJ",
+                              "name": "Mark Ravens",
+                              "width": 16,
+                              "height": 16,
+                              "fill": "$g-ravens",
+                              "cornerRadius": 3,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "wr2rC",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "R",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 9,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "Q2kDsq",
+                              "name": "Weapon Name",
+                              "fill": "$text",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Spirithunter",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "TnzjR",
+                              "name": "Weapon Kills",
+                              "fill": "$text",
+                              "content": "14",
+                              "fontFamily": "$font-display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "DiO7S",
+                          "name": "Weapon Bar Track",
+                          "width": "fill_container",
+                          "height": 4,
+                          "fill": "$surface-3",
+                          "cornerRadius": 2,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 2,
+                              "id": "dfqTR",
+                              "name": "Weapon Bar",
+                              "fill": "$g-ravens",
+                              "width": 222,
+                              "height": 4
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "M6Fnsy",
+                  "name": "Weapon Bow of Badon",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "dNYZp",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Weapon",
+                      "width": 48,
+                      "height": 48,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_BOW_KEEPER.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ZcIip",
+                      "name": "Weapon Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Niqkh",
+                          "name": "Weapon Line",
+                          "width": "fill_container",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "U0qPAS",
+                              "name": "Mark Ravens",
+                              "width": 16,
+                              "height": 16,
+                              "fill": "$g-ravens",
+                              "cornerRadius": 3,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "tHPgI",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "R",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 9,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "k70r1L",
+                              "name": "Weapon Name",
+                              "fill": "$text",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Bow of Badon",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "CfUoZ",
+                              "name": "Weapon Kills",
+                              "fill": "$text",
+                              "content": "12",
+                              "fontFamily": "$font-display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Q5j4WJ",
+                          "name": "Weapon Bar Track",
+                          "width": "fill_container",
+                          "height": 4,
+                          "fill": "$surface-3",
+                          "cornerRadius": 2,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 2,
+                              "id": "hpeZi",
+                              "name": "Weapon Bar",
+                              "fill": "$g-ravens",
+                              "width": 190,
+                              "height": 4
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "OgSH1",
+                  "name": "Weapon Grovekeeper",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "w5B56",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Weapon",
+                      "width": 48,
+                      "height": 48,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_RAM_KEEPER.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "K4ckS",
+                      "name": "Weapon Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "LJgvo",
+                          "name": "Weapon Line",
+                          "width": "fill_container",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "mrcvO",
+                              "name": "Mark Ravens",
+                              "width": 16,
+                              "height": 16,
+                              "fill": "$g-ravens",
+                              "cornerRadius": 3,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "WyEAk",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "R",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 9,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "bnWqf",
+                              "name": "Weapon Name",
+                              "fill": "$text",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Grovekeeper",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "e9JOtY",
+                              "name": "Weapon Kills",
+                              "fill": "$text",
+                              "content": "9",
+                              "fontFamily": "$font-display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "pXwcG",
+                          "name": "Weapon Bar Track",
+                          "width": "fill_container",
+                          "height": 4,
+                          "fill": "$surface-3",
+                          "cornerRadius": 2,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 2,
+                              "id": "UPboT",
+                              "name": "Weapon Bar",
+                              "fill": "$g-ravens",
+                              "width": 143,
+                              "height": 4
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "L1XBms",
+                  "name": "Weapon Damnation Staff",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "PldJJ",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Weapon",
+                      "width": 48,
+                      "height": 48,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_CURSEDSTAFF_MORGANA.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "EjQMo",
+                      "name": "Weapon Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "zFhbU",
+                          "name": "Weapon Line",
+                          "width": "fill_container",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "QprKR",
+                              "name": "Mark Ravens",
+                              "width": 16,
+                              "height": 16,
+                              "fill": "$g-ravens",
+                              "cornerRadius": 3,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "fL7iP",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "R",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 9,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "fRp3p",
+                              "name": "Weapon Name",
+                              "fill": "$text",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Damnation Staff",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "KQAsJ",
+                              "name": "Weapon Kills",
+                              "fill": "$text",
+                              "content": "8",
+                              "fontFamily": "$font-display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "DVbdD",
+                          "name": "Weapon Bar Track",
+                          "width": "fill_container",
+                          "height": 4,
+                          "fill": "$surface-3",
+                          "cornerRadius": 2,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 2,
+                              "id": "tOXhU",
+                              "name": "Weapon Bar",
+                              "fill": "$g-ravens",
+                              "width": 127,
+                              "height": 4
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

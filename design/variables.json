@@ -1,0 +1,86 @@
+{
+  "line": {
+    "type": "color",
+    "value": "#3A3229"
+  },
+  "line-strong": {
+    "type": "color",
+    "value": "#55493C"
+  },
+  "gold": {
+    "type": "color",
+    "value": "#F0A43A"
+  },
+  "gold-soft": {
+    "type": "color",
+    "value": "#F0A43A1F"
+  },
+  "bg": {
+    "type": "color",
+    "value": "#15120F"
+  },
+  "surface": {
+    "type": "color",
+    "value": "#1E1A16"
+  },
+  "surface-2": {
+    "type": "color",
+    "value": "#28231E"
+  },
+  "surface-3": {
+    "type": "color",
+    "value": "#332C25"
+  },
+  "text": {
+    "type": "color",
+    "value": "#F3EDE4"
+  },
+  "text-2": {
+    "type": "color",
+    "value": "#BCB2A3"
+  },
+  "text-3": {
+    "type": "color",
+    "value": "#978B7B"
+  },
+  "action": {
+    "type": "color",
+    "value": "#E0552E"
+  },
+  "action-hover": {
+    "type": "color",
+    "value": "#EC6B44"
+  },
+  "live": {
+    "type": "color",
+    "value": "#F0503C"
+  },
+  "g-wolves": {
+    "type": "color",
+    "value": "#C84B3B"
+  },
+  "g-ravens": {
+    "type": "color",
+    "value": "#4F80C2"
+  },
+  "g-lions": {
+    "type": "color",
+    "value": "#2A9D96"
+  },
+  "g-bears": {
+    "type": "color",
+    "value": "#86A040"
+  },
+  "g-foxes": {
+    "type": "color",
+    "value": "#9469C0"
+  },
+  "font-display": {
+    "type": "string",
+    "value": "Barlow Condensed"
+  },
+  "font-body": {
+    "type": "string",
+    "value": "Barlow"
+  }
+}

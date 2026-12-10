@@ -1,0 +1,23 @@
+.overview-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:18px}
+.league-panel{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:20px;min-width:0}
+.panel-title{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:16px}
+.panel-title h2,.turn-card h3{font:600 28px var(--font-display),sans-serif;margin:0}
+.panel-title a,.turn-card a{color:var(--gold)}
+.feature-score{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:24px 0}
+.feature-score strong{font:700 clamp(38px,5vw,62px) var(--font-display),sans-serif;color:var(--gold);white-space:nowrap}
+.feature-score .guild-label{max-width:38%}
+.feature-score .guild-label:last-child{flex-direction:row-reverse;text-align:right}
+.guild-label{display:inline-flex;gap:9px;align-items:center;overflow-wrap:anywhere}
+.guild-label .guild-mark{width:34px;height:34px}
+.standing-table td,.standing-table th{padding:10px 12px}
+.status-tag{display:inline-flex;border:1px solid var(--line-strong);color:var(--text-2);border-radius:4px;padding:5px 8px;font-size:13px}
+.turn-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.turn-card h3{font-size:23px}
+.turn-card a{display:block;margin-top:12px}
+.turn-card p{margin:8px 0 0}
+.roster-panel{grid-column:1/-1;border-top:1px solid var(--line);padding:16px 0;min-width:0}
+.roster-panel form{max-width:460px;margin-top:12px}
+.rules-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:22px;align-items:start}
+.rules-grid .rule-list{margin-top:0}
+@media(max-width:850px){.turn-strip{grid-template-columns:repeat(auto-fit,minmax(135px,1fr))}.overview-grid,.rules-grid{grid-template-columns:1fr}}
+@media(max-width:460px){.feature-score .guild-label,.feature-score .guild-label:last-child{flex-direction:column;text-align:center}.league-panel{padding:14px}}

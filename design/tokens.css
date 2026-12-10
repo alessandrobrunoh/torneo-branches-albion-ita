@@ -1,0 +1,24 @@
+/* Generato da scripts/extract-design.mjs. */
+:root {
+  --line: #3A3229;
+  --line-strong: #55493C;
+  --gold: #F0A43A;
+  --gold-soft: #F0A43A1F;
+  --bg: #15120F;
+  --surface: #1E1A16;
+  --surface-2: #28231E;
+  --surface-3: #332C25;
+  --text: #F3EDE4;
+  --text-2: #BCB2A3;
+  --text-3: #978B7B;
+  --action: #E0552E;
+  --action-hover: #EC6B44;
+  --live: #F0503C;
+  --g-wolves: #C84B3B;
+  --g-ravens: #4F80C2;
+  --g-lions: #2A9D96;
+  --g-bears: #86A040;
+  --g-foxes: #9469C0;
+  --font-display: "Barlow Condensed";
+  --font-body: "Barlow";
+}

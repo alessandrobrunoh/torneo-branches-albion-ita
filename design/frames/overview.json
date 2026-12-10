@@ -1,0 +1,2346 @@
+{
+  "type": "frame",
+  "id": "R4yaI",
+  "x": 0,
+  "y": 0,
+  "name": "Overview",
+  "clip": true,
+  "width": 1920,
+  "height": 1080,
+  "fill": "$bg",
+  "layout": "vertical",
+  "children": [
+    {
+      "id": "cdTMh",
+      "type": "ref",
+      "ref": "e4ymdZ",
+      "name": "Site Header",
+      "width": "fill_container",
+      "descendants": {
+        "l5Oajd": {
+          "variant": {
+            "state": "active"
+          }
+        },
+        "z2hNx": {
+          "variant": {
+            "state": "inactive"
+          }
+        },
+        "l1mTr": {
+          "variant": {
+            "state": "inactive"
+          }
+        },
+        "NPXlb": {
+          "variant": {
+            "state": "inactive"
+          }
+        },
+        "HZ3Ur": {
+          "variant": {
+            "state": "inactive"
+          }
+        }
+      }
+    },
+    {
+      "type": "frame",
+      "id": "V2pmur",
+      "name": "Body",
+      "width": "fill_container",
+      "height": "fill_container",
+      "layout": "vertical",
+      "gap": 36,
+      "padding": [
+        44,
+        72,
+        52,
+        72
+      ],
+      "children": [
+        {
+          "type": "frame",
+          "id": "zhsl3",
+          "name": "Page Title",
+          "layout": "vertical",
+          "gap": 10,
+          "children": [
+            {
+              "type": "text",
+              "id": "rzUOf",
+              "name": "Title",
+              "fill": "$text",
+              "content": "Round 4 is on tonight",
+              "lineHeight": 1.05,
+              "fontFamily": "$font-display",
+              "fontSize": 56,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "FbyH5",
+              "name": "Subtitle",
+              "fill": "$text-2",
+              "content": "Five guilds, everyone fights everyone once. Most points after round 5 takes the crown.",
+              "fontFamily": "$font-body",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "tn8wh",
+          "name": "Main Row",
+          "width": "fill_container",
+          "height": 352,
+          "gap": 36,
+          "children": [
+            {
+              "type": "frame",
+              "id": "qAoQ8",
+              "name": "Live Fight Panel",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "$surface",
+              "cornerRadius": 12,
+              "stroke": "$line",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "padding": [
+                32,
+                40
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "d6OP2I",
+                  "name": "Live Head",
+                  "width": "fill_container",
+                  "gap": 14,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "Clewu",
+                      "type": "ref",
+                      "ref": "of2Cg",
+                      "name": "Live Badge",
+                      "variant": {
+                        "status": "live"
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "kcAXk",
+                      "name": "Live Note",
+                      "fill": "$text-2",
+                      "content": "Board 2 in progress, started 21:41",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "B4AWyK",
+                      "name": "Spacer",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "Y0oWjI",
+                      "name": "Live Round",
+                      "fill": "$text-3",
+                      "content": "Round 4, second fight",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "IzBjZ",
+                  "name": "Matchup",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "gap": 32,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "FRIXs",
+                      "name": "Side Wolves",
+                      "width": "fill_container",
+                      "gap": 20,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "yGHFV",
+                          "name": "Mark Wolves",
+                          "width": 64,
+                          "height": 64,
+                          "fill": "$g-wolves",
+                          "cornerRadius": 13,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "nXQyI",
+                              "name": "Mark Letter",
+                              "fill": "#FFFFFF",
+                              "content": "W",
+                              "fontFamily": "$font-display",
+                              "fontSize": 36,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "tHGXZ",
+                          "name": "Side Text",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "dysXI",
+                              "name": "Side Name",
+                              "fill": "$text",
+                              "content": "Martlock Wolves",
+                              "fontFamily": "$font-display",
+                              "fontSize": 34,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "p2Zek",
+                              "name": "Side Record",
+                              "fill": "$text-3",
+                              "content": "2 wins, 1 loss",
+                              "fontFamily": "$font-body",
+                              "fontSize": 16,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "vxbg2",
+                      "name": "Live Score",
+                      "gap": 20,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "XNO7h",
+                          "name": "Score A",
+                          "fill": "$text",
+                          "content": "12",
+                          "lineHeight": 1,
+                          "fontFamily": "$font-display",
+                          "fontSize": 104,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "B5mtJ",
+                          "name": "Score Dash",
+                          "fill": "$text-3",
+                          "content": "–",
+                          "fontFamily": "$font-display",
+                          "fontSize": 56,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "IUR0k",
+                          "name": "Score B",
+                          "fill": "$text",
+                          "content": "9",
+                          "lineHeight": 1,
+                          "fontFamily": "$font-display",
+                          "fontSize": 104,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SYpkW",
+                      "name": "Side Bears",
+                      "width": "fill_container",
+                      "gap": 20,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "xZw6k",
+                          "name": "Side Text",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "alignItems": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "rCe57",
+                              "name": "Side Name",
+                              "fill": "$text",
+                              "content": "Fort Sterling Bears",
+                              "textAlign": "right",
+                              "fontFamily": "$font-display",
+                              "fontSize": 34,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "bXU5v",
+                              "name": "Side Record",
+                              "fill": "$text-3",
+                              "content": "1 win, 1 loss",
+                              "fontFamily": "$font-body",
+                              "fontSize": 16,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "xKFwk",
+                          "name": "Mark Bears",
+                          "width": 64,
+                          "height": 64,
+                          "fill": "$g-bears",
+                          "cornerRadius": 13,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "VA79h",
+                              "name": "Mark Letter",
+                              "fill": "#FFFFFF",
+                              "content": "B",
+                              "fontFamily": "$font-display",
+                              "fontSize": 36,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "G3COF",
+                  "name": "Live Foot",
+                  "width": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 28,
+                  "padding": [
+                    24,
+                    0,
+                    0,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "nZebK",
+                      "name": "Earlier Fight",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "RRRDu",
+                          "name": "Earlier Label",
+                          "fill": "$text-3",
+                          "content": "Earlier tonight",
+                          "fontFamily": "$font-body",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Z9ldy",
+                          "name": "Guild Lions",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "KehPU",
+                              "name": "Mark Lions",
+                              "width": 24,
+                              "height": 24,
+                              "fill": "$g-lions",
+                              "cornerRadius": 5,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "o1Vbo5",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "L",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 13,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "hg9Ht",
+                              "name": "Guild Name",
+                              "fill": "$text",
+                              "content": "Lions",
+                              "fontFamily": "$font-body",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "pMquJ",
+                          "name": "Earlier Score",
+                          "fill": "$text",
+                          "content": "34 – 25",
+                          "fontFamily": "$font-display",
+                          "fontSize": 22,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "bdKD6",
+                          "name": "Guild Foxes",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "MHPmP",
+                              "name": "Mark Foxes",
+                              "width": 24,
+                              "height": 24,
+                              "fill": "$g-foxes",
+                              "cornerRadius": 5,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "gXUTD",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "F",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 13,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "W1Xxd",
+                              "name": "Guild Name",
+                              "fill": "$text-2",
+                              "content": "Foxes",
+                              "fontFamily": "$font-body",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "NY5UV",
+                      "name": "Spacer",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "id": "Iowvy",
+                      "type": "ref",
+                      "ref": "oUkDz",
+                      "name": "Open live fight Button",
+                      "variant": {
+                        "tone": "primary",
+                        "state": "default"
+                      },
+                      "descendants": {
+                        "EBfBy": {
+                          "enabled": true,
+                          "icon": "radio"
+                        },
+                        "p4R9dY": {
+                          "content": "Open live fight"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "bcfDX",
+              "name": "Standings Panel",
+              "width": 620,
+              "height": "fill_container",
+              "fill": "$surface",
+              "cornerRadius": 12,
+              "stroke": "$line",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "padding": [
+                24,
+                28
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "d25mag",
+                  "name": "Standings Head",
+                  "width": "fill_container",
+                  "padding": [
+                    0,
+                    0,
+                    12,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "leusQ",
+                      "name": "Standings Title",
+                      "fill": "$text",
+                      "content": "Standings",
+                      "fontFamily": "$font-display",
+                      "fontSize": 28,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "O1mQxX",
+                      "name": "Spacer",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "hjf4F",
+                      "name": "Standings Note",
+                      "fill": "$text-3",
+                      "content": "3 points per win",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Plrd2",
+                  "name": "Table Head",
+                  "width": "fill_container",
+                  "height": 32,
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "XZ97V",
+                      "name": "# Cell",
+                      "width": 32,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "gdfID",
+                          "name": "Head Label",
+                          "fill": "$text-3",
+                          "content": "#",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "AVTX3",
+                      "name": "Guild Cell",
+                      "width": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "PQvYv",
+                          "name": "Head Label",
+                          "fill": "$text-3",
+                          "content": "Guild",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "TVmnC",
+                      "name": "Won–lost Cell",
+                      "width": 88,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "NzWi1",
+                          "name": "Head Label",
+                          "fill": "$text-3",
+                          "content": "Won–lost",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "OUph7",
+                      "name": "Kill diff. Cell",
+                      "width": 88,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Il6bf",
+                          "name": "Head Label",
+                          "fill": "$text-3",
+                          "content": "Kill diff.",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "UpFeE",
+                      "name": "Points Cell",
+                      "width": 64,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "TJFOI",
+                          "name": "Head Label",
+                          "fill": "$text-3",
+                          "content": "Points",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "rXtQ8",
+                  "name": "Row Wolves",
+                  "width": "fill_container",
+                  "height": 44,
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "h3R4vd",
+                      "name": "# Cell",
+                      "width": 32,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ACHyE",
+                          "name": "Rank",
+                          "fill": "$gold",
+                          "content": "1",
+                          "fontFamily": "$font-display",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mXqW7",
+                      "name": "Guild Cell",
+                      "width": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "s27Z3U",
+                          "name": "Guild Wolves",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "KETPL",
+                              "name": "Mark Wolves",
+                              "width": 28,
+                              "height": 28,
+                              "fill": "$g-wolves",
+                              "cornerRadius": 6,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "m5SmRQ",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "W",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 16,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "ZFseT",
+                              "name": "Guild Name",
+                              "fill": "$text",
+                              "content": "Martlock Wolves",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "AsYm6",
+                      "name": "Won–lost Cell",
+                      "width": 88,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "SiAnx",
+                          "name": "Record",
+                          "fill": "$text-2",
+                          "content": "2–1",
+                          "fontFamily": "$font-body",
+                          "fontSize": 17,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "k94fm",
+                      "name": "Kill diff. Cell",
+                      "width": 88,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "S8qgRB",
+                          "name": "Diff",
+                          "fill": "$text-2",
+                          "content": "+16",
+                          "fontFamily": "$font-body",
+                          "fontSize": 17,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "LmrSZ",
+                      "name": "Points Cell",
+                      "width": 64,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ohG6Q",
+                          "name": "Points",
+                          "fill": "$text",
+                          "content": "6",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "L1HD7",
+                  "name": "Row Ravens",
+                  "width": "fill_container",
+                  "height": 44,
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "j4taTD",
+                      "name": "# Cell",
+                      "width": 32,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "yfHfz",
+                          "name": "Rank",
+                          "fill": "$text-3",
+                          "content": "2",
+                          "fontFamily": "$font-display",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xpAIc",
+                      "name": "Guild Cell",
+                      "width": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "kJHFy",
+                          "name": "Guild Ravens",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "vKWS9",
+                              "name": "Mark Ravens",
+                              "width": 28,
+                              "height": 28,
+                              "fill": "$g-ravens",
+                              "cornerRadius": 6,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "C07WlI",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "R",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 16,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "VtyL9",
+                              "name": "Guild Name",
+                              "fill": "$text",
+                              "content": "Black Ravens",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "a5y9Y",
+                      "name": "Won–lost Cell",
+                      "width": 88,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "TnyqR",
+                          "name": "Record",
+                          "fill": "$text-2",
+                          "content": "2–1",
+                          "fontFamily": "$font-body",
+                          "fontSize": 17,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "QxIsw",
+                      "name": "Kill diff. Cell",
+                      "width": 88,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "axgRf",
+                          "name": "Diff",
+                          "fill": "$text-2",
+                          "content": "+2",
+                          "fontFamily": "$font-body",
+                          "fontSize": 17,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Y8A1Cl",
+                      "name": "Points Cell",
+                      "width": 64,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "vb5z9",
+                          "name": "Points",
+                          "fill": "$text",
+                          "content": "6",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "gwb1i",
+                  "name": "Row Bears",
+                  "width": "fill_container",
+                  "height": 44,
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "NPPKP",
+                      "name": "# Cell",
+                      "width": 32,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "FN3F3",
+                          "name": "Rank",
+                          "fill": "$text-3",
+                          "content": "3",
+                          "fontFamily": "$font-display",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "XDWqj",
+                      "name": "Guild Cell",
+                      "width": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "E60oi",
+                          "name": "Guild Bears",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "VLP9X",
+                              "name": "Mark Bears",
+                              "width": 28,
+                              "height": 28,
+                              "fill": "$g-bears",
+                              "cornerRadius": 6,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "YikAl",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "B",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 16,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "zgRWs",
+                              "name": "Guild Name",
+                              "fill": "$text",
+                              "content": "Fort Sterling Bears",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "B5tFl",
+                      "name": "Won–lost Cell",
+                      "width": 88,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Ruggu",
+                          "name": "Record",
+                          "fill": "$text-2",
+                          "content": "1–1",
+                          "fontFamily": "$font-body",
+                          "fontSize": 17,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "K0roYi",
+                      "name": "Kill diff. Cell",
+                      "width": 88,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "A5QZR",
+                          "name": "Diff",
+                          "fill": "$text-2",
+                          "content": "0",
+                          "fontFamily": "$font-body",
+                          "fontSize": 17,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "B4EVFV",
+                      "name": "Points Cell",
+                      "width": 64,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "eotJj",
+                          "name": "Points",
+                          "fill": "$text",
+                          "content": "3",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "T03g6",
+                  "name": "Row Lions",
+                  "width": "fill_container",
+                  "height": 44,
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ah7oS",
+                      "name": "# Cell",
+                      "width": 32,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "hv5w7",
+                          "name": "Rank",
+                          "fill": "$text-3",
+                          "content": "4",
+                          "fontFamily": "$font-display",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qWjPp",
+                      "name": "Guild Cell",
+                      "width": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "z9RUT",
+                          "name": "Guild Lions",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Mg8dO",
+                              "name": "Mark Lions",
+                              "width": 28,
+                              "height": 28,
+                              "fill": "$g-lions",
+                              "cornerRadius": 6,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "AOp8q",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "L",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 16,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "YXTxv",
+                              "name": "Guild Name",
+                              "fill": "$text",
+                              "content": "Caerleon Lions",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "QSsgo",
+                      "name": "Won–lost Cell",
+                      "width": 88,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "VN3gV",
+                          "name": "Record",
+                          "fill": "$text-2",
+                          "content": "1–2",
+                          "fontFamily": "$font-body",
+                          "fontSize": 17,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "GtFP2",
+                      "name": "Kill diff. Cell",
+                      "width": 88,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "yro0L",
+                          "name": "Diff",
+                          "fill": "$text-2",
+                          "content": "-4",
+                          "fontFamily": "$font-body",
+                          "fontSize": 17,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "yomrw",
+                      "name": "Points Cell",
+                      "width": 64,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "zKUbx",
+                          "name": "Points",
+                          "fill": "$text",
+                          "content": "3",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "eBQRQ",
+                  "name": "Row Foxes",
+                  "width": "fill_container",
+                  "height": 44,
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "HfFRg",
+                      "name": "# Cell",
+                      "width": 32,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "JMlUp",
+                          "name": "Rank",
+                          "fill": "$text-3",
+                          "content": "5",
+                          "fontFamily": "$font-display",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "vooJX",
+                      "name": "Guild Cell",
+                      "width": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "TLRhi",
+                          "name": "Guild Foxes",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "hRwSf",
+                              "name": "Mark Foxes",
+                              "width": 28,
+                              "height": 28,
+                              "fill": "$g-foxes",
+                              "cornerRadius": 6,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "CO0ww",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "F",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 16,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "dvMH0",
+                              "name": "Guild Name",
+                              "fill": "$text",
+                              "content": "Lymhurst Foxes",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "nGNTh",
+                      "name": "Won–lost Cell",
+                      "width": 88,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "FfHN8",
+                          "name": "Record",
+                          "fill": "$text-2",
+                          "content": "1–2",
+                          "fontFamily": "$font-body",
+                          "fontSize": 17,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "hbs1u",
+                      "name": "Kill diff. Cell",
+                      "width": 88,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "NnhQH",
+                          "name": "Diff",
+                          "fill": "$text-2",
+                          "content": "-14",
+                          "fontFamily": "$font-body",
+                          "fontSize": 17,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SckYF",
+                      "name": "Points Cell",
+                      "width": 64,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "e8fklM",
+                          "name": "Points",
+                          "fill": "$text",
+                          "content": "3",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "CGPQR",
+          "name": "Rounds Strip",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 18,
+          "children": [
+            {
+              "type": "frame",
+              "id": "hnkUi",
+              "name": "Rounds Head",
+              "width": "fill_container",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "KWWS1",
+                  "name": "Rounds Title",
+                  "fill": "$text",
+                  "content": "Rounds",
+                  "fontFamily": "$font-display",
+                  "fontSize": 28,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "q63sy",
+                  "name": "Spacer",
+                  "width": "fill_container",
+                  "height": 1
+                },
+                {
+                  "type": "frame",
+                  "id": "FW467",
+                  "name": "Schedule Link",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "IjJOn",
+                      "name": "Link Label",
+                      "fill": "$gold",
+                      "content": "Full schedule",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "icon",
+                      "id": "Vx0xh",
+                      "name": "Link Icon",
+                      "width": 18,
+                      "height": 18,
+                      "icon": "chevron-right",
+                      "library": "lucide",
+                      "fill": "$gold"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "H8MaZI",
+              "name": "Round Columns",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "dHXxa",
+                  "name": "Round 1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 14,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 2,
+                      "id": "XCuAZ",
+                      "name": "Round Track",
+                      "fill": "$text-3",
+                      "width": "fill_container",
+                      "height": 3
+                    },
+                    {
+                      "type": "frame",
+                      "id": "klVgh",
+                      "name": "Round Head",
+                      "width": "fill_container",
+                      "gap": 10,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "LyjlA",
+                          "name": "Round Name",
+                          "fill": "$text",
+                          "content": "Round 1",
+                          "fontFamily": "$font-display",
+                          "fontSize": 22,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Wdicq",
+                          "name": "Round Date",
+                          "fill": "$text-3",
+                          "content": "Sun 6 Dec",
+                          "fontFamily": "$font-body",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "m7Zo8",
+                      "type": "ref",
+                      "ref": "zhnBP",
+                      "name": "Fight Wolves vs Ravens",
+                      "width": "fill_container",
+                      "descendants": {
+                        "KgZl8": {
+                          "fill": "$g-wolves"
+                        },
+                        "bmBcq": {
+                          "content": "W"
+                        },
+                        "zHk7Y": {
+                          "content": "Martlock Wolves",
+                          "fill": "$text"
+                        },
+                        "hGCM2": {
+                          "content": "32",
+                          "fill": "$text"
+                        },
+                        "c3DoE": {
+                          "fill": "$g-ravens"
+                        },
+                        "e7l7W": {
+                          "content": "R"
+                        },
+                        "j1zmx6": {
+                          "content": "Black Ravens",
+                          "fill": "$text-2"
+                        },
+                        "sjfFD": {
+                          "content": "24",
+                          "fill": "$text-3"
+                        },
+                        "KW7LO": {
+                          "enabled": false
+                        },
+                        "G37KJ": {
+                          "variant": {
+                            "status": "final"
+                          }
+                        },
+                        "U9AMe": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "J08vH",
+                      "type": "ref",
+                      "ref": "zhnBP",
+                      "name": "Fight Lions vs Bears",
+                      "width": "fill_container",
+                      "descendants": {
+                        "KgZl8": {
+                          "fill": "$g-lions"
+                        },
+                        "bmBcq": {
+                          "content": "L"
+                        },
+                        "zHk7Y": {
+                          "content": "Caerleon Lions",
+                          "fill": "$text-2"
+                        },
+                        "hGCM2": {
+                          "content": "21",
+                          "fill": "$text-3"
+                        },
+                        "c3DoE": {
+                          "fill": "$g-bears"
+                        },
+                        "e7l7W": {
+                          "content": "B"
+                        },
+                        "j1zmx6": {
+                          "content": "Fort Sterling Bears",
+                          "fill": "$text"
+                        },
+                        "sjfFD": {
+                          "content": "23",
+                          "fill": "$text"
+                        },
+                        "KW7LO": {
+                          "enabled": false
+                        },
+                        "G37KJ": {
+                          "variant": {
+                            "status": "final"
+                          }
+                        },
+                        "U9AMe": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xFXq6",
+                      "name": "Resting",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "f7r64p",
+                          "name": "Rest Icon",
+                          "width": 16,
+                          "height": 16,
+                          "icon": "moon",
+                          "library": "lucide",
+                          "fill": "$text-3"
+                        },
+                        {
+                          "type": "text",
+                          "id": "HAnFR",
+                          "name": "Rest Label",
+                          "fill": "$text-3",
+                          "content": "Resting: Lymhurst Foxes",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "zub0p",
+                  "name": "Round 2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 14,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 2,
+                      "id": "wSi3b",
+                      "name": "Round Track",
+                      "fill": "$text-3",
+                      "width": "fill_container",
+                      "height": 3
+                    },
+                    {
+                      "type": "frame",
+                      "id": "KxWf3",
+                      "name": "Round Head",
+                      "width": "fill_container",
+                      "gap": 10,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "gGvcj",
+                          "name": "Round Name",
+                          "fill": "$text",
+                          "content": "Round 2",
+                          "fontFamily": "$font-display",
+                          "fontSize": 22,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "oqJCY",
+                          "name": "Round Date",
+                          "fill": "$text-3",
+                          "content": "Wed 9 Dec",
+                          "fontFamily": "$font-body",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "BDWar",
+                      "type": "ref",
+                      "ref": "zhnBP",
+                      "name": "Fight Wolves vs Lions",
+                      "width": "fill_container",
+                      "descendants": {
+                        "KgZl8": {
+                          "fill": "$g-wolves"
+                        },
+                        "bmBcq": {
+                          "content": "W"
+                        },
+                        "zHk7Y": {
+                          "content": "Martlock Wolves",
+                          "fill": "$text"
+                        },
+                        "hGCM2": {
+                          "content": "38",
+                          "fill": "$text"
+                        },
+                        "c3DoE": {
+                          "fill": "$g-lions"
+                        },
+                        "e7l7W": {
+                          "content": "L"
+                        },
+                        "j1zmx6": {
+                          "content": "Caerleon Lions",
+                          "fill": "$text-2"
+                        },
+                        "sjfFD": {
+                          "content": "27",
+                          "fill": "$text-3"
+                        },
+                        "KW7LO": {
+                          "enabled": false
+                        },
+                        "G37KJ": {
+                          "variant": {
+                            "status": "final"
+                          }
+                        },
+                        "U9AMe": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "RRzRM",
+                      "type": "ref",
+                      "ref": "zhnBP",
+                      "name": "Fight Ravens vs Foxes",
+                      "width": "fill_container",
+                      "descendants": {
+                        "KgZl8": {
+                          "fill": "$g-ravens"
+                        },
+                        "bmBcq": {
+                          "content": "R"
+                        },
+                        "zHk7Y": {
+                          "content": "Black Ravens",
+                          "fill": "$text"
+                        },
+                        "hGCM2": {
+                          "content": "26",
+                          "fill": "$text"
+                        },
+                        "c3DoE": {
+                          "fill": "$g-foxes"
+                        },
+                        "e7l7W": {
+                          "content": "F"
+                        },
+                        "j1zmx6": {
+                          "content": "Lymhurst Foxes",
+                          "fill": "$text-2"
+                        },
+                        "sjfFD": {
+                          "content": "18",
+                          "fill": "$text-3"
+                        },
+                        "KW7LO": {
+                          "enabled": false
+                        },
+                        "G37KJ": {
+                          "variant": {
+                            "status": "final"
+                          }
+                        },
+                        "U9AMe": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "VxPND",
+                      "name": "Resting",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "kYly2",
+                          "name": "Rest Icon",
+                          "width": 16,
+                          "height": 16,
+                          "icon": "moon",
+                          "library": "lucide",
+                          "fill": "$text-3"
+                        },
+                        {
+                          "type": "text",
+                          "id": "C3gu7P",
+                          "name": "Rest Label",
+                          "fill": "$text-3",
+                          "content": "Resting: Fort Sterling Bears",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "FzsP1",
+                  "name": "Round 3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 14,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 2,
+                      "id": "LSYjM",
+                      "name": "Round Track",
+                      "fill": "$text-3",
+                      "width": "fill_container",
+                      "height": 3
+                    },
+                    {
+                      "type": "frame",
+                      "id": "zqUh8",
+                      "name": "Round Head",
+                      "width": "fill_container",
+                      "gap": 10,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "k6B6z",
+                          "name": "Round Name",
+                          "fill": "$text",
+                          "content": "Round 3",
+                          "fontFamily": "$font-display",
+                          "fontSize": 22,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "P7HIvr",
+                          "name": "Round Date",
+                          "fill": "$text-3",
+                          "content": "Sun 13 Dec",
+                          "fontFamily": "$font-body",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "oAllg",
+                      "type": "ref",
+                      "ref": "zhnBP",
+                      "name": "Fight Ravens vs Bears",
+                      "width": "fill_container",
+                      "descendants": {
+                        "KgZl8": {
+                          "fill": "$g-ravens"
+                        },
+                        "bmBcq": {
+                          "content": "R"
+                        },
+                        "zHk7Y": {
+                          "content": "Black Ravens",
+                          "fill": "$text"
+                        },
+                        "hGCM2": {
+                          "content": "30",
+                          "fill": "$text"
+                        },
+                        "c3DoE": {
+                          "fill": "$g-bears"
+                        },
+                        "e7l7W": {
+                          "content": "B"
+                        },
+                        "j1zmx6": {
+                          "content": "Fort Sterling Bears",
+                          "fill": "$text-2"
+                        },
+                        "sjfFD": {
+                          "content": "28",
+                          "fill": "$text-3"
+                        },
+                        "KW7LO": {
+                          "enabled": false
+                        },
+                        "G37KJ": {
+                          "variant": {
+                            "status": "final"
+                          }
+                        },
+                        "U9AMe": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "lgtYt",
+                      "type": "ref",
+                      "ref": "zhnBP",
+                      "name": "Fight Wolves vs Foxes",
+                      "width": "fill_container",
+                      "descendants": {
+                        "KgZl8": {
+                          "fill": "$g-wolves"
+                        },
+                        "bmBcq": {
+                          "content": "W"
+                        },
+                        "zHk7Y": {
+                          "content": "Martlock Wolves",
+                          "fill": "$text-2"
+                        },
+                        "hGCM2": {
+                          "content": "19",
+                          "fill": "$text-3"
+                        },
+                        "c3DoE": {
+                          "fill": "$g-foxes"
+                        },
+                        "e7l7W": {
+                          "content": "F"
+                        },
+                        "j1zmx6": {
+                          "content": "Lymhurst Foxes",
+                          "fill": "$text"
+                        },
+                        "sjfFD": {
+                          "content": "22",
+                          "fill": "$text"
+                        },
+                        "KW7LO": {
+                          "enabled": false
+                        },
+                        "G37KJ": {
+                          "variant": {
+                            "status": "final"
+                          }
+                        },
+                        "U9AMe": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "IUvFR",
+                      "name": "Resting",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "WDlrw",
+                          "name": "Rest Icon",
+                          "width": 16,
+                          "height": 16,
+                          "icon": "moon",
+                          "library": "lucide",
+                          "fill": "$text-3"
+                        },
+                        {
+                          "type": "text",
+                          "id": "R2Dz9q",
+                          "name": "Rest Label",
+                          "fill": "$text-3",
+                          "content": "Resting: Caerleon Lions",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "mXqaf",
+                  "name": "Round 4",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 14,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 2,
+                      "id": "zJ9EU",
+                      "name": "Round Track",
+                      "fill": "$gold",
+                      "width": "fill_container",
+                      "height": 3
+                    },
+                    {
+                      "type": "frame",
+                      "id": "nGCA9",
+                      "name": "Round Head",
+                      "width": "fill_container",
+                      "gap": 10,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "MlhAX",
+                          "name": "Round Name",
+                          "fill": "$gold",
+                          "content": "Round 4",
+                          "fontFamily": "$font-display",
+                          "fontSize": 22,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "P7ERZI",
+                          "name": "Round Date",
+                          "fill": "$gold",
+                          "content": "Tonight",
+                          "fontFamily": "$font-body",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "X2w3rr",
+                      "type": "ref",
+                      "ref": "zhnBP",
+                      "name": "Fight Lions vs Foxes",
+                      "width": "fill_container",
+                      "descendants": {
+                        "KgZl8": {
+                          "fill": "$g-lions"
+                        },
+                        "bmBcq": {
+                          "content": "L"
+                        },
+                        "zHk7Y": {
+                          "content": "Caerleon Lions",
+                          "fill": "$text"
+                        },
+                        "hGCM2": {
+                          "content": "34",
+                          "fill": "$text"
+                        },
+                        "c3DoE": {
+                          "fill": "$g-foxes"
+                        },
+                        "e7l7W": {
+                          "content": "F"
+                        },
+                        "j1zmx6": {
+                          "content": "Lymhurst Foxes",
+                          "fill": "$text-2"
+                        },
+                        "sjfFD": {
+                          "content": "25",
+                          "fill": "$text-3"
+                        },
+                        "KW7LO": {
+                          "enabled": false
+                        },
+                        "G37KJ": {
+                          "variant": {
+                            "status": "final"
+                          }
+                        },
+                        "U9AMe": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "xU9GG",
+                      "type": "ref",
+                      "ref": "zhnBP",
+                      "name": "Fight Wolves vs Bears",
+                      "width": "fill_container",
+                      "stroke": "$live",
+                      "descendants": {
+                        "KgZl8": {
+                          "fill": "$g-wolves"
+                        },
+                        "bmBcq": {
+                          "content": "W"
+                        },
+                        "zHk7Y": {
+                          "content": "Martlock Wolves",
+                          "fill": "$text"
+                        },
+                        "hGCM2": {
+                          "content": "12",
+                          "fill": "$text"
+                        },
+                        "c3DoE": {
+                          "fill": "$g-bears"
+                        },
+                        "e7l7W": {
+                          "content": "B"
+                        },
+                        "j1zmx6": {
+                          "content": "Fort Sterling Bears",
+                          "fill": "$text"
+                        },
+                        "sjfFD": {
+                          "content": "9",
+                          "fill": "$text"
+                        },
+                        "KW7LO": {
+                          "enabled": false
+                        },
+                        "G37KJ": {
+                          "variant": {
+                            "status": "live"
+                          }
+                        },
+                        "U9AMe": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "PF5xt",
+                      "name": "Resting",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "FOz8K",
+                          "name": "Rest Icon",
+                          "width": 16,
+                          "height": 16,
+                          "icon": "moon",
+                          "library": "lucide",
+                          "fill": "$text-3"
+                        },
+                        {
+                          "type": "text",
+                          "id": "uDm79",
+                          "name": "Rest Label",
+                          "fill": "$text-3",
+                          "content": "Resting: Black Ravens",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "w1WCte",
+                  "name": "Round 5",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 14,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 2,
+                      "id": "rWkha",
+                      "name": "Round Track",
+                      "fill": "$line",
+                      "width": "fill_container",
+                      "height": 3
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kTFBR",
+                      "name": "Round Head",
+                      "width": "fill_container",
+                      "gap": 10,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "zRezo",
+                          "name": "Round Name",
+                          "fill": "$text",
+                          "content": "Round 5",
+                          "fontFamily": "$font-display",
+                          "fontSize": 22,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "JFbaz",
+                          "name": "Round Date",
+                          "fill": "$text-3",
+                          "content": "Sun 20 Dec",
+                          "fontFamily": "$font-body",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "pcSub",
+                      "type": "ref",
+                      "ref": "zhnBP",
+                      "name": "Fight Ravens vs Lions",
+                      "width": "fill_container",
+                      "descendants": {
+                        "KgZl8": {
+                          "fill": "$g-ravens"
+                        },
+                        "bmBcq": {
+                          "content": "R"
+                        },
+                        "zHk7Y": {
+                          "content": "Black Ravens",
+                          "fill": "$text"
+                        },
+                        "hGCM2": {
+                          "content": "–",
+                          "fill": "$text-3"
+                        },
+                        "c3DoE": {
+                          "fill": "$g-lions"
+                        },
+                        "e7l7W": {
+                          "content": "L"
+                        },
+                        "j1zmx6": {
+                          "content": "Caerleon Lions",
+                          "fill": "$text"
+                        },
+                        "sjfFD": {
+                          "content": "–",
+                          "fill": "$text-3"
+                        },
+                        "KW7LO": {
+                          "enabled": false
+                        },
+                        "G37KJ": {
+                          "variant": {
+                            "status": "upcoming"
+                          }
+                        },
+                        "U9AMe": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "hArYg",
+                      "type": "ref",
+                      "ref": "zhnBP",
+                      "name": "Fight Foxes vs Bears",
+                      "width": "fill_container",
+                      "descendants": {
+                        "KgZl8": {
+                          "fill": "$g-foxes"
+                        },
+                        "bmBcq": {
+                          "content": "F"
+                        },
+                        "zHk7Y": {
+                          "content": "Lymhurst Foxes",
+                          "fill": "$text"
+                        },
+                        "hGCM2": {
+                          "content": "–",
+                          "fill": "$text-3"
+                        },
+                        "c3DoE": {
+                          "fill": "$g-bears"
+                        },
+                        "e7l7W": {
+                          "content": "B"
+                        },
+                        "j1zmx6": {
+                          "content": "Fort Sterling Bears",
+                          "fill": "$text"
+                        },
+                        "sjfFD": {
+                          "content": "–",
+                          "fill": "$text-3"
+                        },
+                        "KW7LO": {
+                          "enabled": false
+                        },
+                        "G37KJ": {
+                          "variant": {
+                            "status": "upcoming"
+                          }
+                        },
+                        "U9AMe": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "R4ajYe",
+                      "name": "Resting",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "uj26g",
+                          "name": "Rest Icon",
+                          "width": 16,
+                          "height": 16,
+                          "icon": "moon",
+                          "library": "lucide",
+                          "fill": "$text-3"
+                        },
+                        {
+                          "type": "text",
+                          "id": "PxDKZ",
+                          "name": "Rest Label",
+                          "fill": "$text-3",
+                          "content": "Resting: Martlock Wolves",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

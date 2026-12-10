@@ -1,0 +1,30 @@
+{
+  "name": "crown-league",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --test",
+    "db:init": "node --env-file-if-exists=.env.local scripts/init-db.mjs",
+    "auth:admin": "node --env-file-if-exists=.env.local scripts/auth-admin.mjs",
+    "extract:design": "node scripts/extract-design.mjs",
+    "sync:weapons": "node scripts/sync-weapons.mjs"
+  },
+  "dependencies": {
+    "@fontsource/barlow": "^5.3.1",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@libsql/client": "^0.18.0",
+    "@libsql/kysely-libsql": "^0.4.1",
+    "better-auth": "^1.7.30",
+    "kysely": "^0.29.9",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

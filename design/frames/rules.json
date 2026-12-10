@@ -1,0 +1,1523 @@
+{
+  "type": "frame",
+  "id": "ihafl",
+  "x": 8160,
+  "y": 0,
+  "name": "Rules",
+  "clip": true,
+  "width": 1920,
+  "height": 1080,
+  "fill": "$bg",
+  "layout": "vertical",
+  "children": [
+    {
+      "id": "gtBvC",
+      "type": "ref",
+      "ref": "e4ymdZ",
+      "name": "Site Header",
+      "width": "fill_container",
+      "descendants": {
+        "l5Oajd": {
+          "variant": {
+            "state": "inactive"
+          }
+        },
+        "z2hNx": {
+          "variant": {
+            "state": "inactive"
+          }
+        },
+        "l1mTr": {
+          "variant": {
+            "state": "inactive"
+          }
+        },
+        "NPXlb": {
+          "variant": {
+            "state": "inactive"
+          }
+        },
+        "HZ3Ur": {
+          "variant": {
+            "state": "active"
+          }
+        }
+      }
+    },
+    {
+      "type": "frame",
+      "id": "p2TQbX",
+      "name": "Body",
+      "width": "fill_container",
+      "height": "fill_container",
+      "layout": "vertical",
+      "gap": 36,
+      "padding": [
+        44,
+        72,
+        52,
+        72
+      ],
+      "children": [
+        {
+          "type": "frame",
+          "id": "x9meW",
+          "name": "Page Title",
+          "layout": "vertical",
+          "gap": 10,
+          "children": [
+            {
+              "type": "text",
+              "id": "xjhys",
+              "name": "Title",
+              "fill": "$text",
+              "content": "How the league works",
+              "lineHeight": 1.05,
+              "fontFamily": "$font-display",
+              "fontSize": 56,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "dPGeX",
+              "name": "Subtitle",
+              "fill": "$text-2",
+              "content": "Short rules for captains and anyone following along.",
+              "fontFamily": "$font-body",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "v96NqA",
+          "name": "Rules Row",
+          "width": "fill_container",
+          "height": "fill_container",
+          "gap": 72,
+          "children": [
+            {
+              "type": "frame",
+              "id": "KKMWY",
+              "name": "Rules Text",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "RCrjE",
+                  "name": "Format Rule",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "gap": 32,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "O60ksF",
+                      "name": "Rule Title",
+                      "fill": "$text",
+                      "textGrowth": "fixed-width",
+                      "width": 240,
+                      "content": "Format",
+                      "fontFamily": "$font-display",
+                      "fontSize": 26,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "c5ID69",
+                      "name": "Rule Body",
+                      "fill": "$text-2",
+                      "textGrowth": "fixed-width",
+                      "width": 660,
+                      "content": "Five guilds, single round robin. Every guild fights every other guild once: ten fights over five rounds. Each round has two fights and one guild rests.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "$font-body",
+                      "fontSize": 18,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "FXWTw",
+                  "name": "Winning a fight Rule",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 32,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "E1Wut2",
+                      "name": "Rule Title",
+                      "fill": "$text",
+                      "textGrowth": "fixed-width",
+                      "width": 240,
+                      "content": "Winning a fight",
+                      "fontFamily": "$font-display",
+                      "fontSize": 26,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "mhAt1",
+                      "name": "Rule Body",
+                      "fill": "$text-2",
+                      "textGrowth": "fixed-width",
+                      "width": 660,
+                      "content": "The guild with more kills across all of the fight's battle boards wins. If kills are tied, total kill fame decides.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "$font-body",
+                      "fontSize": 18,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "IVtRd",
+                  "name": "Points Rule",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 32,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "webzU",
+                      "name": "Rule Title",
+                      "fill": "$text",
+                      "textGrowth": "fixed-width",
+                      "width": 240,
+                      "content": "Points",
+                      "fontFamily": "$font-display",
+                      "fontSize": 26,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "UxGWQ",
+                      "name": "Rule Body",
+                      "fill": "$text-2",
+                      "textGrowth": "fixed-width",
+                      "width": 660,
+                      "content": "A win is worth 3 points, a loss 0. Ties in the table are broken by kill difference, then by the fight between the two guilds.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "$font-body",
+                      "fontSize": 18,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "RQgOM",
+                  "name": "Battle boards Rule",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 32,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Ntnxt",
+                      "name": "Rule Title",
+                      "fill": "$text",
+                      "textGrowth": "fixed-width",
+                      "width": 240,
+                      "content": "Battle boards",
+                      "fontFamily": "$font-display",
+                      "fontSize": 26,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "kimEp",
+                      "name": "Rule Body",
+                      "fill": "$text-2",
+                      "textGrowth": "fixed-width",
+                      "width": 660,
+                      "content": "A long fight can produce several battle boards. Organizers attach every board to the fight, and the totals are added together.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "$font-body",
+                      "fontSize": 18,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "IITyZ",
+                  "name": "Rosters Rule",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 32,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "iYlQr",
+                      "name": "Rule Title",
+                      "fill": "$text",
+                      "textGrowth": "fixed-width",
+                      "width": 240,
+                      "content": "Rosters",
+                      "fontFamily": "$font-display",
+                      "fontSize": 26,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "FoPcM",
+                      "name": "Rule Body",
+                      "fill": "$text-2",
+                      "textGrowth": "fixed-width",
+                      "width": 660,
+                      "content": "Each guild brings 10 to 20 players to a fight, usually around 15. Captains confirm the roster by 23:59 the day before. A player fights for one guild per season.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "$font-body",
+                      "fontSize": 18,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "qGVZS",
+                  "name": "MVPs Rule",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 32,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "xLOQg",
+                      "name": "Rule Title",
+                      "fill": "$text",
+                      "textGrowth": "fixed-width",
+                      "width": 240,
+                      "content": "MVPs",
+                      "fontFamily": "$font-display",
+                      "fontSize": 26,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "vCg53",
+                      "name": "Rule Body",
+                      "fill": "$text-2",
+                      "textGrowth": "fixed-width",
+                      "width": 660,
+                      "content": "Every fight names an MVP DPS, the player with the most damage, and an MVP Healer, the player with the most healing. Both come straight from the battle boards.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "$font-body",
+                      "fontSize": 18,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ApAPK",
+              "name": "Matchups Panel",
+              "width": 640,
+              "height": "fill_container",
+              "fill": "$surface",
+              "cornerRadius": 12,
+              "stroke": "$line",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "gap": 20,
+              "padding": [
+                32,
+                36
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "TB9TD",
+                  "name": "Matchups Head",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ftunQ",
+                      "name": "Matchups Title",
+                      "fill": "$text",
+                      "content": "Who meets whom",
+                      "fontFamily": "$font-display",
+                      "fontSize": 26,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ZrtS0",
+                      "name": "Matchups Note",
+                      "fill": "$text-3",
+                      "content": "The round in which each pair fights",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "L1gdP",
+                  "name": "Matrix",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "I8Ttgf",
+                      "name": "Matrix Head",
+                      "width": "fill_container",
+                      "height": 44,
+                      "gap": 6,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "uIeRR",
+                          "name": "Corner",
+                          "width": 120,
+                          "height": 1
+                        },
+                        {
+                          "type": "frame",
+                          "id": "hq3Xc",
+                          "name": "Col Wolves",
+                          "width": "fill_container",
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "rwfvk",
+                              "name": "Mark Wolves",
+                              "width": 28,
+                              "height": 28,
+                              "fill": "$g-wolves",
+                              "cornerRadius": 6,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "j51Hm",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "W",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 16,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "N0Zcg8",
+                          "name": "Col Ravens",
+                          "width": "fill_container",
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "r5gi8l",
+                              "name": "Mark Ravens",
+                              "width": 28,
+                              "height": 28,
+                              "fill": "$g-ravens",
+                              "cornerRadius": 6,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "iIA34",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "R",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 16,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ngj9s",
+                          "name": "Col Lions",
+                          "width": "fill_container",
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "nNm0W",
+                              "name": "Mark Lions",
+                              "width": 28,
+                              "height": 28,
+                              "fill": "$g-lions",
+                              "cornerRadius": 6,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "O4E4XX",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "L",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 16,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "j5Xfuo",
+                          "name": "Col Bears",
+                          "width": "fill_container",
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "W8FTj",
+                              "name": "Mark Bears",
+                              "width": 28,
+                              "height": 28,
+                              "fill": "$g-bears",
+                              "cornerRadius": 6,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "N46A5",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "B",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 16,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "gRlO6",
+                          "name": "Col Foxes",
+                          "width": "fill_container",
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "z1zq2m",
+                              "name": "Mark Foxes",
+                              "width": 28,
+                              "height": 28,
+                              "fill": "$g-foxes",
+                              "cornerRadius": 6,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Hf85r",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "F",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 16,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "X0jzbP",
+                      "name": "Matrix Row Wolves",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "gap": 6,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "teZrp",
+                          "name": "Row Label",
+                          "width": 120,
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "TwN8g",
+                              "name": "Mark Wolves",
+                              "width": 28,
+                              "height": 28,
+                              "fill": "$g-wolves",
+                              "cornerRadius": 6,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "HUs2C",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "W",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 16,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "aSPYF",
+                              "name": "Row Name",
+                              "fill": "$text",
+                              "content": "Wolves",
+                              "fontFamily": "$font-body",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Kxtik",
+                          "name": "Cell",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 6,
+                          "stroke": "#00000000",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "hSNO1",
+                          "name": "Cell",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 6,
+                          "stroke": "$line-strong",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "DlxPg",
+                              "name": "Cell Round",
+                              "fill": "$text-3",
+                              "content": "R1",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "WibTa",
+                          "name": "Cell",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 6,
+                          "stroke": "$line-strong",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "H25vN",
+                              "name": "Cell Round",
+                              "fill": "$text-3",
+                              "content": "R2",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "sXarl",
+                          "name": "Cell",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "$gold-soft",
+                          "cornerRadius": 6,
+                          "stroke": "$gold",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "jW30D",
+                              "name": "Cell Round",
+                              "fill": "$gold",
+                              "content": "R4",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "FEfmo",
+                          "name": "Cell",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 6,
+                          "stroke": "$line-strong",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "JFT9M",
+                              "name": "Cell Round",
+                              "fill": "$text-3",
+                              "content": "R3",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "t9mbVk",
+                      "name": "Matrix Row Ravens",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "gap": 6,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "DYJMc",
+                          "name": "Row Label",
+                          "width": 120,
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "LwD26",
+                              "name": "Mark Ravens",
+                              "width": 28,
+                              "height": 28,
+                              "fill": "$g-ravens",
+                              "cornerRadius": 6,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "ptuVc",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "R",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 16,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "iL7cM",
+                              "name": "Row Name",
+                              "fill": "$text",
+                              "content": "Ravens",
+                              "fontFamily": "$font-body",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "vBiuF",
+                          "name": "Cell",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 6,
+                          "stroke": "$line-strong",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "yu8X5",
+                              "name": "Cell Round",
+                              "fill": "$text-3",
+                              "content": "R1",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "bungb",
+                          "name": "Cell",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 6,
+                          "stroke": "#00000000",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "A1fOrq",
+                          "name": "Cell",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "$surface-2",
+                          "cornerRadius": 6,
+                          "stroke": "#00000000",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "j1Fuqs",
+                              "name": "Cell Round",
+                              "fill": "$text",
+                              "content": "R5",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "xDUYK",
+                          "name": "Cell",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 6,
+                          "stroke": "$line-strong",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "jXr2t",
+                              "name": "Cell Round",
+                              "fill": "$text-3",
+                              "content": "R3",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "q9Ynih",
+                          "name": "Cell",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 6,
+                          "stroke": "$line-strong",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "NMw6l",
+                              "name": "Cell Round",
+                              "fill": "$text-3",
+                              "content": "R2",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Pu2nD",
+                      "name": "Matrix Row Lions",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "gap": 6,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "nzLQn",
+                          "name": "Row Label",
+                          "width": 120,
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "g18BPB",
+                              "name": "Mark Lions",
+                              "width": 28,
+                              "height": 28,
+                              "fill": "$g-lions",
+                              "cornerRadius": 6,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Y5qle",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "L",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 16,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "NL19g",
+                              "name": "Row Name",
+                              "fill": "$text",
+                              "content": "Lions",
+                              "fontFamily": "$font-body",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ZShkB",
+                          "name": "Cell",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 6,
+                          "stroke": "$line-strong",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ZXreO",
+                              "name": "Cell Round",
+                              "fill": "$text-3",
+                              "content": "R2",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "JlQ6r",
+                          "name": "Cell",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "$surface-2",
+                          "cornerRadius": 6,
+                          "stroke": "#00000000",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "cEqUg",
+                              "name": "Cell Round",
+                              "fill": "$text",
+                              "content": "R5",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ccclQ",
+                          "name": "Cell",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 6,
+                          "stroke": "#00000000",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "T6xOho",
+                          "name": "Cell",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 6,
+                          "stroke": "$line-strong",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "TpMD3",
+                              "name": "Cell Round",
+                              "fill": "$text-3",
+                              "content": "R1",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "dJ0wy",
+                          "name": "Cell",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "$gold-soft",
+                          "cornerRadius": 6,
+                          "stroke": "$gold",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "r4zxg",
+                              "name": "Cell Round",
+                              "fill": "$gold",
+                              "content": "R4",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "bm0Wx",
+                      "name": "Matrix Row Bears",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "gap": 6,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "P1h7TX",
+                          "name": "Row Label",
+                          "width": 120,
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "rVe2i",
+                              "name": "Mark Bears",
+                              "width": 28,
+                              "height": 28,
+                              "fill": "$g-bears",
+                              "cornerRadius": 6,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "VXUth",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "B",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 16,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "ihzIm",
+                              "name": "Row Name",
+                              "fill": "$text",
+                              "content": "Bears",
+                              "fontFamily": "$font-body",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "j98Fa",
+                          "name": "Cell",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "$gold-soft",
+                          "cornerRadius": 6,
+                          "stroke": "$gold",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "FQdtk",
+                              "name": "Cell Round",
+                              "fill": "$gold",
+                              "content": "R4",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "F1Ab4n",
+                          "name": "Cell",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 6,
+                          "stroke": "$line-strong",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "JJOcu",
+                              "name": "Cell Round",
+                              "fill": "$text-3",
+                              "content": "R3",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "XDG3l",
+                          "name": "Cell",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 6,
+                          "stroke": "$line-strong",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "n3xRI",
+                              "name": "Cell Round",
+                              "fill": "$text-3",
+                              "content": "R1",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "eggat",
+                          "name": "Cell",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 6,
+                          "stroke": "#00000000",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "z4rsb",
+                          "name": "Cell",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "$surface-2",
+                          "cornerRadius": 6,
+                          "stroke": "#00000000",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "FV66R",
+                              "name": "Cell Round",
+                              "fill": "$text",
+                              "content": "R5",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "NgBnJ",
+                      "name": "Matrix Row Foxes",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "gap": 6,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "spKSc",
+                          "name": "Row Label",
+                          "width": 120,
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "ORlKk",
+                              "name": "Mark Foxes",
+                              "width": 28,
+                              "height": 28,
+                              "fill": "$g-foxes",
+                              "cornerRadius": 6,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "XVVzR",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "F",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 16,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "W0FH8k",
+                              "name": "Row Name",
+                              "fill": "$text",
+                              "content": "Foxes",
+                              "fontFamily": "$font-body",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Sd9FJ",
+                          "name": "Cell",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 6,
+                          "stroke": "$line-strong",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "v8Q3L",
+                              "name": "Cell Round",
+                              "fill": "$text-3",
+                              "content": "R3",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "hWglV",
+                          "name": "Cell",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 6,
+                          "stroke": "$line-strong",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "UHi21",
+                              "name": "Cell Round",
+                              "fill": "$text-3",
+                              "content": "R2",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "qEqNV",
+                          "name": "Cell",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "$gold-soft",
+                          "cornerRadius": 6,
+                          "stroke": "$gold",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "G1vOkj",
+                              "name": "Cell Round",
+                              "fill": "$gold",
+                              "content": "R4",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "AQCnN",
+                          "name": "Cell",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "$surface-2",
+                          "cornerRadius": 6,
+                          "stroke": "#00000000",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "JtPak",
+                              "name": "Cell Round",
+                              "fill": "$text",
+                              "content": "R5",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "xBRfs",
+                          "name": "Cell",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 6,
+                          "stroke": "#00000000",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "EWdJ1",
+                  "name": "Matrix Legend",
+                  "gap": 24,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Zt51j",
+                      "name": "Legend Item",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 4,
+                          "id": "ViC2d",
+                          "name": "Legend Swatch",
+                          "fill": "#00000000",
+                          "width": 16,
+                          "height": 16,
+                          "stroke": "$line-strong",
+                          "strokeWidth": 1
+                        },
+                        {
+                          "type": "text",
+                          "id": "yG4Ft",
+                          "name": "Legend Label",
+                          "fill": "$text-2",
+                          "content": "Played",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "E9Owh3",
+                      "name": "Legend Item",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 4,
+                          "id": "WtHXL",
+                          "name": "Legend Swatch",
+                          "fill": "$gold-soft",
+                          "width": 16,
+                          "height": 16,
+                          "stroke": "$gold",
+                          "strokeWidth": 1
+                        },
+                        {
+                          "type": "text",
+                          "id": "BPvAz",
+                          "name": "Legend Label",
+                          "fill": "$text-2",
+                          "content": "Tonight",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "g4YpNk",
+                      "name": "Legend Item",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 4,
+                          "id": "olZqd",
+                          "name": "Legend Swatch",
+                          "fill": "$surface-2",
+                          "width": 16,
+                          "height": 16,
+                          "stroke": "#00000000",
+                          "strokeWidth": 1
+                        },
+                        {
+                          "type": "text",
+                          "id": "bRqdK",
+                          "name": "Legend Label",
+                          "fill": "$text-2",
+                          "content": "Still to play",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

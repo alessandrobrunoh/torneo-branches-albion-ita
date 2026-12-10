@@ -1,0 +1,33 @@
+.skip-link{position:absolute;left:1rem;top:1rem;transform:translateY(-200%);z-index:10;background:var(--surface);padding:12px}
+.skip-link:focus{transform:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.button{border:1px solid transparent;color:var(--bg);font:inherit;font-weight:700;cursor:pointer;border-radius:4px;justify-content:center;min-height:44px}
+.button.secondary{background:var(--surface-2);border-color:var(--line-strong);color:var(--text)}
+.button.secondary:hover{border-color:var(--gold);color:var(--gold)}
+.account-nav{display:flex;align-items:center;gap:12px;white-space:nowrap}
+.brand{display:inline-flex;align-items:center;gap:9px;letter-spacing:.5px}
+.brand img{display:block;flex:none;border-radius:3px}
+.topbar nav a[aria-current]{color:var(--gold);text-decoration:underline;text-underline-offset:6px}
+.form-panel{border:1px solid var(--line);background:var(--surface);padding:22px;border-radius:8px;display:grid;align-content:start;gap:14px;min-width:0}
+.form-panel h2{font:600 27px var(--font-display),sans-serif;margin:0}
+.form-panel p{margin:0;color:var(--muted)}
+.form-panel label,.field{display:grid;gap:6px;color:var(--muted)}
+.form-panel input,.form-panel select,.form-panel textarea,.field input,.field select,textarea[name="roster"]{min-width:0;width:100%;min-height:44px;background:var(--surface-2);border:1px solid var(--line-strong);color:var(--text);border-radius:4px;padding:8px 10px;font:inherit;color-scheme:dark}
+.form-panel input[type="color"]{max-width:90px}
+.form-panel button{justify-self:start}
+.management-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px;margin-block:24px}
+.sign-in-panel{max-width:420px}
+.notice.error{border-color:var(--live)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+.pagination{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:28px 0}
+.pagination [aria-current]{color:var(--gold);border-color:var(--gold)}
+.button:disabled{opacity:.55;cursor:not-allowed}
+.fight-score .guild-score{display:flex;align-items:center;gap:14px}
+.guild-score strong{font:700 46px var(--font-display),sans-serif;margin-left:auto}
+.guild-mark{flex:none;display:grid;place-items:center;width:42px;height:42px;color:var(--guild);border:1px solid currentColor;border-radius:6px;font:700 24px var(--font-display),sans-serif}
+.board-chart{display:grid;gap:10px}
+.board-chart h3{margin:0}
+.board-bar{display:grid;align-items:center;grid-template-columns:minmax(90px,1fr) 2fr auto;gap:12px}
+.board-bar meter{width:100%;accent-color:var(--gold)}
+@media(max-width:1000px){.topbar nav{gap:14px}.topbar{gap:18px}}
+@media(max-width:760px){.account-nav{margin-left:auto}.topbar{position:static;gap:12px}}

@@ -1,0 +1,2744 @@
+{
+  "type": "frame",
+  "id": "J8Kib",
+  "x": 0,
+  "y": 1240,
+  "name": "Components",
+  "width": 1920,
+  "fill": "$bg",
+  "layout": "vertical",
+  "gap": 72,
+  "padding": 80,
+  "children": [
+    {
+      "type": "frame",
+      "id": "q9HCJ",
+      "name": "Buttons Section",
+      "width": "fill_container",
+      "layout": "vertical",
+      "gap": 24,
+      "children": [
+        {
+          "type": "frame",
+          "id": "gTChP",
+          "name": "Section Head",
+          "layout": "vertical",
+          "gap": 6,
+          "children": [
+            {
+              "type": "text",
+              "id": "o819d",
+              "name": "Section Title",
+              "fill": "$text",
+              "content": "Buttons",
+              "fontFamily": "$font-display",
+              "fontSize": 32,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "x0YzwY",
+              "name": "Section Note",
+              "fill": "$text-2",
+              "content": "One primary action per view. Secondary for alternatives, ghost for low emphasis.",
+              "fontFamily": "$font-body",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "variants",
+          "id": "oUkDz",
+          "name": "Button",
+          "reusable": {
+            "tone": [
+              "primary",
+              "secondary",
+              "ghost"
+            ],
+            "state": [
+              "default",
+              "hover",
+              "disabled"
+            ]
+          },
+          "gap": 16,
+          "children": [
+            {
+              "type": "frame",
+              "id": "Quw3K",
+              "name": "Button",
+              "reusable": {
+                "tone": "primary",
+                "state": "default"
+              },
+              "height": 48,
+              "fill": "$action",
+              "cornerRadius": 6,
+              "stroke": "#00000000",
+              "strokeWidth": 1,
+              "gap": 10,
+              "padding": [
+                0,
+                22
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "EBfBy",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Button Icon",
+                  "enabled": false,
+                  "width": 18,
+                  "height": 18,
+                  "icon": "plus",
+                  "library": "lucide",
+                  "fill": "#FFF7EF"
+                },
+                {
+                  "type": "text",
+                  "id": "p4R9dY",
+                  "name": "Button Label",
+                  "fill": "#FFF7EF",
+                  "content": "Add battle board",
+                  "fontFamily": "$font-body",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "zjUZt",
+              "name": "Button",
+              "reusable": {
+                "tone": "primary",
+                "state": "hover"
+              },
+              "height": 48,
+              "fill": "$action-hover",
+              "cornerRadius": 6,
+              "stroke": "#00000000",
+              "strokeWidth": 1,
+              "gap": 10,
+              "padding": [
+                0,
+                22
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "owszB",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Button Icon",
+                  "enabled": false,
+                  "width": 18,
+                  "height": 18,
+                  "icon": "plus",
+                  "library": "lucide",
+                  "fill": "#FFF7EF"
+                },
+                {
+                  "type": "text",
+                  "id": "GhDiX",
+                  "name": "Button Label",
+                  "fill": "#FFF7EF",
+                  "content": "Add battle board",
+                  "fontFamily": "$font-body",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "y3Tcf",
+              "name": "Button",
+              "reusable": {
+                "tone": "primary",
+                "state": "disabled"
+              },
+              "height": 48,
+              "fill": "$surface-3",
+              "cornerRadius": 6,
+              "stroke": "#00000000",
+              "strokeWidth": 1,
+              "gap": 10,
+              "padding": [
+                0,
+                22
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "h1GYa",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Button Icon",
+                  "enabled": false,
+                  "width": 18,
+                  "height": 18,
+                  "icon": "plus",
+                  "library": "lucide",
+                  "fill": "$text-3"
+                },
+                {
+                  "type": "text",
+                  "id": "sovCm",
+                  "name": "Button Label",
+                  "fill": "$text-3",
+                  "content": "Add battle board",
+                  "fontFamily": "$font-body",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "mj1nl",
+              "name": "Button",
+              "reusable": {
+                "tone": "secondary",
+                "state": "default"
+              },
+              "height": 48,
+              "fill": "$surface-2",
+              "cornerRadius": 6,
+              "stroke": "$line-strong",
+              "strokeWidth": 1,
+              "gap": 10,
+              "padding": [
+                0,
+                22
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "L2jD5",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Button Icon",
+                  "enabled": false,
+                  "width": 18,
+                  "height": 18,
+                  "icon": "plus",
+                  "library": "lucide",
+                  "fill": "$text"
+                },
+                {
+                  "type": "text",
+                  "id": "D0xZpB",
+                  "name": "Button Label",
+                  "fill": "$text",
+                  "content": "View fight",
+                  "fontFamily": "$font-body",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "v0HhgO",
+              "name": "Button",
+              "reusable": {
+                "tone": "secondary",
+                "state": "hover"
+              },
+              "height": 48,
+              "fill": "$surface-3",
+              "cornerRadius": 6,
+              "stroke": "$line-strong",
+              "strokeWidth": 1,
+              "gap": 10,
+              "padding": [
+                0,
+                22
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "EPCdD",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Button Icon",
+                  "enabled": false,
+                  "width": 18,
+                  "height": 18,
+                  "icon": "plus",
+                  "library": "lucide",
+                  "fill": "$text"
+                },
+                {
+                  "type": "text",
+                  "id": "TUGus",
+                  "name": "Button Label",
+                  "fill": "$text",
+                  "content": "View fight",
+                  "fontFamily": "$font-body",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "lgjSL",
+              "name": "Button",
+              "reusable": {
+                "tone": "secondary",
+                "state": "disabled"
+              },
+              "height": 48,
+              "fill": "$surface",
+              "cornerRadius": 6,
+              "stroke": "$line",
+              "strokeWidth": 1,
+              "gap": 10,
+              "padding": [
+                0,
+                22
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "YEmar",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Button Icon",
+                  "enabled": false,
+                  "width": 18,
+                  "height": 18,
+                  "icon": "plus",
+                  "library": "lucide",
+                  "fill": "$text-3"
+                },
+                {
+                  "type": "text",
+                  "id": "SkVv8",
+                  "name": "Button Label",
+                  "fill": "$text-3",
+                  "content": "View fight",
+                  "fontFamily": "$font-body",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ZhrM6",
+              "name": "Button",
+              "reusable": {
+                "tone": "ghost",
+                "state": "default"
+              },
+              "height": 48,
+              "fill": "#00000000",
+              "cornerRadius": 6,
+              "stroke": "#00000000",
+              "strokeWidth": 1,
+              "gap": 10,
+              "padding": [
+                0,
+                22
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "AZeoP",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Button Icon",
+                  "enabled": false,
+                  "width": 18,
+                  "height": 18,
+                  "icon": "plus",
+                  "library": "lucide",
+                  "fill": "$text-2"
+                },
+                {
+                  "type": "text",
+                  "id": "rTQY3",
+                  "name": "Button Label",
+                  "fill": "$text-2",
+                  "content": "Cancel",
+                  "fontFamily": "$font-body",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "w0hCo",
+              "name": "Button",
+              "reusable": {
+                "tone": "ghost",
+                "state": "hover"
+              },
+              "height": 48,
+              "fill": "$surface-2",
+              "cornerRadius": 6,
+              "stroke": "#00000000",
+              "strokeWidth": 1,
+              "gap": 10,
+              "padding": [
+                0,
+                22
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "N2ZdTp",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Button Icon",
+                  "enabled": false,
+                  "width": 18,
+                  "height": 18,
+                  "icon": "plus",
+                  "library": "lucide",
+                  "fill": "$text"
+                },
+                {
+                  "type": "text",
+                  "id": "t56GP",
+                  "name": "Button Label",
+                  "fill": "$text",
+                  "content": "Cancel",
+                  "fontFamily": "$font-body",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ZQQ7x",
+              "name": "Button",
+              "reusable": {
+                "tone": "ghost",
+                "state": "disabled"
+              },
+              "height": 48,
+              "fill": "#00000000",
+              "cornerRadius": 6,
+              "stroke": "#00000000",
+              "strokeWidth": 1,
+              "gap": 10,
+              "padding": [
+                0,
+                22
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "WkcrB",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Button Icon",
+                  "enabled": false,
+                  "width": 18,
+                  "height": 18,
+                  "icon": "plus",
+                  "library": "lucide",
+                  "fill": "$text-3"
+                },
+                {
+                  "type": "text",
+                  "id": "Dt7Cw",
+                  "name": "Button Label",
+                  "fill": "$text-3",
+                  "content": "Cancel",
+                  "fontFamily": "$font-body",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "GqDrs",
+      "name": "Guild marks Section",
+      "width": "fill_container",
+      "layout": "vertical",
+      "gap": 24,
+      "children": [
+        {
+          "type": "frame",
+          "id": "JDKMa",
+          "name": "Section Head",
+          "layout": "vertical",
+          "gap": 6,
+          "children": [
+            {
+              "type": "text",
+              "id": "gnZ2f",
+              "name": "Section Title",
+              "fill": "$text",
+              "content": "Guild marks",
+              "fontFamily": "$font-display",
+              "fontSize": 32,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "sJPUf",
+              "name": "Section Note",
+              "fill": "$text-2",
+              "content": "Each guild keeps one colour everywhere. The name always sits next to the mark, so colour is never the only cue.",
+              "fontFamily": "$font-body",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "SpOrc",
+          "name": "Marks Row",
+          "gap": 40,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "wblpZ",
+              "name": "Mark Pair Wolves",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Wuiiu",
+                  "name": "Guild Mark",
+                  "reusable": true,
+                  "width": 40,
+                  "height": 40,
+                  "fill": "$g-wolves",
+                  "cornerRadius": 8,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "GNrpO",
+                      "name": "Mark Letter",
+                      "fill": "#FFFFFF",
+                      "content": "W",
+                      "fontFamily": "$font-display",
+                      "fontSize": 22,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "Y8Bdqk",
+                  "name": "Mark Name",
+                  "fill": "$text",
+                  "content": "Martlock Wolves",
+                  "fontFamily": "$font-body",
+                  "fontSize": 17,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "rVfba",
+              "name": "Mark Pair Ravens",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "id": "IMyCT",
+                  "type": "ref",
+                  "ref": "Wuiiu",
+                  "name": "Guild Mark Ravens",
+                  "fill": "$g-ravens",
+                  "descendants": {
+                    "GNrpO": {
+                      "content": "R"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "yxT8S",
+                  "name": "Mark Name",
+                  "fill": "$text",
+                  "content": "Black Ravens",
+                  "fontFamily": "$font-body",
+                  "fontSize": 17,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "DTELF",
+              "name": "Mark Pair Lions",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "id": "Rz19p",
+                  "type": "ref",
+                  "ref": "Wuiiu",
+                  "name": "Guild Mark Lions",
+                  "fill": "$g-lions",
+                  "descendants": {
+                    "GNrpO": {
+                      "content": "L"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "kGTjI",
+                  "name": "Mark Name",
+                  "fill": "$text",
+                  "content": "Caerleon Lions",
+                  "fontFamily": "$font-body",
+                  "fontSize": 17,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Tidr4",
+              "name": "Mark Pair Bears",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "id": "h39o9j",
+                  "type": "ref",
+                  "ref": "Wuiiu",
+                  "name": "Guild Mark Bears",
+                  "fill": "$g-bears",
+                  "descendants": {
+                    "GNrpO": {
+                      "content": "B"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "weNxG",
+                  "name": "Mark Name",
+                  "fill": "$text",
+                  "content": "Fort Sterling Bears",
+                  "fontFamily": "$font-body",
+                  "fontSize": 17,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "p1ODp",
+              "name": "Mark Pair Foxes",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "id": "M2M6B",
+                  "type": "ref",
+                  "ref": "Wuiiu",
+                  "name": "Guild Mark Foxes",
+                  "fill": "$g-foxes",
+                  "descendants": {
+                    "GNrpO": {
+                      "content": "F"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "uNSzK",
+                  "name": "Mark Name",
+                  "fill": "$text",
+                  "content": "Lymhurst Foxes",
+                  "fontFamily": "$font-body",
+                  "fontSize": 17,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "evVLg",
+      "name": "Fight status Section",
+      "width": "fill_container",
+      "layout": "vertical",
+      "gap": 24,
+      "children": [
+        {
+          "type": "frame",
+          "id": "KXugN",
+          "name": "Section Head",
+          "layout": "vertical",
+          "gap": 6,
+          "children": [
+            {
+              "type": "text",
+              "id": "Y7k5C0",
+              "name": "Section Title",
+              "fill": "$text",
+              "content": "Fight status",
+              "fontFamily": "$font-display",
+              "fontSize": 32,
+              "fontWeight": "600"
+            }
+          ]
+        },
+        {
+          "type": "variants",
+          "id": "of2Cg",
+          "name": "Status Badge",
+          "reusable": {
+            "status": [
+              "live",
+              "final",
+              "upcoming"
+            ]
+          },
+          "gap": 16,
+          "children": [
+            {
+              "type": "frame",
+              "id": "zwYXg",
+              "name": "Status Badge",
+              "reusable": {
+                "status": "live"
+              },
+              "height": 28,
+              "fill": "#F0503C24",
+              "cornerRadius": 4,
+              "stroke": "#00000000",
+              "strokeWidth": 1,
+              "gap": 8,
+              "padding": [
+                0,
+                10
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "SX07T",
+                  "name": "Badge Dot",
+                  "fill": "$live",
+                  "width": 8,
+                  "height": 8
+                },
+                {
+                  "type": "text",
+                  "id": "VKo79",
+                  "name": "Badge Label",
+                  "fill": "$live",
+                  "content": "Live",
+                  "fontFamily": "$font-body",
+                  "fontSize": 14,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "K0XTH",
+              "name": "Status Badge",
+              "reusable": {
+                "status": "final"
+              },
+              "height": 28,
+              "fill": "$surface-3",
+              "cornerRadius": 4,
+              "stroke": "#00000000",
+              "strokeWidth": 1,
+              "gap": 8,
+              "padding": [
+                0,
+                10
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "V2ghg",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Badge Dot",
+                  "enabled": false,
+                  "fill": "$live",
+                  "width": 8,
+                  "height": 8
+                },
+                {
+                  "type": "text",
+                  "id": "aclJS",
+                  "name": "Badge Label",
+                  "fill": "$text-2",
+                  "content": "Final",
+                  "fontFamily": "$font-body",
+                  "fontSize": 14,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "wrVFX",
+              "name": "Status Badge",
+              "reusable": {
+                "status": "upcoming"
+              },
+              "height": 28,
+              "fill": "#00000000",
+              "cornerRadius": 4,
+              "stroke": "$line-strong",
+              "strokeWidth": 1,
+              "gap": 8,
+              "padding": [
+                0,
+                10
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "Yaklr",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Badge Dot",
+                  "enabled": false,
+                  "fill": "$live",
+                  "width": 8,
+                  "height": 8
+                },
+                {
+                  "type": "text",
+                  "id": "S2Yot",
+                  "name": "Badge Label",
+                  "fill": "$text-2",
+                  "content": "Sun 21 Dec, 21:00",
+                  "fontFamily": "$font-body",
+                  "fontSize": 14,
+                  "fontWeight": "700"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "WLPK5",
+      "name": "Tabs Section",
+      "width": "fill_container",
+      "layout": "vertical",
+      "gap": 24,
+      "children": [
+        {
+          "type": "frame",
+          "id": "K2hBH",
+          "name": "Section Head",
+          "layout": "vertical",
+          "gap": 6,
+          "children": [
+            {
+              "type": "text",
+              "id": "k3E5KR",
+              "name": "Section Title",
+              "fill": "$text",
+              "content": "Tabs",
+              "fontFamily": "$font-display",
+              "fontSize": 32,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "efbvR",
+              "name": "Section Note",
+              "fill": "$text-2",
+              "content": "Site navigation and the views inside a fight use the same tab.",
+              "fontFamily": "$font-body",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "variants",
+          "id": "N4dgO",
+          "name": "Tab",
+          "reusable": {
+            "state": [
+              "active",
+              "inactive",
+              "hover"
+            ]
+          },
+          "gap": 32,
+          "children": [
+            {
+              "type": "frame",
+              "id": "uEor0",
+              "name": "Tab",
+              "reusable": {
+                "state": "active"
+              },
+              "height": 56,
+              "stroke": "$gold",
+              "strokeWidth": {
+                "bottom": 3
+              },
+              "padding": [
+                0,
+                2
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "G3eWhA",
+                  "name": "Tab Label",
+                  "fill": "$text",
+                  "content": "Overview",
+                  "fontFamily": "$font-body",
+                  "fontSize": 17,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ndHJ2",
+              "name": "Tab",
+              "reusable": {
+                "state": "inactive"
+              },
+              "height": 56,
+              "stroke": "#00000000",
+              "strokeWidth": {
+                "bottom": 3
+              },
+              "padding": [
+                0,
+                2
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "fXYl0",
+                  "name": "Tab Label",
+                  "fill": "$text-2",
+                  "content": "Overview",
+                  "fontFamily": "$font-body",
+                  "fontSize": 17,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "oX9yN",
+              "name": "Tab",
+              "reusable": {
+                "state": "hover"
+              },
+              "height": 56,
+              "stroke": "$line-strong",
+              "strokeWidth": {
+                "bottom": 3
+              },
+              "padding": [
+                0,
+                2
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "kJrjK",
+                  "name": "Tab Label",
+                  "fill": "$text",
+                  "content": "Overview",
+                  "fontFamily": "$font-body",
+                  "fontSize": 17,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "KU0hd",
+      "name": "Item slot Section",
+      "width": "fill_container",
+      "layout": "vertical",
+      "gap": 24,
+      "children": [
+        {
+          "type": "frame",
+          "id": "ekCUD",
+          "name": "Section Head",
+          "layout": "vertical",
+          "gap": 6,
+          "children": [
+            {
+              "type": "text",
+              "id": "lX8Yf",
+              "name": "Section Title",
+              "fill": "$text",
+              "content": "Item slot",
+              "fontFamily": "$font-display",
+              "fontSize": 32,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "wdHMR",
+              "name": "Section Note",
+              "fill": "$text-2",
+              "content": "Real Albion item art on a quiet tile.",
+              "fontFamily": "$font-body",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "IcX59",
+          "name": "Items Row",
+          "gap": 12,
+          "children": [
+            {
+              "type": "frame",
+              "id": "wVKSO",
+              "name": "Item Slot",
+              "reusable": true,
+              "width": 56,
+              "height": 56,
+              "fill": "$surface-2",
+              "cornerRadius": 6,
+              "stroke": "$line",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "padding": 3,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "f2TSu",
+                  "name": "Item Art",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "albion-items/T8_MAIN_HOLYSTAFF_AVALON.png",
+                    "mode": "contain"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "a4lu0",
+              "type": "ref",
+              "ref": "wVKSO",
+              "name": "Item T8_2H_RAM_KEEPER",
+              "descendants": {
+                "f2TSu": {
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "albion-items/T8_2H_RAM_KEEPER.png",
+                    "mode": "contain"
+                  }
+                }
+              }
+            },
+            {
+              "id": "M44Is",
+              "type": "ref",
+              "ref": "wVKSO",
+              "name": "Item T8_2H_CLEAVER_HELL",
+              "descendants": {
+                "f2TSu": {
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "albion-items/T8_2H_CLEAVER_HELL.png",
+                    "mode": "contain"
+                  }
+                }
+              }
+            },
+            {
+              "id": "QJUTl",
+              "type": "ref",
+              "ref": "wVKSO",
+              "name": "Item T8_2H_ICECRYSTAL_UNDEAD",
+              "descendants": {
+                "f2TSu": {
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "albion-items/T8_2H_ICECRYSTAL_UNDEAD.png",
+                    "mode": "contain"
+                  }
+                }
+              }
+            },
+            {
+              "id": "oSfAa",
+              "type": "ref",
+              "ref": "wVKSO",
+              "name": "Item T8_2H_AXE_AVALON",
+              "descendants": {
+                "f2TSu": {
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "albion-items/T8_2H_AXE_AVALON.png",
+                    "mode": "contain"
+                  }
+                }
+              }
+            },
+            {
+              "id": "j1LM4W",
+              "type": "ref",
+              "ref": "wVKSO",
+              "name": "Item T8_MAIN_ROCKMACE_KEEPER",
+              "descendants": {
+                "f2TSu": {
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "albion-items/T8_MAIN_ROCKMACE_KEEPER.png",
+                    "mode": "contain"
+                  }
+                }
+              }
+            },
+            {
+              "id": "ePcqi",
+              "type": "ref",
+              "ref": "wVKSO",
+              "name": "Item T8_HEAD_PLATE_SET3",
+              "descendants": {
+                "f2TSu": {
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "albion-items/T8_HEAD_PLATE_SET3.png",
+                    "mode": "contain"
+                  }
+                }
+              }
+            },
+            {
+              "id": "pEs9a",
+              "type": "ref",
+              "ref": "wVKSO",
+              "name": "Item T8_ARMOR_CLOTH_SET1",
+              "descendants": {
+                "f2TSu": {
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "albion-items/T8_ARMOR_CLOTH_SET1.png",
+                    "mode": "contain"
+                  }
+                }
+              }
+            },
+            {
+              "id": "lT4YG",
+              "type": "ref",
+              "ref": "wVKSO",
+              "name": "Item T8_SHOES_LEATHER_SET2",
+              "descendants": {
+                "f2TSu": {
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "albion-items/T8_SHOES_LEATHER_SET2.png",
+                    "mode": "contain"
+                  }
+                }
+              }
+            },
+            {
+              "id": "DmPoX",
+              "type": "ref",
+              "ref": "wVKSO",
+              "name": "Item T8_CAPEITEM_FW_MARTLOCK",
+              "descendants": {
+                "f2TSu": {
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "albion-items/T8_CAPEITEM_FW_MARTLOCK.png",
+                    "mode": "contain"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "xionN",
+      "name": "Site header Section",
+      "width": "fill_container",
+      "layout": "vertical",
+      "gap": 24,
+      "children": [
+        {
+          "type": "frame",
+          "id": "hfvTW",
+          "name": "Section Head",
+          "layout": "vertical",
+          "gap": 6,
+          "children": [
+            {
+              "type": "text",
+              "id": "NsSRc",
+              "name": "Section Title",
+              "fill": "$text",
+              "content": "Site header",
+              "fontFamily": "$font-display",
+              "fontSize": 32,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "Y2XkeS",
+              "name": "Section Note",
+              "fill": "$text-2",
+              "content": "Visitors see Sign in. Captains and organizers see their name and role. The nav is the same for everyone.",
+              "fontFamily": "$font-body",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "e4ymdZ",
+          "name": "Site Header",
+          "reusable": true,
+          "width": "fill_container",
+          "height": 80,
+          "fill": "$surface",
+          "stroke": "$line",
+          "strokeWidth": {
+            "bottom": 1
+          },
+          "gap": 72,
+          "padding": [
+            0,
+            72
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "KwLZC",
+              "name": "Brand",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "K2hUkn",
+                  "name": "Brand Icon",
+                  "width": 26,
+                  "height": 26,
+                  "icon": "crown",
+                  "library": "lucide",
+                  "fill": "$gold"
+                },
+                {
+                  "type": "text",
+                  "id": "wGIDl",
+                  "name": "Brand Name",
+                  "fill": "$text",
+                  "content": "CROWN LEAGUE",
+                  "fontFamily": "$font-display",
+                  "fontSize": 24,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.5
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "x8dti3",
+              "name": "Nav",
+              "height": "fill_container",
+              "gap": 36,
+              "children": [
+                {
+                  "id": "l5Oajd",
+                  "type": "ref",
+                  "ref": "N4dgO",
+                  "name": "Nav Overview",
+                  "variant": {
+                    "state": "active"
+                  },
+                  "height": "fill_container",
+                  "descendants": {
+                    "G3eWhA": {
+                      "content": "Overview"
+                    }
+                  }
+                },
+                {
+                  "id": "z2hNx",
+                  "type": "ref",
+                  "ref": "N4dgO",
+                  "name": "Nav Rounds",
+                  "variant": {
+                    "state": "inactive"
+                  },
+                  "height": "fill_container",
+                  "descendants": {
+                    "fXYl0": {
+                      "content": "Rounds"
+                    }
+                  }
+                },
+                {
+                  "id": "l1mTr",
+                  "type": "ref",
+                  "ref": "N4dgO",
+                  "name": "Nav Guilds",
+                  "variant": {
+                    "state": "inactive"
+                  },
+                  "height": "fill_container",
+                  "descendants": {
+                    "fXYl0": {
+                      "content": "Guilds"
+                    }
+                  }
+                },
+                {
+                  "id": "NPXlb",
+                  "type": "ref",
+                  "ref": "N4dgO",
+                  "name": "Nav Stats",
+                  "variant": {
+                    "state": "inactive"
+                  },
+                  "height": "fill_container",
+                  "descendants": {
+                    "fXYl0": {
+                      "content": "Stats"
+                    }
+                  }
+                },
+                {
+                  "id": "HZ3Ur",
+                  "type": "ref",
+                  "ref": "N4dgO",
+                  "name": "Nav Rules",
+                  "variant": {
+                    "state": "inactive"
+                  },
+                  "height": "fill_container",
+                  "descendants": {
+                    "fXYl0": {
+                      "content": "Rules"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "rwO5w",
+              "name": "Spacer",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "sbTwC",
+              "name": "Account",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "id": "z2t9hA",
+                  "type": "ref",
+                  "ref": "oUkDz",
+                  "name": "Sign In Button",
+                  "variant": {
+                    "tone": "secondary",
+                    "state": "default"
+                  },
+                  "height": 44,
+                  "descendants": {
+                    "D0xZpB": {
+                      "content": "Sign in"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "EguHs",
+                  "x": 0,
+                  "y": 0,
+                  "name": "User",
+                  "enabled": false,
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "JoH1K",
+                      "name": "User Mark",
+                      "width": 36,
+                      "height": 36,
+                      "fill": "$g-wolves",
+                      "cornerRadius": 8,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "lKnkY",
+                          "name": "User Mark Letter",
+                          "fill": "#FFFFFF",
+                          "content": "W",
+                          "fontFamily": "$font-display",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "i2RYFw",
+                      "name": "User Text",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "WUvQk",
+                          "name": "User Name",
+                          "fill": "$text",
+                          "content": "Kaelith",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "zwsv9",
+                          "name": "User Role",
+                          "fill": "$text-3",
+                          "content": "Captain, Martlock Wolves",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "imzfQ",
+      "name": "Fight card Section",
+      "width": "fill_container",
+      "layout": "vertical",
+      "gap": 24,
+      "children": [
+        {
+          "type": "frame",
+          "id": "edt6I",
+          "name": "Section Head",
+          "layout": "vertical",
+          "gap": 6,
+          "children": [
+            {
+              "type": "text",
+              "id": "CFJKI",
+              "name": "Section Title",
+              "fill": "$text",
+              "content": "Fight card",
+              "fontFamily": "$font-display",
+              "fontSize": 32,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "aZQDY",
+              "name": "Section Note",
+              "fill": "$text-2",
+              "content": "The whole card opens the fight. The winner reads brighter; the loser steps back.",
+              "fontFamily": "$font-body",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ISsAO",
+          "name": "Fight Cards Row",
+          "gap": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "zhnBP",
+              "name": "Fight Card",
+              "reusable": true,
+              "width": 320,
+              "fill": "$surface",
+              "cornerRadius": 8,
+              "stroke": "$line",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "gap": 12,
+              "padding": [
+                18,
+                20
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "uOIOx",
+                  "name": "Side A",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "KgZl8",
+                      "name": "Mark A",
+                      "width": 28,
+                      "height": 28,
+                      "fill": "$g-wolves",
+                      "cornerRadius": 6,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "bmBcq",
+                          "name": "Letter A",
+                          "fill": "#FFFFFF",
+                          "content": "W",
+                          "fontFamily": "$font-display",
+                          "fontSize": 16,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "zHk7Y",
+                      "name": "Name A",
+                      "fill": "$text",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Martlock Wolves",
+                      "fontFamily": "$font-body",
+                      "fontSize": 17,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "hGCM2",
+                      "name": "Score A",
+                      "fill": "$text",
+                      "content": "96",
+                      "fontFamily": "$font-display",
+                      "fontSize": 26,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GmaUb",
+                  "name": "Side B",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "c3DoE",
+                      "name": "Mark B",
+                      "width": 28,
+                      "height": 28,
+                      "fill": "$g-ravens",
+                      "cornerRadius": 6,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "e7l7W",
+                          "name": "Letter B",
+                          "fill": "#FFFFFF",
+                          "content": "R",
+                          "fontFamily": "$font-display",
+                          "fontSize": 16,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "j1zmx6",
+                      "name": "Name B",
+                      "fill": "$text-2",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Black Ravens",
+                      "fontFamily": "$font-body",
+                      "fontSize": 17,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "sjfFD",
+                      "name": "Score B",
+                      "fill": "$text-3",
+                      "content": "71",
+                      "fontFamily": "$font-display",
+                      "fontSize": 26,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "KW7LO",
+                  "name": "Card Foot",
+                  "width": "fill_container",
+                  "padding": [
+                    4,
+                    0,
+                    0,
+                    0
+                  ],
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "G37KJ",
+                      "type": "ref",
+                      "ref": "of2Cg",
+                      "name": "Card Status",
+                      "variant": {
+                        "status": "final"
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "U9AMe",
+                      "name": "Card Boards",
+                      "fill": "$text-3",
+                      "content": "2 boards",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "XaOvK",
+              "type": "ref",
+              "ref": "zhnBP",
+              "name": "Fight Card Live",
+              "stroke": "$live",
+              "descendants": {
+                "KgZl8": {
+                  "fill": "$g-wolves"
+                },
+                "bmBcq": {
+                  "content": "W"
+                },
+                "zHk7Y": {
+                  "content": "Martlock Wolves"
+                },
+                "hGCM2": {
+                  "content": "38"
+                },
+                "c3DoE": {
+                  "fill": "$g-bears"
+                },
+                "e7l7W": {
+                  "content": "B"
+                },
+                "j1zmx6": {
+                  "content": "Fort Sterling Bears",
+                  "fill": "$text"
+                },
+                "sjfFD": {
+                  "content": "31",
+                  "fill": "$text"
+                },
+                "G37KJ": {
+                  "variant": {
+                    "status": "live"
+                  }
+                },
+                "U9AMe": {
+                  "content": "Board 2 in progress"
+                }
+              }
+            },
+            {
+              "id": "beNVd",
+              "type": "ref",
+              "ref": "zhnBP",
+              "name": "Fight Card Upcoming",
+              "descendants": {
+                "KgZl8": {
+                  "fill": "$g-ravens"
+                },
+                "bmBcq": {
+                  "content": "R"
+                },
+                "zHk7Y": {
+                  "content": "Black Ravens"
+                },
+                "hGCM2": {
+                  "content": "–",
+                  "fill": "$text-3"
+                },
+                "c3DoE": {
+                  "fill": "$g-lions"
+                },
+                "e7l7W": {
+                  "content": "L"
+                },
+                "j1zmx6": {
+                  "content": "Caerleon Lions",
+                  "fill": "$text"
+                },
+                "sjfFD": {
+                  "content": "–"
+                },
+                "G37KJ": {
+                  "variant": {
+                    "status": "upcoming"
+                  }
+                },
+                "U9AMe": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "id": "TirEN",
+              "type": "ref",
+              "ref": "zhnBP",
+              "name": "Fight Card Hover",
+              "fill": "$surface-2",
+              "stroke": "$line-strong"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "BMIoC",
+      "name": "Form fields Section",
+      "width": "fill_container",
+      "layout": "vertical",
+      "gap": 24,
+      "children": [
+        {
+          "type": "frame",
+          "id": "Q0xPv",
+          "name": "Section Head",
+          "layout": "vertical",
+          "gap": 6,
+          "children": [
+            {
+              "type": "text",
+              "id": "hCj4L",
+              "name": "Section Title",
+              "fill": "$text",
+              "content": "Form fields",
+              "fontFamily": "$font-display",
+              "fontSize": 32,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "cW1Qr",
+              "name": "Section Note",
+              "fill": "$text-2",
+              "content": "Labels stay visible. Help text says what to enter; errors say how to fix it.",
+              "fontFamily": "$font-body",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "variants",
+          "id": "ndIGv",
+          "name": "Field",
+          "reusable": {
+            "state": [
+              "default",
+              "focus",
+              "error"
+            ]
+          },
+          "gap": 32,
+          "children": [
+            {
+              "type": "frame",
+              "id": "G5iPH",
+              "name": "Field",
+              "reusable": {
+                "state": "default"
+              },
+              "width": 420,
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "VaOP0",
+                  "name": "Field Label",
+                  "fill": "$text",
+                  "content": "Battle board link",
+                  "fontFamily": "$font-body",
+                  "fontSize": 15,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "oszkh",
+                  "name": "Field Box",
+                  "width": "fill_container",
+                  "height": 48,
+                  "fill": "$bg",
+                  "cornerRadius": 6,
+                  "stroke": "$line-strong",
+                  "strokeWidth": 1,
+                  "gap": 10,
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "s9iXbo",
+                      "name": "Field Icon",
+                      "width": 18,
+                      "height": 18,
+                      "icon": "link",
+                      "library": "lucide",
+                      "fill": "$text-3"
+                    },
+                    {
+                      "type": "text",
+                      "id": "UBIF0",
+                      "name": "Field Value",
+                      "fill": "$text-3",
+                      "content": "Paste a battle board link",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "DeKSJ",
+                  "name": "Field Help",
+                  "fill": "$text-3",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Boards from the same fight are merged automatically.",
+                  "fontFamily": "$font-body",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "VTCuX",
+              "name": "Field",
+              "reusable": {
+                "state": "focus"
+              },
+              "width": 420,
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "G1YhA1",
+                  "name": "Field Label",
+                  "fill": "$text",
+                  "content": "Battle board link",
+                  "fontFamily": "$font-body",
+                  "fontSize": 15,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "BvfBD",
+                  "name": "Field Box",
+                  "width": "fill_container",
+                  "height": 48,
+                  "fill": "$bg",
+                  "cornerRadius": 6,
+                  "stroke": "$gold",
+                  "strokeWidth": 2,
+                  "gap": 10,
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "h3H2gx",
+                      "name": "Field Icon",
+                      "width": 18,
+                      "height": 18,
+                      "icon": "link",
+                      "library": "lucide",
+                      "fill": "$text-3"
+                    },
+                    {
+                      "type": "text",
+                      "id": "NoYnT",
+                      "name": "Field Value",
+                      "fill": "$text",
+                      "content": "albion-battles/184227341",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "urqbC",
+                  "name": "Field Help",
+                  "fill": "$text-3",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Boards from the same fight are merged automatically.",
+                  "fontFamily": "$font-body",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Uinoe",
+              "name": "Field",
+              "reusable": {
+                "state": "error"
+              },
+              "width": 420,
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "dmd1I",
+                  "name": "Field Label",
+                  "fill": "$text",
+                  "content": "Battle board link",
+                  "fontFamily": "$font-body",
+                  "fontSize": 15,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "jvd9J",
+                  "name": "Field Box",
+                  "width": "fill_container",
+                  "height": 48,
+                  "fill": "$bg",
+                  "cornerRadius": 6,
+                  "stroke": "$live",
+                  "strokeWidth": 2,
+                  "gap": 10,
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "gJzxX",
+                      "name": "Field Icon",
+                      "width": 18,
+                      "height": 18,
+                      "icon": "link",
+                      "library": "lucide",
+                      "fill": "$text-3"
+                    },
+                    {
+                      "type": "text",
+                      "id": "QUPNb",
+                      "name": "Field Value",
+                      "fill": "$text",
+                      "content": "184227341",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "dAqIr",
+                  "name": "Field Help",
+                  "fill": "$live",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "That isn't a link. Copy the full address of the battle board.",
+                  "fontFamily": "$font-body",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "TDSAV",
+      "name": "Select and menu Section",
+      "width": "fill_container",
+      "layout": "vertical",
+      "gap": 24,
+      "children": [
+        {
+          "type": "frame",
+          "id": "k4dFB",
+          "name": "Section Head",
+          "layout": "vertical",
+          "gap": 6,
+          "children": [
+            {
+              "type": "text",
+              "id": "HRLMn",
+              "name": "Section Title",
+              "fill": "$text",
+              "content": "Select and menu",
+              "fontFamily": "$font-display",
+              "fontSize": 32,
+              "fontWeight": "600"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "DEvsF",
+          "name": "Select Row",
+          "gap": 32,
+          "children": [
+            {
+              "type": "frame",
+              "id": "HsWqQ",
+              "name": "Select",
+              "reusable": true,
+              "width": 360,
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "LTEZy",
+                  "name": "Select Label",
+                  "fill": "$text",
+                  "content": "Fight",
+                  "fontFamily": "$font-body",
+                  "fontSize": 15,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "N5U7R",
+                  "name": "Select Box",
+                  "width": "fill_container",
+                  "height": 48,
+                  "fill": "$bg",
+                  "cornerRadius": 6,
+                  "stroke": "$line-strong",
+                  "strokeWidth": 1,
+                  "gap": 10,
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "H8yLWC",
+                      "name": "Select Value",
+                      "fill": "$text",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Round 4: Wolves vs Bears",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "icon",
+                      "id": "Jc67N",
+                      "name": "Select Chevron",
+                      "width": 18,
+                      "height": 18,
+                      "icon": "chevron-down",
+                      "library": "lucide",
+                      "fill": "$text-2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "n0amcf",
+              "name": "Select Open",
+              "width": 360,
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "id": "bdZcO",
+                  "type": "ref",
+                  "ref": "HsWqQ",
+                  "name": "Select Opened",
+                  "width": "fill_container",
+                  "descendants": {
+                    "N5U7R": {
+                      "stroke": "$gold",
+                      "strokeWidth": 2
+                    },
+                    "Jc67N": {
+                      "icon": "chevron-up"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "O1NSz",
+                  "name": "Menu",
+                  "reusable": true,
+                  "width": "fill_container",
+                  "fill": "$surface-2",
+                  "cornerRadius": 8,
+                  "stroke": "$line-strong",
+                  "strokeWidth": 1,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#00000066",
+                    "offset": {
+                      "x": 0,
+                      "y": 12
+                    },
+                    "blur": 32
+                  },
+                  "layout": "vertical",
+                  "gap": 2,
+                  "padding": 6,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "f94sq",
+                      "name": "Menu Item",
+                      "width": "fill_container",
+                      "height": 44,
+                      "fill": "#00000000",
+                      "cornerRadius": 4,
+                      "gap": 10,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "fwEze",
+                          "name": "Menu Label",
+                          "fill": "$text-2",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Round 4: Lions vs Foxes",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "icon",
+                          "id": "Z7I7uD",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Menu Check",
+                          "enabled": false,
+                          "width": 18,
+                          "height": 18,
+                          "icon": "check",
+                          "library": "lucide",
+                          "fill": "$gold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "rxPOA",
+                      "name": "Menu Item",
+                      "width": "fill_container",
+                      "height": 44,
+                      "fill": "#00000000",
+                      "cornerRadius": 4,
+                      "gap": 10,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "hH9O5",
+                          "name": "Menu Label",
+                          "fill": "$text",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Round 4: Wolves vs Bears",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "icon",
+                          "id": "ICDB7",
+                          "name": "Menu Check",
+                          "width": 18,
+                          "height": 18,
+                          "icon": "check",
+                          "library": "lucide",
+                          "fill": "$gold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "aQthB",
+                      "name": "Menu Item",
+                      "width": "fill_container",
+                      "height": 44,
+                      "fill": "$surface-3",
+                      "cornerRadius": 4,
+                      "gap": 10,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Pg4ec",
+                          "name": "Menu Label",
+                          "fill": "$text",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Round 5: Ravens vs Lions",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "icon",
+                          "id": "xA7pi",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Menu Check",
+                          "enabled": false,
+                          "width": 18,
+                          "height": 18,
+                          "icon": "check",
+                          "library": "lucide",
+                          "fill": "$gold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "LClPJ",
+                      "name": "Menu Item",
+                      "width": "fill_container",
+                      "height": 44,
+                      "fill": "#00000000",
+                      "cornerRadius": 4,
+                      "gap": 10,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "jDFXN",
+                          "name": "Menu Label",
+                          "fill": "$text-2",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Round 5: Foxes vs Bears",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "icon",
+                          "id": "t9Rgz",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Menu Check",
+                          "enabled": false,
+                          "width": 18,
+                          "height": 18,
+                          "icon": "check",
+                          "library": "lucide",
+                          "fill": "$gold"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "dcd4m",
+      "name": "Dialog, toast and tooltip Section",
+      "width": "fill_container",
+      "layout": "vertical",
+      "gap": 24,
+      "children": [
+        {
+          "type": "frame",
+          "id": "ZIDke",
+          "name": "Section Head",
+          "layout": "vertical",
+          "gap": 6,
+          "children": [
+            {
+              "type": "text",
+              "id": "X68Vh",
+              "name": "Section Title",
+              "fill": "$text",
+              "content": "Dialog, toast and tooltip",
+              "fontFamily": "$font-display",
+              "fontSize": 32,
+              "fontWeight": "600"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "knHKZ",
+          "name": "Overlay Row",
+          "gap": 48,
+          "children": [
+            {
+              "type": "frame",
+              "id": "LLIpD",
+              "name": "Add Board Dialog",
+              "reusable": true,
+              "width": 600,
+              "fill": "$surface",
+              "cornerRadius": 12,
+              "stroke": "$line-strong",
+              "strokeWidth": 1,
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#00000088",
+                "offset": {
+                  "x": 0,
+                  "y": 24
+                },
+                "blur": 64
+              },
+              "layout": "vertical",
+              "gap": 28,
+              "padding": 36,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "mNI4f",
+                  "name": "Dialog Head",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "V7ykS",
+                      "name": "Dialog Title",
+                      "fill": "$text",
+                      "content": "Add a battle board",
+                      "fontFamily": "$font-display",
+                      "fontSize": 30,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "K8mF1P",
+                      "name": "Dialog Text",
+                      "fill": "$text-2",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Paste the board's link. Guilds, kills and players are read from it and added to the fight.",
+                      "lineHeight": 1.45,
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "id": "s5Feh",
+                  "type": "ref",
+                  "ref": "ndIGv",
+                  "variant": {
+                    "state": "focus"
+                  },
+                  "name": "Dialog Link Field",
+                  "width": "fill_container"
+                },
+                {
+                  "type": "frame",
+                  "id": "Z2uJA",
+                  "name": "Board Preview",
+                  "width": "fill_container",
+                  "fill": "$surface-2",
+                  "cornerRadius": 8,
+                  "gap": 40,
+                  "padding": [
+                    16,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "d8HiyL",
+                      "name": "Time Stat",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "l84WP",
+                          "name": "Stat Label",
+                          "fill": "$text-3",
+                          "content": "Time",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "gh2TG",
+                          "name": "Stat Value",
+                          "fill": "$text",
+                          "content": "21:41 – 22:02",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "B1DJR6",
+                      "name": "Players Stat",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "f5xYL",
+                          "name": "Stat Label",
+                          "fill": "$text-3",
+                          "content": "Players",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ZIjH9",
+                          "name": "Stat Value",
+                          "fill": "$text",
+                          "content": "96",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Y6gQM3",
+                      "name": "Kills Stat",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "zqYs6",
+                          "name": "Stat Label",
+                          "fill": "$text-3",
+                          "content": "Kills",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "MQyFQ",
+                          "name": "Stat Value",
+                          "fill": "$text",
+                          "content": "64",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "N5Yem9",
+                  "type": "ref",
+                  "ref": "HsWqQ",
+                  "name": "Dialog Fight Select",
+                  "width": "fill_container"
+                },
+                {
+                  "type": "frame",
+                  "id": "Cc8ig",
+                  "name": "Dialog Actions",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "justifyContent": "end",
+                  "children": [
+                    {
+                      "id": "k9sKM",
+                      "type": "ref",
+                      "ref": "oUkDz",
+                      "name": "Cancel Button",
+                      "variant": {
+                        "tone": "ghost",
+                        "state": "default"
+                      }
+                    },
+                    {
+                      "id": "MSCXX",
+                      "type": "ref",
+                      "ref": "oUkDz",
+                      "name": "Add Board Button",
+                      "variant": {
+                        "tone": "primary",
+                        "state": "default"
+                      },
+                      "descendants": {
+                        "p4R9dY": {
+                          "content": "Add board"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "tivtm",
+              "name": "Small Overlays",
+              "layout": "vertical",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "v92bzd",
+                  "name": "Toast",
+                  "reusable": true,
+                  "fill": "$surface-3",
+                  "cornerRadius": 8,
+                  "stroke": "$line-strong",
+                  "strokeWidth": 1,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#00000066",
+                    "offset": {
+                      "x": 0,
+                      "y": 12
+                    },
+                    "blur": 32
+                  },
+                  "gap": 14,
+                  "padding": [
+                    14,
+                    18
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "tZWRG",
+                      "name": "Toast Icon",
+                      "width": 20,
+                      "height": 20,
+                      "icon": "circle-check",
+                      "library": "lucide",
+                      "fill": "$gold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "P9Spw",
+                      "name": "Toast Text",
+                      "fill": "$text",
+                      "content": "Board 2 added to Wolves vs Bears",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "I2rRY",
+                      "name": "Toast Action",
+                      "fill": "$gold",
+                      "content": "Undo",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "sdjd2",
+                  "name": "Tooltip",
+                  "reusable": true,
+                  "width": 280,
+                  "fill": "$text",
+                  "cornerRadius": 6,
+                  "padding": [
+                    10,
+                    14
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "PD5ku",
+                      "name": "Tooltip Text",
+                      "fill": "$bg",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Kill difference: kills minus deaths across every fight.",
+                      "lineHeight": 1.4,
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

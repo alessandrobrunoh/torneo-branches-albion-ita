@@ -1,0 +1,3694 @@
+{
+  "type": "frame",
+  "id": "UV793",
+  "x": 2040,
+  "y": 2480,
+  "name": "Fight – Organizer",
+  "clip": true,
+  "width": 1920,
+  "height": 1080,
+  "fill": "$bg",
+  "layout": "vertical",
+  "children": [
+    {
+      "id": "SPFZr",
+      "type": "ref",
+      "ref": "e4ymdZ",
+      "name": "Site Header",
+      "width": "fill_container",
+      "descendants": {
+        "l5Oajd": {
+          "variant": {
+            "state": "inactive"
+          }
+        },
+        "z2hNx": {
+          "variant": {
+            "state": "active"
+          }
+        },
+        "l1mTr": {
+          "variant": {
+            "state": "inactive"
+          }
+        },
+        "NPXlb": {
+          "variant": {
+            "state": "inactive"
+          }
+        },
+        "HZ3Ur": {
+          "variant": {
+            "state": "inactive"
+          }
+        },
+        "z2t9hA": {
+          "enabled": false
+        },
+        "EguHs": {
+          "enabled": true
+        },
+        "JoH1K": {
+          "fill": "$surface-3"
+        },
+        "lKnkY": {
+          "content": "O",
+          "fill": "$gold"
+        },
+        "WUvQk": {
+          "content": "Morwen"
+        },
+        "zwsv9": {
+          "content": "Organizer"
+        }
+      }
+    },
+    {
+      "type": "frame",
+      "id": "jeRUd",
+      "name": "Body",
+      "width": "fill_container",
+      "height": "fill_container",
+      "layout": "vertical",
+      "gap": 28,
+      "padding": [
+        44,
+        72,
+        52,
+        72
+      ],
+      "children": [
+        {
+          "type": "frame",
+          "id": "ckpxC",
+          "name": "Crumb Row",
+          "width": "fill_container",
+          "height": 44,
+          "gap": 16,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "SRfm7",
+              "name": "Back Link",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "kHjLn",
+                  "name": "Back Icon",
+                  "width": 18,
+                  "height": 18,
+                  "icon": "arrow-left",
+                  "library": "lucide",
+                  "fill": "$text-2"
+                },
+                {
+                  "type": "text",
+                  "id": "cHgu6",
+                  "name": "Back Label",
+                  "fill": "$text-2",
+                  "content": "Round 1, Sun 6 Dec",
+                  "fontFamily": "$font-body",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "A2bYjN",
+              "name": "Spacer",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "id": "u1oE6",
+              "type": "ref",
+              "ref": "oUkDz",
+              "name": "Edit result Button",
+              "variant": {
+                "tone": "secondary",
+                "state": "default"
+              },
+              "height": 44,
+              "descendants": {
+                "L2jD5": {
+                  "enabled": true,
+                  "icon": "pencil"
+                },
+                "D0xZpB": {
+                  "content": "Edit result"
+                }
+              }
+            },
+            {
+              "id": "Cot8V",
+              "type": "ref",
+              "ref": "oUkDz",
+              "name": "Add battle board Button",
+              "variant": {
+                "tone": "primary",
+                "state": "default"
+              },
+              "height": 44,
+              "descendants": {
+                "EBfBy": {
+                  "enabled": true,
+                  "icon": "plus"
+                },
+                "p4R9dY": {
+                  "content": "Add battle board"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "o5hi7i",
+          "name": "Fight Hero",
+          "width": "fill_container",
+          "gap": 40,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "bsQY0",
+              "name": "Hero Wolves",
+              "width": "fill_container",
+              "gap": 20,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "am6UE",
+                  "name": "Mark Wolves",
+                  "width": 64,
+                  "height": 64,
+                  "fill": "$g-wolves",
+                  "cornerRadius": 13,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qnQ75",
+                      "name": "Mark Letter",
+                      "fill": "#FFFFFF",
+                      "content": "W",
+                      "fontFamily": "$font-display",
+                      "fontSize": 36,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "IAoUH",
+                  "name": "Hero Text",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "upAjK",
+                      "name": "Hero Name",
+                      "fill": "$text",
+                      "content": "Martlock Wolves",
+                      "fontFamily": "$font-display",
+                      "fontSize": 40,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "g6Vq4",
+                      "name": "Hero Result",
+                      "fill": "$gold",
+                      "content": "Winner, +3 points",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "uobzY",
+              "name": "Hero Score",
+              "layout": "vertical",
+              "gap": 2,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "HHTFU",
+                  "name": "Score Line",
+                  "gap": 20,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "g44Gm",
+                      "name": "Score A",
+                      "fill": "$text",
+                      "content": "32",
+                      "lineHeight": 1,
+                      "fontFamily": "$font-display",
+                      "fontSize": 88,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "cIzOz",
+                      "name": "Score Dash",
+                      "fill": "$text-3",
+                      "content": "–",
+                      "fontFamily": "$font-display",
+                      "fontSize": 48,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "GeQpg",
+                      "name": "Score B",
+                      "fill": "$text-2",
+                      "content": "24",
+                      "lineHeight": 1,
+                      "fontFamily": "$font-display",
+                      "fontSize": 88,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "cF78z",
+                  "name": "Score Note",
+                  "fill": "$text-3",
+                  "content": "Kills across 2 boards, 58 minutes",
+                  "fontFamily": "$font-body",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "z4P41E",
+              "name": "Hero Ravens",
+              "width": "fill_container",
+              "gap": 20,
+              "justifyContent": "end",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "maO7f",
+                  "name": "Hero Text",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "QQGJH",
+                      "name": "Hero Name",
+                      "fill": "$text-2",
+                      "content": "Black Ravens",
+                      "fontFamily": "$font-display",
+                      "fontSize": 40,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "N7fnY",
+                      "name": "Hero Result",
+                      "fill": "$text-3",
+                      "content": "0 points",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "rLyMF",
+                  "name": "Mark Ravens",
+                  "width": 64,
+                  "height": 64,
+                  "fill": "$g-ravens",
+                  "cornerRadius": 13,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "aGCav",
+                      "name": "Mark Letter",
+                      "fill": "#FFFFFF",
+                      "content": "R",
+                      "fontFamily": "$font-display",
+                      "fontSize": 36,
+                      "fontWeight": "700"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "niZON",
+          "name": "View Row",
+          "width": "fill_container",
+          "stroke": "$line",
+          "strokeWidth": {
+            "bottom": 1
+          },
+          "gap": 32,
+          "alignItems": "center",
+          "children": [
+            {
+              "id": "vfh4m",
+              "type": "ref",
+              "ref": "N4dgO",
+              "name": "Tab Summary",
+              "variant": {
+                "state": "active"
+              },
+              "descendants": {
+                "G3eWhA": {
+                  "content": "Summary"
+                }
+              }
+            },
+            {
+              "id": "LSGnP",
+              "type": "ref",
+              "ref": "N4dgO",
+              "name": "Tab Kills",
+              "variant": {
+                "state": "inactive"
+              },
+              "descendants": {
+                "fXYl0": {
+                  "content": "Kills"
+                }
+              }
+            },
+            {
+              "id": "f65MPm",
+              "type": "ref",
+              "ref": "N4dgO",
+              "name": "Tab Players & builds",
+              "variant": {
+                "state": "inactive"
+              },
+              "descendants": {
+                "fXYl0": {
+                  "content": "Players & builds"
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "TaIzu",
+              "name": "Spacer",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "h7dsTO",
+              "name": "Board Picker",
+              "fill": "$surface",
+              "cornerRadius": 8,
+              "stroke": "$line",
+              "strokeWidth": 1,
+              "gap": 4,
+              "padding": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "gRg0L",
+                  "name": "Board Option",
+                  "height": 40,
+                  "fill": "$surface-3",
+                  "cornerRadius": 6,
+                  "gap": 8,
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "xzrbY",
+                      "name": "Option Label",
+                      "fill": "$text",
+                      "content": "All boards",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UEzQi",
+                  "name": "Board Option",
+                  "height": 40,
+                  "fill": "#00000000",
+                  "cornerRadius": 6,
+                  "gap": 8,
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "AfRJw",
+                      "name": "Option Label",
+                      "fill": "$text-2",
+                      "content": "Board 1",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "HKBEk",
+                      "name": "Option Time",
+                      "fill": "$text-3",
+                      "content": "21:04–21:38",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "QRLAS",
+                  "name": "Board Option",
+                  "height": 40,
+                  "fill": "#00000000",
+                  "cornerRadius": 6,
+                  "gap": 8,
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "DiHz2",
+                      "name": "Option Label",
+                      "fill": "$text-2",
+                      "content": "Board 2",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "u0WM14",
+                      "name": "Option Time",
+                      "fill": "$text-3",
+                      "content": "21:41–22:02",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Z3BWv",
+          "name": "Summary Content",
+          "width": "fill_container",
+          "height": "fill_container",
+          "gap": 28,
+          "children": [
+            {
+              "type": "frame",
+              "id": "j3wl2q",
+              "name": "Summary Left",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 28,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "SrSAH",
+                  "name": "Kill Timeline Panel",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 12,
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": [
+                    28,
+                    32
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "byeIb",
+                      "name": "Timeline Head",
+                      "width": "fill_container",
+                      "gap": 28,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "lJvgY",
+                          "name": "Timeline Title",
+                          "fill": "$text",
+                          "content": "Kills over time",
+                          "fontFamily": "$font-display",
+                          "fontSize": 26,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "XjGmX",
+                          "name": "Spacer",
+                          "width": "fill_container",
+                          "height": 1
+                        },
+                        {
+                          "type": "frame",
+                          "id": "TuLtd",
+                          "name": "Legend Wolves",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 3,
+                              "id": "ENz3X",
+                              "name": "Legend Swatch",
+                              "fill": "$g-wolves",
+                              "width": 12,
+                              "height": 12
+                            },
+                            {
+                              "type": "text",
+                              "id": "wKO5n",
+                              "name": "Legend Label",
+                              "fill": "$text-2",
+                              "content": "Wolves above",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "i8qMz",
+                          "name": "Legend Ravens",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 3,
+                              "id": "gemrj",
+                              "name": "Legend Swatch",
+                              "fill": "$g-ravens",
+                              "width": 12,
+                              "height": 12
+                            },
+                            {
+                              "type": "text",
+                              "id": "PFpZq",
+                              "name": "Legend Label",
+                              "fill": "$text-2",
+                              "content": "Ravens below",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xa3pm",
+                      "name": "Chart",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "gap": 20,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "LlVQ5",
+                          "name": "Board 1 Chart",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "layout": "vertical",
+                          "gap": 10,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Akjye",
+                              "name": "Bars",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "gap": 4,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "P6g7N7",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "ZtoMx",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end"
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "UHZ1P",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "BjXLu",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "H09aPL",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "ga51V",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            2,
+                                            2,
+                                            0,
+                                            0
+                                          ],
+                                          "id": "alfKI",
+                                          "name": "Bar W",
+                                          "fill": "$g-wolves",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "fR9g8",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "OKMqM",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "E4o1g",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "QjLL3",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            2,
+                                            2,
+                                            0,
+                                            0
+                                          ],
+                                          "id": "yaX4t",
+                                          "name": "Bar W",
+                                          "fill": "$g-wolves",
+                                          "width": "fill_container",
+                                          "height": 60
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "BUREP",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "z7A7O",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            0,
+                                            0,
+                                            2,
+                                            2
+                                          ],
+                                          "id": "DW6nv",
+                                          "name": "Bar R",
+                                          "fill": "$g-ravens",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "zKouG",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "tW91P",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            2,
+                                            2,
+                                            0,
+                                            0
+                                          ],
+                                          "id": "eV9Mc",
+                                          "name": "Bar W",
+                                          "fill": "$g-wolves",
+                                          "width": "fill_container",
+                                          "height": 90
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "S6AyO",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "EorCT",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            0,
+                                            0,
+                                            2,
+                                            2
+                                          ],
+                                          "id": "r45aNe",
+                                          "name": "Bar R",
+                                          "fill": "$g-ravens",
+                                          "width": "fill_container",
+                                          "height": 60
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "IayQc",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "vUlh0",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            2,
+                                            2,
+                                            0,
+                                            0
+                                          ],
+                                          "id": "zRWUy",
+                                          "name": "Bar W",
+                                          "fill": "$g-wolves",
+                                          "width": "fill_container",
+                                          "height": 60
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "Dq6hJ",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "DiEtG",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            0,
+                                            0,
+                                            2,
+                                            2
+                                          ],
+                                          "id": "zEqHx",
+                                          "name": "Bar R",
+                                          "fill": "$g-ravens",
+                                          "width": "fill_container",
+                                          "height": 60
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "l0owM",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "Ons7f",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            2,
+                                            2,
+                                            0,
+                                            0
+                                          ],
+                                          "id": "QehhI",
+                                          "name": "Bar W",
+                                          "fill": "$g-wolves",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "k4A4O",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "AaHe5",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            0,
+                                            0,
+                                            2,
+                                            2
+                                          ],
+                                          "id": "v7KOqm",
+                                          "name": "Bar R",
+                                          "fill": "$g-ravens",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "oXpM2",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "yrOvV",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end"
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "ThhhD",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "xpHHT",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            0,
+                                            0,
+                                            2,
+                                            2
+                                          ],
+                                          "id": "mCJth",
+                                          "name": "Bar R",
+                                          "fill": "$g-ravens",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "xM3na",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "R6asXW",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            2,
+                                            2,
+                                            0,
+                                            0
+                                          ],
+                                          "id": "NVfcI",
+                                          "name": "Bar W",
+                                          "fill": "$g-wolves",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "Vazxj",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "lu3r2",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "ScAos",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "L5NNms",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end"
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "yvr62",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "Kzw88",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "sE56v",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "wMT6h",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            2,
+                                            2,
+                                            0,
+                                            0
+                                          ],
+                                          "id": "UbvH1",
+                                          "name": "Bar W",
+                                          "fill": "$g-wolves",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "d0p6uE",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "FqAxi",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            0,
+                                            0,
+                                            2,
+                                            2
+                                          ],
+                                          "id": "KAKYt",
+                                          "name": "Bar R",
+                                          "fill": "$g-ravens",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "EiCtf",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "L7ri6s",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            2,
+                                            2,
+                                            0,
+                                            0
+                                          ],
+                                          "id": "wTrQF",
+                                          "name": "Bar W",
+                                          "fill": "$g-wolves",
+                                          "width": "fill_container",
+                                          "height": 60
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "eh1Ze",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "bbSeL",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            0,
+                                            0,
+                                            2,
+                                            2
+                                          ],
+                                          "id": "ogJqI",
+                                          "name": "Bar R",
+                                          "fill": "$g-ravens",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "HwKyL",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "y67FN",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            2,
+                                            2,
+                                            0,
+                                            0
+                                          ],
+                                          "id": "uPri3",
+                                          "name": "Bar W",
+                                          "fill": "$g-wolves",
+                                          "width": "fill_container",
+                                          "height": 90
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "ZVE0X",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "aftIs",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            0,
+                                            0,
+                                            2,
+                                            2
+                                          ],
+                                          "id": "rORZX",
+                                          "name": "Bar R",
+                                          "fill": "$g-ravens",
+                                          "width": "fill_container",
+                                          "height": 60
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "RIiIv",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "o29Ykz",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            2,
+                                            2,
+                                            0,
+                                            0
+                                          ],
+                                          "id": "V9RvTS",
+                                          "name": "Bar W",
+                                          "fill": "$g-wolves",
+                                          "width": "fill_container",
+                                          "height": 60
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "kIVmA",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "dIoZX",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            0,
+                                            0,
+                                            2,
+                                            2
+                                          ],
+                                          "id": "It1BH",
+                                          "name": "Bar R",
+                                          "fill": "$g-ravens",
+                                          "width": "fill_container",
+                                          "height": 60
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "bgrIT",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "OSGSq",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            2,
+                                            2,
+                                            0,
+                                            0
+                                          ],
+                                          "id": "q7jhJa",
+                                          "name": "Bar W",
+                                          "fill": "$g-wolves",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "msLiU",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "cldFX",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            0,
+                                            0,
+                                            2,
+                                            2
+                                          ],
+                                          "id": "vWb3v",
+                                          "name": "Bar R",
+                                          "fill": "$g-ravens",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "JHduA",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "nITxm",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            2,
+                                            2,
+                                            0,
+                                            0
+                                          ],
+                                          "id": "VPsqD",
+                                          "name": "Bar W",
+                                          "fill": "$g-wolves",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "Lhhzx",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "Y6XTp",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            0,
+                                            0,
+                                            2,
+                                            2
+                                          ],
+                                          "id": "f9Nu1J",
+                                          "name": "Bar R",
+                                          "fill": "$g-ravens",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "YYKWp",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "yPtt5",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            2,
+                                            2,
+                                            0,
+                                            0
+                                          ],
+                                          "id": "PCGO5",
+                                          "name": "Bar W",
+                                          "fill": "$g-wolves",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "kEVSF",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "UvxWR",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "D6u7Bz",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "s96Dv",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end"
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "FJwvl",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "MX0KT",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "EwoUF",
+                              "name": "Board Axis",
+                              "width": "fill_container",
+                              "gap": 12,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "KYSYd",
+                                  "name": "Axis Start",
+                                  "fill": "$text-3",
+                                  "content": "21:04",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "KFTU4",
+                                  "name": "Axis Mid",
+                                  "width": "fill_container",
+                                  "gap": 10,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "CJtdD",
+                                      "name": "Board Name",
+                                      "fill": "$text",
+                                      "content": "Board 1",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 15,
+                                      "fontWeight": "600"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "ILgNj",
+                                      "name": "Board Score",
+                                      "fill": "$text-2",
+                                      "content": "Wolves 21 – 15 Ravens",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 15,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "i8BSPd",
+                                  "name": "Axis End",
+                                  "fill": "$text-3",
+                                  "content": "21:38",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "dLuww",
+                          "name": "Board Break",
+                          "fill": "$line",
+                          "width": 1,
+                          "height": "fill_container"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "pICme",
+                          "name": "Board 2 Chart",
+                          "width": 560,
+                          "height": "fill_container",
+                          "layout": "vertical",
+                          "gap": 10,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Yxfao",
+                              "name": "Bars",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "gap": 4,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "j6TbF",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "hizzS",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end"
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "C6HhU",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "B623sW",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            0,
+                                            0,
+                                            2,
+                                            2
+                                          ],
+                                          "id": "l2cXs",
+                                          "name": "Bar R",
+                                          "fill": "$g-ravens",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "hbWuP",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "d3k3pL",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            2,
+                                            2,
+                                            0,
+                                            0
+                                          ],
+                                          "id": "l7DHCZ",
+                                          "name": "Bar W",
+                                          "fill": "$g-wolves",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "iwSrx",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "lZ0Tn",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            0,
+                                            0,
+                                            2,
+                                            2
+                                          ],
+                                          "id": "jy944",
+                                          "name": "Bar R",
+                                          "fill": "$g-ravens",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "M5KOuA",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "W1UwS",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            2,
+                                            2,
+                                            0,
+                                            0
+                                          ],
+                                          "id": "wGiP3",
+                                          "name": "Bar W",
+                                          "fill": "$g-wolves",
+                                          "width": "fill_container",
+                                          "height": 60
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "WOBDh",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "i7pAiO",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            0,
+                                            0,
+                                            2,
+                                            2
+                                          ],
+                                          "id": "qu9s6",
+                                          "name": "Bar R",
+                                          "fill": "$g-ravens",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "JdgUV",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "tOojk",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            2,
+                                            2,
+                                            0,
+                                            0
+                                          ],
+                                          "id": "XqMFM",
+                                          "name": "Bar W",
+                                          "fill": "$g-wolves",
+                                          "width": "fill_container",
+                                          "height": 60
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "XGsgq",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "Y9zlC",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            0,
+                                            0,
+                                            2,
+                                            2
+                                          ],
+                                          "id": "dtGqm",
+                                          "name": "Bar R",
+                                          "fill": "$g-ravens",
+                                          "width": "fill_container",
+                                          "height": 60
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "Ccv2C",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "Y9xH2",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            2,
+                                            2,
+                                            0,
+                                            0
+                                          ],
+                                          "id": "wCxKM",
+                                          "name": "Bar W",
+                                          "fill": "$g-wolves",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "i5JyeB",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "wlGwR",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            0,
+                                            0,
+                                            2,
+                                            2
+                                          ],
+                                          "id": "wEx1r",
+                                          "name": "Bar R",
+                                          "fill": "$g-ravens",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "fPjB7",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "BIENe",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            2,
+                                            2,
+                                            0,
+                                            0
+                                          ],
+                                          "id": "NUcCw",
+                                          "name": "Bar W",
+                                          "fill": "$g-wolves",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "Jxg7z",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "oZk58",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            0,
+                                            0,
+                                            2,
+                                            2
+                                          ],
+                                          "id": "C5Mo70",
+                                          "name": "Bar R",
+                                          "fill": "$g-ravens",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "z5yOrR",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "J5V768",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            2,
+                                            2,
+                                            0,
+                                            0
+                                          ],
+                                          "id": "fgY77",
+                                          "name": "Bar W",
+                                          "fill": "$g-wolves",
+                                          "width": "fill_container",
+                                          "height": 60
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "QKhDo",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "AM4xF",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            0,
+                                            0,
+                                            2,
+                                            2
+                                          ],
+                                          "id": "UJZiI",
+                                          "name": "Bar R",
+                                          "fill": "$g-ravens",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "bdR8i",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "Z6xXP",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            2,
+                                            2,
+                                            0,
+                                            0
+                                          ],
+                                          "id": "lTlCz",
+                                          "name": "Bar W",
+                                          "fill": "$g-wolves",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "yqvj3",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "XiwwK",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "ygIMK",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "QXKue",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            2,
+                                            2,
+                                            0,
+                                            0
+                                          ],
+                                          "id": "jqnWv",
+                                          "name": "Bar W",
+                                          "fill": "$g-wolves",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "YjScD",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "r5ZHj",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "cornerRadius": [
+                                            0,
+                                            0,
+                                            2,
+                                            2
+                                          ],
+                                          "id": "K59jL",
+                                          "name": "Bar R",
+                                          "fill": "$g-ravens",
+                                          "width": "fill_container",
+                                          "height": 30
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "SSoS0",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "Jo39r",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end"
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "d0H5wq",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "TxuO7",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "iHth4",
+                                  "name": "Bin",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "XMBdl",
+                                      "name": "Bin Up",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical",
+                                      "justifyContent": "end"
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "E0xj0E",
+                                      "name": "Axis",
+                                      "fill": "$line-strong",
+                                      "width": "fill_container",
+                                      "height": 1
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "CMw5P",
+                                      "name": "Bin Down",
+                                      "width": "fill_container",
+                                      "height": "fill_container",
+                                      "layout": "vertical"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "J8FrRG",
+                              "name": "Board Axis",
+                              "width": "fill_container",
+                              "gap": 12,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "jko3O",
+                                  "name": "Axis Start",
+                                  "fill": "$text-3",
+                                  "content": "21:41",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "swBul",
+                                  "name": "Axis Mid",
+                                  "width": "fill_container",
+                                  "gap": 10,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "HFxDs",
+                                      "name": "Board Name",
+                                      "fill": "$text",
+                                      "content": "Board 2",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 15,
+                                      "fontWeight": "600"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "JtyPc",
+                                      "name": "Board Score",
+                                      "fill": "$text-2",
+                                      "content": "Wolves 11 – 9 Ravens",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 15,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "OHMZP",
+                                  "name": "Axis End",
+                                  "fill": "$text-3",
+                                  "content": "22:02",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "BpOjN",
+                  "name": "Top Players Panel",
+                  "width": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 12,
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 18,
+                  "padding": [
+                    28,
+                    32
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "o95jm",
+                      "name": "Top Title",
+                      "fill": "$text",
+                      "content": "MVPs",
+                      "fontFamily": "$font-display",
+                      "fontSize": 26,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "N9rRcm",
+                      "name": "Top Row",
+                      "width": "fill_container",
+                      "gap": 40,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "qHqL5",
+                          "name": "MVP DPS",
+                          "width": "fill_container",
+                          "gap": 16,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "z46bhC",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Weapon",
+                              "width": 64,
+                              "height": 64,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_CLEAVER_HELL.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "aaL9v",
+                              "name": "MVP Text",
+                              "layout": "vertical",
+                              "gap": 3,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "VojEI",
+                                  "name": "MVP Category Row",
+                                  "gap": 6,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "ZEEkn",
+                                      "name": "MVP Icon",
+                                      "width": 15,
+                                      "height": 15,
+                                      "icon": "crown",
+                                      "library": "lucide",
+                                      "fill": "$gold"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "kUjrH",
+                                      "name": "MVP Category",
+                                      "fill": "$gold",
+                                      "content": "MVP DPS",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 14,
+                                      "fontWeight": "700"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "ys0AG",
+                                  "name": "MVP Name Row",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "t8syAP",
+                                      "name": "Mark Wolves",
+                                      "width": 18,
+                                      "height": 18,
+                                      "fill": "$g-wolves",
+                                      "cornerRadius": 4,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "MEaSo",
+                                          "name": "Mark Letter",
+                                          "fill": "#FFFFFF",
+                                          "content": "W",
+                                          "fontFamily": "$font-display",
+                                          "fontSize": 10,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "a3yRUc",
+                                      "name": "MVP Name",
+                                      "fill": "$text",
+                                      "content": "Brakkus",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 18,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "ZpROe",
+                                  "name": "MVP Value",
+                                  "fill": "$text",
+                                  "content": "412k damage",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 22,
+                                  "fontWeight": "700"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "hwCRk",
+                                  "name": "MVP Sub",
+                                  "fill": "$text-3",
+                                  "content": "9 kills, 1 death",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "seyVT",
+                          "name": "MVP Healer",
+                          "width": "fill_container",
+                          "gap": 16,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "ZPKHv",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Weapon",
+                              "width": 64,
+                              "height": 64,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_MAIN_HOLYSTAFF_AVALON.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "M1ILfo",
+                              "name": "MVP Text",
+                              "layout": "vertical",
+                              "gap": 3,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "l2LsBO",
+                                  "name": "MVP Category Row",
+                                  "gap": 6,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "zQFP4",
+                                      "name": "MVP Icon",
+                                      "width": 15,
+                                      "height": 15,
+                                      "icon": "crown",
+                                      "library": "lucide",
+                                      "fill": "$gold"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "kbDt4",
+                                      "name": "MVP Category",
+                                      "fill": "$gold",
+                                      "content": "MVP Healer",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 14,
+                                      "fontWeight": "700"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "DAKEb",
+                                  "name": "MVP Name Row",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "GOWQ3",
+                                      "name": "Mark Ravens",
+                                      "width": 18,
+                                      "height": 18,
+                                      "fill": "$g-ravens",
+                                      "cornerRadius": 4,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "ty44t",
+                                          "name": "Mark Letter",
+                                          "fill": "#FFFFFF",
+                                          "content": "R",
+                                          "fontFamily": "$font-display",
+                                          "fontSize": 10,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "G5os4",
+                                      "name": "MVP Name",
+                                      "fill": "$text",
+                                      "content": "Isolde",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 18,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "AneUR",
+                                  "name": "MVP Value",
+                                  "fill": "$text",
+                                  "content": "386k healing",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 22,
+                                  "fontWeight": "700"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "PZUwS",
+                                  "name": "MVP Sub",
+                                  "fill": "$text-3",
+                                  "content": "2 deaths",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "LSCCN",
+                          "name": "Best DPS, Ravens",
+                          "width": "fill_container",
+                          "gap": 16,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "x7uNRA",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Weapon",
+                              "width": 64,
+                              "height": 64,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_2H_HARPOON_HELL.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "r46Ah0",
+                              "name": "MVP Text",
+                              "layout": "vertical",
+                              "gap": 3,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "d1ovoB",
+                                  "name": "MVP Category Row",
+                                  "gap": 6,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "Ext5s",
+                                      "name": "MVP Category",
+                                      "fill": "$text-3",
+                                      "content": "Best DPS, Ravens",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 14
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "WaENv",
+                                  "name": "MVP Name Row",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "w3DHF",
+                                      "name": "Mark Ravens",
+                                      "width": 18,
+                                      "height": 18,
+                                      "fill": "$g-ravens",
+                                      "cornerRadius": 4,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "s2UmkO",
+                                          "name": "Mark Letter",
+                                          "fill": "#FFFFFF",
+                                          "content": "R",
+                                          "fontFamily": "$font-display",
+                                          "fontSize": 10,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "fk4Nx",
+                                      "name": "MVP Name",
+                                      "fill": "$text",
+                                      "content": "Kestrel",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 18,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "AhiQS",
+                                  "name": "MVP Value",
+                                  "fill": "$text-2",
+                                  "content": "318k damage",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 22,
+                                  "fontWeight": "700"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "ssB0r",
+                                  "name": "MVP Sub",
+                                  "fill": "$text-3",
+                                  "content": "7 kills, 3 deaths",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "nVOXk",
+                          "name": "Best healer, Wolves",
+                          "width": "fill_container",
+                          "gap": 16,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "jytN3",
+                              "type": "ref",
+                              "ref": "wVKSO",
+                              "name": "Weapon",
+                              "width": 64,
+                              "height": 64,
+                              "descendants": {
+                                "f2TSu": {
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "albion-items/T8_MAIN_HOLYSTAFF_AVALON.png",
+                                    "mode": "contain"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "x2P7w2",
+                              "name": "MVP Text",
+                              "layout": "vertical",
+                              "gap": 3,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "j9fPth",
+                                  "name": "MVP Category Row",
+                                  "gap": 6,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "AXDFa",
+                                      "name": "MVP Category",
+                                      "fill": "$text-3",
+                                      "content": "Best healer, Wolves",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 14
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "uvTq3",
+                                  "name": "MVP Name Row",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "A2SQAv",
+                                      "name": "Mark Wolves",
+                                      "width": 18,
+                                      "height": 18,
+                                      "fill": "$g-wolves",
+                                      "cornerRadius": 4,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "A5QOyT",
+                                          "name": "Mark Letter",
+                                          "fill": "#FFFFFF",
+                                          "content": "W",
+                                          "fontFamily": "$font-display",
+                                          "fontSize": 10,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "p8l2z1",
+                                      "name": "MVP Name",
+                                      "fill": "$text",
+                                      "content": "Fenna",
+                                      "fontFamily": "$font-body",
+                                      "fontSize": 18,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "F8mjmS",
+                                  "name": "MVP Value",
+                                  "fill": "$text-2",
+                                  "content": "341k healing",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 22,
+                                  "fontWeight": "700"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "Pfbwj",
+                                  "name": "MVP Sub",
+                                  "fill": "$text-3",
+                                  "content": "1 death",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "iw03u",
+              "name": "Head To Head Panel",
+              "width": 560,
+              "height": "fill_container",
+              "fill": "$surface",
+              "cornerRadius": 12,
+              "stroke": "$line",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "padding": [
+                28,
+                32
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "IWZbU",
+                  "name": "H2H Head",
+                  "width": "fill_container",
+                  "gap": 10,
+                  "padding": [
+                    0,
+                    0,
+                    16,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "l0JAH",
+                      "name": "H2H Title",
+                      "fill": "$text",
+                      "content": "Head to head",
+                      "fontFamily": "$font-display",
+                      "fontSize": 26,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qnRiQ",
+                      "name": "Spacer",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "XQFrC",
+                      "name": "Mark Wolves",
+                      "width": 24,
+                      "height": 24,
+                      "fill": "$g-wolves",
+                      "cornerRadius": 5,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "jExOJ",
+                          "name": "Mark Letter",
+                          "fill": "#FFFFFF",
+                          "content": "W",
+                          "fontFamily": "$font-display",
+                          "fontSize": 13,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "HgIVg",
+                      "name": "H2H Vs",
+                      "fill": "$text-3",
+                      "content": "vs",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "L8XpjW",
+                      "name": "Mark Ravens",
+                      "width": 24,
+                      "height": 24,
+                      "fill": "$g-ravens",
+                      "cornerRadius": 5,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "dca7H",
+                          "name": "Mark Letter",
+                          "fill": "#FFFFFF",
+                          "content": "R",
+                          "fontFamily": "$font-display",
+                          "fontSize": 13,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "lBCJJ",
+                  "name": "H2H Kills",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "layout": "vertical",
+                  "gap": 10,
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "uCLrO",
+                      "name": "H2H Values",
+                      "width": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "HQPz2",
+                          "name": "Value A",
+                          "fill": "$text",
+                          "content": "32",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "bGCi6",
+                          "name": "H2H Label Box",
+                          "width": "fill_container",
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "KMe2N",
+                              "name": "H2H Label",
+                              "fill": "$text-2",
+                              "content": "Kills",
+                              "fontFamily": "$font-body",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "bnWLn",
+                          "name": "Value B",
+                          "fill": "$text-2",
+                          "content": "24",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ZT6TQ",
+                      "name": "H2H Bar",
+                      "width": "fill_container",
+                      "height": 6,
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 3,
+                          "id": "hJdqr",
+                          "name": "Bar A",
+                          "fill": "$g-wolves",
+                          "width": 282,
+                          "height": 6
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 3,
+                          "id": "x5ODu7",
+                          "name": "Bar B",
+                          "fill": "$g-ravens",
+                          "width": "fill_container",
+                          "height": 6
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ZFQxp",
+                  "name": "H2H Deaths",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "layout": "vertical",
+                  "gap": 10,
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Xxfv9",
+                      "name": "H2H Values",
+                      "width": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "y5ep24",
+                          "name": "Value A",
+                          "fill": "$text-2",
+                          "content": "24",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "t8aBjU",
+                          "name": "H2H Label Box",
+                          "width": "fill_container",
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "nmufh",
+                              "name": "H2H Label",
+                              "fill": "$text-2",
+                              "content": "Deaths",
+                              "fontFamily": "$font-body",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "Kn8AE",
+                          "name": "Value B",
+                          "fill": "$text",
+                          "content": "32",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "In2ht",
+                      "name": "H2H Bar",
+                      "width": "fill_container",
+                      "height": 6,
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 3,
+                          "id": "Z7E0S",
+                          "name": "Bar A",
+                          "fill": "$g-wolves",
+                          "width": 211,
+                          "height": 6
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 3,
+                          "id": "ktabs",
+                          "name": "Bar B",
+                          "fill": "$g-ravens",
+                          "width": "fill_container",
+                          "height": 6
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "emSbE",
+                  "name": "H2H Players",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "layout": "vertical",
+                  "gap": 10,
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "aiVIl",
+                      "name": "H2H Values",
+                      "width": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "UHum9",
+                          "name": "Value A",
+                          "fill": "$text",
+                          "content": "15",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "YgY55",
+                          "name": "H2H Label Box",
+                          "width": "fill_container",
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "NWU0q",
+                              "name": "H2H Label",
+                              "fill": "$text-2",
+                              "content": "Players",
+                              "fontFamily": "$font-body",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "O0JUR7",
+                          "name": "Value B",
+                          "fill": "$text-2",
+                          "content": "14",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "KOHK0",
+                      "name": "H2H Bar",
+                      "width": "fill_container",
+                      "height": 6,
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 3,
+                          "id": "PFx2P",
+                          "name": "Bar A",
+                          "fill": "$g-wolves",
+                          "width": 255,
+                          "height": 6
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 3,
+                          "id": "uDcfd",
+                          "name": "Bar B",
+                          "fill": "$g-ravens",
+                          "width": "fill_container",
+                          "height": 6
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "rwG9V",
+                  "name": "H2H Damage done",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "layout": "vertical",
+                  "gap": 10,
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Eopu2",
+                      "name": "H2H Values",
+                      "width": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "GiBCl",
+                          "name": "Value A",
+                          "fill": "$text",
+                          "content": "2.1m",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "YVi7P",
+                          "name": "H2H Label Box",
+                          "width": "fill_container",
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ynhW3",
+                              "name": "H2H Label",
+                              "fill": "$text-2",
+                              "content": "Damage done",
+                              "fontFamily": "$font-body",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "b7UOt",
+                          "name": "Value B",
+                          "fill": "$text-2",
+                          "content": "1.6m",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "f4EB5T",
+                      "name": "H2H Bar",
+                      "width": "fill_container",
+                      "height": 6,
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 3,
+                          "id": "CSmf6",
+                          "name": "Bar A",
+                          "fill": "$g-wolves",
+                          "width": 280,
+                          "height": 6
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 3,
+                          "id": "TNmO2",
+                          "name": "Bar B",
+                          "fill": "$g-ravens",
+                          "width": "fill_container",
+                          "height": 6
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ufg8I",
+                  "name": "H2H Healing done",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "layout": "vertical",
+                  "gap": 10,
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Xj7Zb",
+                      "name": "H2H Values",
+                      "width": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "bzlbz",
+                          "name": "Value A",
+                          "fill": "$text-2",
+                          "content": "1.3m",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "l8YBrL",
+                          "name": "H2H Label Box",
+                          "width": "fill_container",
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "qL8AG",
+                              "name": "H2H Label",
+                              "fill": "$text-2",
+                              "content": "Healing done",
+                              "fontFamily": "$font-body",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "m4q0Jk",
+                          "name": "Value B",
+                          "fill": "$text",
+                          "content": "1.5m",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "YHqvf",
+                      "name": "H2H Bar",
+                      "width": "fill_container",
+                      "height": 6,
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 3,
+                          "id": "x1kgKo",
+                          "name": "Bar A",
+                          "fill": "$g-wolves",
+                          "width": 229,
+                          "height": 6
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 3,
+                          "id": "Vl57X",
+                          "name": "Bar B",
+                          "fill": "$g-ravens",
+                          "width": "fill_container",
+                          "height": 6
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "w8s8c",
+                  "name": "H2H Average item power",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "layout": "vertical",
+                  "gap": 10,
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "pGa9t",
+                      "name": "H2H Values",
+                      "width": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "UEubA",
+                          "name": "Value A",
+                          "fill": "$text",
+                          "content": "1,412",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "y3Y6b2",
+                          "name": "H2H Label Box",
+                          "width": "fill_container",
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "DE7Hx",
+                              "name": "H2H Label",
+                              "fill": "$text-2",
+                              "content": "Average item power",
+                              "fontFamily": "$font-body",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "S9gev",
+                          "name": "Value B",
+                          "fill": "$text-2",
+                          "content": "1,396",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Y2TX4",
+                      "name": "H2H Bar",
+                      "width": "fill_container",
+                      "height": 6,
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 3,
+                          "id": "e68nw",
+                          "name": "Bar A",
+                          "fill": "$g-wolves",
+                          "width": 248,
+                          "height": 6
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 3,
+                          "id": "Xv52p",
+                          "name": "Bar B",
+                          "fill": "$g-ravens",
+                          "width": "fill_container",
+                          "height": 6
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "f3uctp",
+      "layoutPosition": "absolute",
+      "x": 0,
+      "y": 0,
+      "name": "Scrim",
+      "width": 1920,
+      "height": 1080,
+      "fill": "#0B0908B8"
+    },
+    {
+      "id": "Icjxd",
+      "type": "ref",
+      "ref": "LLIpD",
+      "name": "Add Board Dialog",
+      "layoutPosition": "absolute",
+      "x": 660,
+      "y": 252,
+      "descendants": {
+        "K8mF1P": {
+          "content": "Paste the board's link. Guilds, kills and players are read from it and added to Wolves vs Ravens."
+        },
+        "s5Feh/NoYnT": {
+          "content": "albion-battles/184227341"
+        },
+        "gh2TG": {
+          "content": "22:05 – 22:19"
+        },
+        "ZIjH9": {
+          "content": "29"
+        },
+        "MQyFQ": {
+          "content": "6"
+        },
+        "N5Yem9/H8yLWC": {
+          "content": "Round 1: Wolves vs Ravens"
+        }
+      }
+    }
+  ]
+}

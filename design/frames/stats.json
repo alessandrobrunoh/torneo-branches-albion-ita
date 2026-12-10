@@ -1,0 +1,4357 @@
+{
+  "type": "frame",
+  "id": "G54QbR",
+  "x": 6120,
+  "y": 0,
+  "name": "Stats",
+  "clip": true,
+  "width": 1920,
+  "height": 1080,
+  "fill": "$bg",
+  "layout": "vertical",
+  "children": [
+    {
+      "id": "H3oVbG",
+      "type": "ref",
+      "ref": "e4ymdZ",
+      "name": "Site Header",
+      "width": "fill_container",
+      "descendants": {
+        "l5Oajd": {
+          "variant": {
+            "state": "inactive"
+          }
+        },
+        "z2hNx": {
+          "variant": {
+            "state": "inactive"
+          }
+        },
+        "l1mTr": {
+          "variant": {
+            "state": "inactive"
+          }
+        },
+        "NPXlb": {
+          "variant": {
+            "state": "active"
+          }
+        },
+        "HZ3Ur": {
+          "variant": {
+            "state": "inactive"
+          }
+        }
+      }
+    },
+    {
+      "type": "frame",
+      "id": "bq02l",
+      "name": "Body",
+      "width": "fill_container",
+      "height": "fill_container",
+      "layout": "vertical",
+      "gap": 36,
+      "padding": [
+        44,
+        72,
+        52,
+        72
+      ],
+      "children": [
+        {
+          "type": "frame",
+          "id": "DcUSE",
+          "name": "Title Row",
+          "width": "fill_container",
+          "alignItems": "end",
+          "children": [
+            {
+              "type": "frame",
+              "id": "A4TE2t",
+              "name": "Page Title",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 10,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "n7AkTK",
+                  "name": "Title",
+                  "fill": "$text",
+                  "content": "Season stats",
+                  "lineHeight": 1.05,
+                  "fontFamily": "$font-display",
+                  "fontSize": 56,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "peBQI",
+                  "name": "Subtitle",
+                  "fill": "$text-2",
+                  "content": "Totals from the 7 finished fights, about 15 players a side. The live fight is added when it ends.",
+                  "fontFamily": "$font-body",
+                  "fontSize": 18,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ERjM5",
+              "name": "Scope Picker",
+              "fill": "$surface",
+              "cornerRadius": 8,
+              "stroke": "$line",
+              "strokeWidth": 1,
+              "gap": 4,
+              "padding": 4,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "JaS6g",
+                  "name": "Scope Option",
+                  "height": 40,
+                  "fill": "$surface-3",
+                  "cornerRadius": 6,
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "B89MqL",
+                      "name": "Scope Label",
+                      "fill": "$text",
+                      "content": "Whole season",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "D7Nzt",
+                  "name": "Scope Option",
+                  "height": 40,
+                  "fill": "#00000000",
+                  "cornerRadius": 6,
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Sli7B",
+                      "name": "Scope Label",
+                      "fill": "$text-2",
+                      "content": "Round 4",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "JAM4M",
+                  "name": "Scope Option",
+                  "height": 40,
+                  "fill": "#00000000",
+                  "cornerRadius": 6,
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "FkyBj",
+                      "name": "Scope Label",
+                      "fill": "$text-2",
+                      "content": "Round 3",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ZKXSc",
+                  "name": "Scope Option",
+                  "height": 40,
+                  "fill": "#00000000",
+                  "cornerRadius": 6,
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "w6PFF",
+                      "name": "Scope Label",
+                      "fill": "$text-2",
+                      "content": "Round 2",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Q0Oh1",
+                  "name": "Scope Option",
+                  "height": 40,
+                  "fill": "#00000000",
+                  "cornerRadius": 6,
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "UwPx4",
+                      "name": "Scope Label",
+                      "fill": "$text-2",
+                      "content": "Round 1",
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "r5l8p2",
+          "name": "Stats Columns",
+          "width": "fill_container",
+          "height": "fill_container",
+          "gap": 28,
+          "children": [
+            {
+              "type": "frame",
+              "id": "b0VC4f",
+              "name": "MVP DPS Panel",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "$surface",
+              "cornerRadius": 12,
+              "stroke": "$line",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "padding": [
+                28,
+                32
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "LPhok",
+                  "name": "Panel Head",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    0,
+                    0,
+                    12,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ha88K",
+                      "name": "Panel Title Row",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "BPCmn",
+                          "name": "Title Icon",
+                          "width": 20,
+                          "height": 20,
+                          "icon": "crown",
+                          "library": "lucide",
+                          "fill": "$gold"
+                        },
+                        {
+                          "type": "text",
+                          "id": "zBLGx",
+                          "name": "Panel Title",
+                          "fill": "$text",
+                          "content": "MVP DPS",
+                          "fontFamily": "$font-display",
+                          "fontSize": 26,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "Opey3",
+                      "name": "Panel Note",
+                      "fill": "$text-3",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Season damage. The top damage dealer of each fight is its MVP DPS.",
+                      "lineHeight": 1.4,
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "WuJdK",
+                  "name": "Leader Brakkus",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 14,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "sVhbd",
+                      "name": "Rank",
+                      "fill": "$gold",
+                      "textGrowth": "fixed-width",
+                      "width": 22,
+                      "content": "1",
+                      "fontFamily": "$font-display",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "id": "j2YWn6",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Item",
+                      "width": 44,
+                      "height": 44,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_CLEAVER_HELL.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "y8lGg",
+                      "name": "Leader Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "A4ylgI",
+                          "name": "Leader Name Row",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "QA9ya",
+                              "name": "Mark Wolves",
+                              "width": 16,
+                              "height": 16,
+                              "fill": "$g-wolves",
+                              "cornerRadius": 3,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "daWWB",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "W",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 9,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "u0wSXV",
+                              "name": "Leader Name",
+                              "fill": "$text",
+                              "content": "Brakkus",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "n01LEB",
+                          "name": "Leader MVPs",
+                          "fill": "$gold",
+                          "content": "MVP in 2 fights",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "h3gATn",
+                      "name": "Leader Value",
+                      "layout": "vertical",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "iNGcP",
+                          "name": "Value",
+                          "fill": "$text",
+                          "content": "1.31m",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "DLqNr",
+                          "name": "Unit",
+                          "fill": "$text-3",
+                          "content": "damage",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ZBIi6",
+                  "name": "Leader Velmora",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 14,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "AAALD",
+                      "name": "Rank",
+                      "fill": "$text-3",
+                      "textGrowth": "fixed-width",
+                      "width": 22,
+                      "content": "2",
+                      "fontFamily": "$font-display",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "id": "dx94B",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Item",
+                      "width": 44,
+                      "height": 44,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_AXE_AVALON.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "MiQfi",
+                      "name": "Leader Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "dRFnX",
+                          "name": "Leader Name Row",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "N9Z9DP",
+                              "name": "Mark Wolves",
+                              "width": 16,
+                              "height": 16,
+                              "fill": "$g-wolves",
+                              "cornerRadius": 3,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "u9iThb",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "W",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 9,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "v0uiRI",
+                              "name": "Leader Name",
+                              "fill": "$text",
+                              "content": "Velmora",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "xm58r",
+                          "name": "Leader MVPs",
+                          "fill": "$gold",
+                          "content": "MVP in 1 fight",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "bbnIQ",
+                      "name": "Leader Value",
+                      "layout": "vertical",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ytFI0",
+                          "name": "Value",
+                          "fill": "$text",
+                          "content": "1.12m",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "W6FtPN",
+                          "name": "Unit",
+                          "fill": "$text-3",
+                          "content": "damage",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "DrN53",
+                  "name": "Leader Kestrel",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 14,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "apwoK",
+                      "name": "Rank",
+                      "fill": "$text-3",
+                      "textGrowth": "fixed-width",
+                      "width": 22,
+                      "content": "3",
+                      "fontFamily": "$font-display",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "id": "P7YCAr",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Item",
+                      "width": 44,
+                      "height": 44,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_HARPOON_HELL.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "S9nJwk",
+                      "name": "Leader Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "eh6XX",
+                          "name": "Leader Name Row",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "pEOq9",
+                              "name": "Mark Ravens",
+                              "width": 16,
+                              "height": 16,
+                              "fill": "$g-ravens",
+                              "cornerRadius": 3,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "SsMgO",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "R",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 9,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "NFa21",
+                              "name": "Leader Name",
+                              "fill": "$text",
+                              "content": "Kestrel",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "W0hwmp",
+                          "name": "Leader MVPs",
+                          "fill": "$gold",
+                          "content": "MVP in 1 fight",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "hRmbO",
+                      "name": "Leader Value",
+                      "layout": "vertical",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "AkObK",
+                          "name": "Value",
+                          "fill": "$text",
+                          "content": "0.98m",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "yvNqD",
+                          "name": "Unit",
+                          "fill": "$text-3",
+                          "content": "damage",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "BS9oq",
+                  "name": "Leader Aurelan",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 14,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "vRJGc",
+                      "name": "Rank",
+                      "fill": "$text-3",
+                      "textGrowth": "fixed-width",
+                      "width": 22,
+                      "content": "4",
+                      "fontFamily": "$font-display",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "id": "mgIim",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Item",
+                      "width": 44,
+                      "height": 44,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_HAMMER_AVALON.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "YTuwm",
+                      "name": "Leader Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "m0cW5i",
+                          "name": "Leader Name Row",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "DGe2U",
+                              "name": "Mark Lions",
+                              "width": 16,
+                              "height": 16,
+                              "fill": "$g-lions",
+                              "cornerRadius": 3,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "nasHi",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "L",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 9,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "gM8Dr",
+                              "name": "Leader Name",
+                              "fill": "$text",
+                              "content": "Aurelan",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "xVQyh",
+                          "name": "Leader MVPs",
+                          "fill": "$gold",
+                          "content": "MVP in 1 fight",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "n7q4W",
+                      "name": "Leader Value",
+                      "layout": "vertical",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "xfgsB",
+                          "name": "Value",
+                          "fill": "$text",
+                          "content": "0.91m",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "mzWMf",
+                          "name": "Unit",
+                          "fill": "$text-3",
+                          "content": "damage",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "aVMnn",
+                  "name": "Leader Thorne",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 14,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "p1Qpqv",
+                      "name": "Rank",
+                      "fill": "$text-3",
+                      "textGrowth": "fixed-width",
+                      "width": 22,
+                      "content": "5",
+                      "fontFamily": "$font-display",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "id": "jmMBm",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Item",
+                      "width": 44,
+                      "height": 44,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_BOW_KEEPER.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SMDeX",
+                      "name": "Leader Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "q4PxZ",
+                          "name": "Leader Name Row",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "DgB3x",
+                              "name": "Mark Ravens",
+                              "width": 16,
+                              "height": 16,
+                              "fill": "$g-ravens",
+                              "cornerRadius": 3,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "AEp7a",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "R",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 9,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "fHgtq",
+                              "name": "Leader Name",
+                              "fill": "$text",
+                              "content": "Thorne",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "XZhij",
+                          "name": "Leader MVPs",
+                          "fill": "$text-3",
+                          "content": "No MVP yet",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "czzLX",
+                      "name": "Leader Value",
+                      "layout": "vertical",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "MtZ8b",
+                          "name": "Value",
+                          "fill": "$text",
+                          "content": "0.86m",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "y6Bpy",
+                          "name": "Unit",
+                          "fill": "$text-3",
+                          "content": "damage",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GL0Au",
+                  "name": "Leader Wren",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 14,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "LXrtq",
+                      "name": "Rank",
+                      "fill": "$text-3",
+                      "textGrowth": "fixed-width",
+                      "width": 22,
+                      "content": "6",
+                      "fontFamily": "$font-display",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "id": "P0jUC",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Item",
+                      "width": 44,
+                      "height": 44,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_ENIGMATICORB_MORGANA.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "FzMJ9",
+                      "name": "Leader Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "vvAwW",
+                          "name": "Leader Name Row",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "ww924",
+                              "name": "Mark Foxes",
+                              "width": 16,
+                              "height": 16,
+                              "fill": "$g-foxes",
+                              "cornerRadius": 3,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "xiRLA",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "F",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 9,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "lLgOP",
+                              "name": "Leader Name",
+                              "fill": "$text",
+                              "content": "Wren",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "BIIWg",
+                          "name": "Leader MVPs",
+                          "fill": "$gold",
+                          "content": "MVP in 1 fight",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "vvsGM",
+                      "name": "Leader Value",
+                      "layout": "vertical",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "IRqND",
+                          "name": "Value",
+                          "fill": "$text",
+                          "content": "0.74m",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "O47Jcd",
+                          "name": "Unit",
+                          "fill": "$text-3",
+                          "content": "damage",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "c3tzBG",
+                  "name": "Leader Odric",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 14,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "V3FjE",
+                      "name": "Rank",
+                      "fill": "$text-3",
+                      "textGrowth": "fixed-width",
+                      "width": 22,
+                      "content": "7",
+                      "fontFamily": "$font-display",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "id": "rFRWY",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Item",
+                      "width": 44,
+                      "height": 44,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_ICECRYSTAL_UNDEAD.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "RbnWc",
+                      "name": "Leader Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "eacpE",
+                          "name": "Leader Name Row",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "x03lrw",
+                              "name": "Mark Wolves",
+                              "width": 16,
+                              "height": 16,
+                              "fill": "$g-wolves",
+                              "cornerRadius": 3,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "ARPuu",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "W",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 9,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "H7CFLZ",
+                              "name": "Leader Name",
+                              "fill": "$text",
+                              "content": "Odric",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "iFrXW",
+                          "name": "Leader MVPs",
+                          "fill": "$text-3",
+                          "content": "No MVP yet",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "hZbOb",
+                      "name": "Leader Value",
+                      "layout": "vertical",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "JaIHB",
+                          "name": "Value",
+                          "fill": "$text",
+                          "content": "0.71m",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "FG30o",
+                          "name": "Unit",
+                          "fill": "$text-3",
+                          "content": "damage",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Ph4rs",
+                  "name": "Leader Hrothgar",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 14,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "JLiPL",
+                      "name": "Rank",
+                      "fill": "$text-3",
+                      "textGrowth": "fixed-width",
+                      "width": 22,
+                      "content": "8",
+                      "fontFamily": "$font-display",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "id": "Lo6nY",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Item",
+                      "width": 44,
+                      "height": 44,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_MAIN_ROCKMACE_KEEPER.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "RlV2M",
+                      "name": "Leader Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "gVQnR",
+                          "name": "Leader Name Row",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "h1YY2H",
+                              "name": "Mark Bears",
+                              "width": 16,
+                              "height": 16,
+                              "fill": "$g-bears",
+                              "cornerRadius": 3,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "B2CVtK",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "B",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 9,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "qvZTD",
+                              "name": "Leader Name",
+                              "fill": "$text",
+                              "content": "Hrothgar",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "LnpDZ",
+                          "name": "Leader MVPs",
+                          "fill": "$gold",
+                          "content": "MVP in 1 fight",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "yRk0l",
+                      "name": "Leader Value",
+                      "layout": "vertical",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "HVlEx",
+                          "name": "Value",
+                          "fill": "$text",
+                          "content": "0.62m",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ZXgrj",
+                          "name": "Unit",
+                          "fill": "$text-3",
+                          "content": "damage",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "lZjFk",
+              "name": "MVP Healer Panel",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "$surface",
+              "cornerRadius": 12,
+              "stroke": "$line",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "padding": [
+                28,
+                32
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "x2Lgw",
+                  "name": "Panel Head",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    0,
+                    0,
+                    12,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "G54wGX",
+                      "name": "Panel Title Row",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "VqMIM",
+                          "name": "Title Icon",
+                          "width": 20,
+                          "height": 20,
+                          "icon": "crown",
+                          "library": "lucide",
+                          "fill": "$gold"
+                        },
+                        {
+                          "type": "text",
+                          "id": "a0Nxsq",
+                          "name": "Panel Title",
+                          "fill": "$text",
+                          "content": "MVP Healer",
+                          "fontFamily": "$font-display",
+                          "fontSize": 26,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "dB6iX",
+                      "name": "Panel Note",
+                      "fill": "$text-3",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Season healing. The top healer of each fight is its MVP Healer.",
+                      "lineHeight": 1.4,
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "DzEfY",
+                  "name": "Leader Isolde",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 14,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ijWpq",
+                      "name": "Rank",
+                      "fill": "$gold",
+                      "textGrowth": "fixed-width",
+                      "width": 22,
+                      "content": "1",
+                      "fontFamily": "$font-display",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "id": "svfzp",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Item",
+                      "width": 44,
+                      "height": 44,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_MAIN_HOLYSTAFF_AVALON.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "M1COWY",
+                      "name": "Leader Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "b9pE6",
+                          "name": "Leader Name Row",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "r5up7",
+                              "name": "Mark Ravens",
+                              "width": 16,
+                              "height": 16,
+                              "fill": "$g-ravens",
+                              "cornerRadius": 3,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "ByFXN",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "R",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 9,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "xvfBn",
+                              "name": "Leader Name",
+                              "fill": "$text",
+                              "content": "Isolde",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "sOrDz",
+                          "name": "Leader MVPs",
+                          "fill": "$gold",
+                          "content": "MVP in 2 fights",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "LqofP",
+                      "name": "Leader Value",
+                      "layout": "vertical",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "FGtHJ",
+                          "name": "Value",
+                          "fill": "$text",
+                          "content": "1.18m",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "awb2q",
+                          "name": "Unit",
+                          "fill": "$text-3",
+                          "content": "healing",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LpIBq",
+                  "name": "Leader Fenna",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 14,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "EABG5",
+                      "name": "Rank",
+                      "fill": "$text-3",
+                      "textGrowth": "fixed-width",
+                      "width": 22,
+                      "content": "2",
+                      "fontFamily": "$font-display",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "id": "YhGVq",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Item",
+                      "width": 44,
+                      "height": 44,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_MAIN_HOLYSTAFF_AVALON.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "PYzrq",
+                      "name": "Leader Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "bdWk7",
+                          "name": "Leader Name Row",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "qEdFf",
+                              "name": "Mark Wolves",
+                              "width": 16,
+                              "height": 16,
+                              "fill": "$g-wolves",
+                              "cornerRadius": 3,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "LA1rd",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "W",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 9,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "cGUOM",
+                              "name": "Leader Name",
+                              "fill": "$text",
+                              "content": "Fenna",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "Y4A9bg",
+                          "name": "Leader MVPs",
+                          "fill": "$gold",
+                          "content": "MVP in 2 fights",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "m7DVb",
+                      "name": "Leader Value",
+                      "layout": "vertical",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "N9BG8",
+                          "name": "Value",
+                          "fill": "$text",
+                          "content": "1.05m",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "G5Bjo",
+                          "name": "Unit",
+                          "fill": "$text-3",
+                          "content": "healing",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "nm9Zo",
+                  "name": "Leader Mirelle",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 14,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "RAf97",
+                      "name": "Rank",
+                      "fill": "$text-3",
+                      "textGrowth": "fixed-width",
+                      "width": 22,
+                      "content": "3",
+                      "fontFamily": "$font-display",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "id": "Iwb0s",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Item",
+                      "width": 44,
+                      "height": 44,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_HOLYSTAFF_HELL.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Low55",
+                      "name": "Leader Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "EOKNQ",
+                          "name": "Leader Name Row",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "S3iF1",
+                              "name": "Mark Ravens",
+                              "width": 16,
+                              "height": 16,
+                              "fill": "$g-ravens",
+                              "cornerRadius": 3,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "V74T1",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "R",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 9,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "bzJEN",
+                              "name": "Leader Name",
+                              "fill": "$text",
+                              "content": "Mirelle",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "rAmSk",
+                          "name": "Leader MVPs",
+                          "fill": "$text-3",
+                          "content": "No MVP yet",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "tmKHN",
+                      "name": "Leader Value",
+                      "layout": "vertical",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "k5P6Nk",
+                          "name": "Value",
+                          "fill": "$text",
+                          "content": "0.87m",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "pmSCR",
+                          "name": "Unit",
+                          "fill": "$text-3",
+                          "content": "healing",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "dnCdC",
+                  "name": "Leader Seraphine",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 14,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Je5Rp",
+                      "name": "Rank",
+                      "fill": "$text-3",
+                      "textGrowth": "fixed-width",
+                      "width": 22,
+                      "content": "4",
+                      "fontFamily": "$font-display",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "id": "WWGlk",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Item",
+                      "width": 44,
+                      "height": 44,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_MAIN_HOLYSTAFF_AVALON.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "rX516",
+                      "name": "Leader Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Oqjcy",
+                          "name": "Leader Name Row",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "z4PuX",
+                              "name": "Mark Lions",
+                              "width": 16,
+                              "height": 16,
+                              "fill": "$g-lions",
+                              "cornerRadius": 3,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "hQQt0",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "L",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 9,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "E5aLK",
+                              "name": "Leader Name",
+                              "fill": "$text",
+                              "content": "Seraphine",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "GuBFx",
+                          "name": "Leader MVPs",
+                          "fill": "$gold",
+                          "content": "MVP in 1 fight",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "pBaQB",
+                      "name": "Leader Value",
+                      "layout": "vertical",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "NEWT8",
+                          "name": "Value",
+                          "fill": "$text",
+                          "content": "0.84m",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "p5uRy",
+                          "name": "Unit",
+                          "fill": "$text-3",
+                          "content": "healing",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CFDum",
+                  "name": "Leader Corvin",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 14,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "IzCq9",
+                      "name": "Rank",
+                      "fill": "$text-3",
+                      "textGrowth": "fixed-width",
+                      "width": 22,
+                      "content": "5",
+                      "fontFamily": "$font-display",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "id": "o7AOc0",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Item",
+                      "width": 44,
+                      "height": 44,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_NATURESTAFF_HELL.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "TNtNq",
+                      "name": "Leader Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "b9ChH2",
+                          "name": "Leader Name Row",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "yvMuy",
+                              "name": "Mark Ravens",
+                              "width": 16,
+                              "height": 16,
+                              "fill": "$g-ravens",
+                              "cornerRadius": 3,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "fBUej",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "R",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 9,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "ZuNnF",
+                              "name": "Leader Name",
+                              "fill": "$text",
+                              "content": "Corvin",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "V6v2Ek",
+                          "name": "Leader MVPs",
+                          "fill": "$text-3",
+                          "content": "No MVP yet",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "zWVAO",
+                      "name": "Leader Value",
+                      "layout": "vertical",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Kabug",
+                          "name": "Value",
+                          "fill": "$text",
+                          "content": "0.79m",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "p9fnwe",
+                          "name": "Unit",
+                          "fill": "$text-3",
+                          "content": "healing",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "dPWA5",
+                  "name": "Leader Tamsin",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 14,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ECOSm",
+                      "name": "Rank",
+                      "fill": "$text-3",
+                      "textGrowth": "fixed-width",
+                      "width": 22,
+                      "content": "6",
+                      "fontFamily": "$font-display",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "id": "FbY65",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Item",
+                      "width": 44,
+                      "height": 44,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_NATURESTAFF_HELL.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "iq4er",
+                      "name": "Leader Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "kQVdg",
+                          "name": "Leader Name Row",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "TO6c7",
+                              "name": "Mark Bears",
+                              "width": 16,
+                              "height": 16,
+                              "fill": "$g-bears",
+                              "cornerRadius": 3,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "BUuiD",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "B",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 9,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "I52Xuf",
+                              "name": "Leader Name",
+                              "fill": "$text",
+                              "content": "Tamsin",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "KVQfy",
+                          "name": "Leader MVPs",
+                          "fill": "$gold",
+                          "content": "MVP in 1 fight",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "bXKR2",
+                      "name": "Leader Value",
+                      "layout": "vertical",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "wJWG2",
+                          "name": "Value",
+                          "fill": "$text",
+                          "content": "0.66m",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "N4f5L",
+                          "name": "Unit",
+                          "fill": "$text-3",
+                          "content": "healing",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "tFX8o",
+                  "name": "Leader Ivy",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 14,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "O7yUJ",
+                      "name": "Rank",
+                      "fill": "$text-3",
+                      "textGrowth": "fixed-width",
+                      "width": 22,
+                      "content": "7",
+                      "fontFamily": "$font-display",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "id": "I8SgPQ",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Item",
+                      "width": 44,
+                      "height": 44,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_HOLYSTAFF_HELL.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "z90clw",
+                      "name": "Leader Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "bGK6c",
+                          "name": "Leader Name Row",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "oyl3Y",
+                              "name": "Mark Foxes",
+                              "width": 16,
+                              "height": 16,
+                              "fill": "$g-foxes",
+                              "cornerRadius": 3,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "suzGB",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "F",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 9,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "ktXDA",
+                              "name": "Leader Name",
+                              "fill": "$text",
+                              "content": "Ivy",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "T7ikPd",
+                          "name": "Leader MVPs",
+                          "fill": "$gold",
+                          "content": "MVP in 1 fight",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "agTLF",
+                      "name": "Leader Value",
+                      "layout": "vertical",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ZL47Q",
+                          "name": "Value",
+                          "fill": "$text",
+                          "content": "0.58m",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "wJdkB",
+                          "name": "Unit",
+                          "fill": "$text-3",
+                          "content": "healing",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "gqIit",
+                  "name": "Leader Bram",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 14,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "a9782",
+                      "name": "Rank",
+                      "fill": "$text-3",
+                      "textGrowth": "fixed-width",
+                      "width": 22,
+                      "content": "8",
+                      "fontFamily": "$font-display",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "id": "wCTrN",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Item",
+                      "width": 44,
+                      "height": 44,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_HOLYSTAFF_HELL.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "n9bbmB",
+                      "name": "Leader Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "WCIdm",
+                          "name": "Leader Name Row",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "s7Cpo",
+                              "name": "Mark Lions",
+                              "width": 16,
+                              "height": 16,
+                              "fill": "$g-lions",
+                              "cornerRadius": 3,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "c4GM4",
+                                  "name": "Mark Letter",
+                                  "fill": "#FFFFFF",
+                                  "content": "L",
+                                  "fontFamily": "$font-display",
+                                  "fontSize": 9,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "qctR3",
+                              "name": "Leader Name",
+                              "fill": "$text",
+                              "content": "Bram",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "t63tg",
+                          "name": "Leader MVPs",
+                          "fill": "$text-3",
+                          "content": "No MVP yet",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "k37Qo",
+                      "name": "Leader Value",
+                      "layout": "vertical",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "EyXMs",
+                          "name": "Value",
+                          "fill": "$text",
+                          "content": "0.51m",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "nG3U7",
+                          "name": "Unit",
+                          "fill": "$text-3",
+                          "content": "healing",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "FOYwu",
+              "name": "Weapons Panel",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "$surface",
+              "cornerRadius": 12,
+              "stroke": "$line",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "padding": [
+                28,
+                32
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "rViqz",
+                  "name": "Panel Head",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    0,
+                    0,
+                    12,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "l8RbQb",
+                      "name": "Panel Title",
+                      "fill": "$text",
+                      "content": "Most played weapons",
+                      "fontFamily": "$font-display",
+                      "fontSize": 26,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "W60j99",
+                      "name": "Panel Note",
+                      "fill": "$text-3",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Players who brought each weapon, all guilds.",
+                      "lineHeight": 1.4,
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GJlnO",
+                  "name": "Weapon Hallowfall",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "p2tXe",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Item",
+                      "width": 44,
+                      "height": 44,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_MAIN_HOLYSTAFF_AVALON.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "rNVxM",
+                      "name": "Weapon Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "VfyGz",
+                          "name": "Weapon Line",
+                          "width": "fill_container",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "sq7vt",
+                              "name": "Weapon Name",
+                              "fill": "$text",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Hallowfall",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "eksh4",
+                              "name": "Weapon Picks",
+                              "fill": "$text",
+                              "content": "96",
+                              "fontFamily": "$font-display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "EayUb",
+                          "name": "Weapon Track",
+                          "width": "fill_container",
+                          "height": 4,
+                          "fill": "$surface-3",
+                          "cornerRadius": 2,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 2,
+                              "id": "uyf2r",
+                              "name": "Weapon Bar",
+                              "fill": "$gold",
+                              "width": 273,
+                              "height": 4
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "HMKgd",
+                  "name": "Weapon Carving Sword",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "VYMDO",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Item",
+                      "width": 44,
+                      "height": 44,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_CLEAVER_HELL.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "iuwHG",
+                      "name": "Weapon Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "PfbC7",
+                          "name": "Weapon Line",
+                          "width": "fill_container",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "t09u2",
+                              "name": "Weapon Name",
+                              "fill": "$text",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Carving Sword",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "nXFCu",
+                              "name": "Weapon Picks",
+                              "fill": "$text",
+                              "content": "71",
+                              "fontFamily": "$font-display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Kl2zx",
+                          "name": "Weapon Track",
+                          "width": "fill_container",
+                          "height": 4,
+                          "fill": "$surface-3",
+                          "cornerRadius": 2,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 2,
+                              "id": "F1szYu",
+                              "name": "Weapon Bar",
+                              "fill": "$gold",
+                              "width": 205,
+                              "height": 4
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "n2jHPA",
+                  "name": "Weapon Permafrost Prism",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "Eg9tn",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Item",
+                      "width": 44,
+                      "height": 44,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_ICECRYSTAL_UNDEAD.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "YizYG",
+                      "name": "Weapon Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "MEzYP",
+                          "name": "Weapon Line",
+                          "width": "fill_container",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "QPioE",
+                              "name": "Weapon Name",
+                              "fill": "$text",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Permafrost Prism",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "zsh0e",
+                              "name": "Weapon Picks",
+                              "fill": "$text",
+                              "content": "64",
+                              "fontFamily": "$font-display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "qO5hD",
+                          "name": "Weapon Track",
+                          "width": "fill_container",
+                          "height": 4,
+                          "fill": "$surface-3",
+                          "cornerRadius": 2,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 2,
+                              "id": "WHGso",
+                              "name": "Weapon Bar",
+                              "fill": "$gold",
+                              "width": 182,
+                              "height": 4
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "dzRGM",
+                  "name": "Weapon Bow of Badon",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "Az1CT",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Item",
+                      "width": 44,
+                      "height": 44,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_BOW_KEEPER.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "N7KrEU",
+                      "name": "Weapon Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "mNiUl",
+                          "name": "Weapon Line",
+                          "width": "fill_container",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "SISsx",
+                              "name": "Weapon Name",
+                              "fill": "$text",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Bow of Badon",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "f5iBD",
+                              "name": "Weapon Picks",
+                              "fill": "$text",
+                              "content": "52",
+                              "fontFamily": "$font-display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "xNcER",
+                          "name": "Weapon Track",
+                          "width": "fill_container",
+                          "height": 4,
+                          "fill": "$surface-3",
+                          "cornerRadius": 2,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 2,
+                              "id": "CyY7N",
+                              "name": "Weapon Bar",
+                              "fill": "$gold",
+                              "width": 148,
+                              "height": 4
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "wfYzn",
+                  "name": "Weapon Great Arcane Staff",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "equ9X",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Item",
+                      "width": 44,
+                      "height": 44,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_ARCANESTAFF.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "n7kpW",
+                      "name": "Weapon Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "gTZ7g",
+                          "name": "Weapon Line",
+                          "width": "fill_container",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "NmVu0",
+                              "name": "Weapon Name",
+                              "fill": "$text",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Great Arcane Staff",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "nnBzu",
+                              "name": "Weapon Picks",
+                              "fill": "$text",
+                              "content": "47",
+                              "fontFamily": "$font-display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "AH5iK",
+                          "name": "Weapon Track",
+                          "width": "fill_container",
+                          "height": 4,
+                          "fill": "$surface-3",
+                          "cornerRadius": 2,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 2,
+                              "id": "zZ2lo",
+                              "name": "Weapon Bar",
+                              "fill": "$gold",
+                              "width": 137,
+                              "height": 4
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "k9DGh",
+                  "name": "Weapon Realmbreaker",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "FiAtK",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Item",
+                      "width": 44,
+                      "height": 44,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_AXE_AVALON.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "yrZBx",
+                      "name": "Weapon Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "TZQ0F",
+                          "name": "Weapon Line",
+                          "width": "fill_container",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "c0IkIx",
+                              "name": "Weapon Name",
+                              "fill": "$text",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Realmbreaker",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Inn9Q",
+                              "name": "Weapon Picks",
+                              "fill": "$text",
+                              "content": "44",
+                              "fontFamily": "$font-display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "qRv5M",
+                          "name": "Weapon Track",
+                          "width": "fill_container",
+                          "height": 4,
+                          "fill": "$surface-3",
+                          "cornerRadius": 2,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 2,
+                              "id": "QBsbo",
+                              "name": "Weapon Bar",
+                              "fill": "$gold",
+                              "width": 125,
+                              "height": 4
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "A7oGj4",
+                  "name": "Weapon Grovekeeper",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "tceh9",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Item",
+                      "width": 44,
+                      "height": 44,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_RAM_KEEPER.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "hzLuf",
+                      "name": "Weapon Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "WQxgK",
+                          "name": "Weapon Line",
+                          "width": "fill_container",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "zc7Ei",
+                              "name": "Weapon Name",
+                              "fill": "$text",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Grovekeeper",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "drvNe",
+                              "name": "Weapon Picks",
+                              "fill": "$text",
+                              "content": "38",
+                              "fontFamily": "$font-display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "M2TH4",
+                          "name": "Weapon Track",
+                          "width": "fill_container",
+                          "height": 4,
+                          "fill": "$surface-3",
+                          "cornerRadius": 2,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 2,
+                              "id": "IJLiH",
+                              "name": "Weapon Bar",
+                              "fill": "$gold",
+                              "width": 114,
+                              "height": 4
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LVGAH",
+                  "name": "Weapon Locus",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$line",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "iDBVO",
+                      "type": "ref",
+                      "ref": "wVKSO",
+                      "name": "Item",
+                      "width": 44,
+                      "height": 44,
+                      "descendants": {
+                        "f2TSu": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "albion-items/T8_2H_ENIGMATICORB_MORGANA.png",
+                            "mode": "contain"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "g5kxzB",
+                      "name": "Weapon Text",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "T9uSw4",
+                          "name": "Weapon Line",
+                          "width": "fill_container",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "wDdLp",
+                              "name": "Weapon Name",
+                              "fill": "$text",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Locus",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "V1Yyv",
+                              "name": "Weapon Picks",
+                              "fill": "$text",
+                              "content": "33",
+                              "fontFamily": "$font-display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "zBfpn",
+                          "name": "Weapon Track",
+                          "width": "fill_container",
+                          "height": 4,
+                          "fill": "$surface-3",
+                          "cornerRadius": 2,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 2,
+                              "id": "eaSL1",
+                              "name": "Weapon Bar",
+                              "fill": "$gold",
+                              "width": 91,
+                              "height": 4
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "wr1Zt",
+              "name": "Right Column",
+              "width": 500,
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 28,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "AVdti",
+                  "name": "Guild Totals Panel",
+                  "width": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 12,
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "padding": [
+                    28,
+                    32
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "wLz6S",
+                      "name": "Panel Head",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        0,
+                        0,
+                        12,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "CVgE1",
+                          "name": "Panel Title",
+                          "fill": "$text",
+                          "content": "Guild totals",
+                          "fontFamily": "$font-display",
+                          "fontSize": 26,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "JJOOl",
+                          "name": "Panel Note",
+                          "fill": "$text-3",
+                          "content": "Kills, deaths and kill fame for each guild",
+                          "fontFamily": "$font-body",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "uGH3J",
+                      "name": "Totals Head",
+                      "width": "fill_container",
+                      "height": 32,
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "BkkVy",
+                          "name": "Head Guild",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "j9toR",
+                              "name": "Head Label",
+                              "fill": "$text-3",
+                              "content": "Guild",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "qXU51",
+                          "name": "Head Kills",
+                          "width": 64,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "serjy",
+                              "name": "Head Label",
+                              "fill": "$text-3",
+                              "content": "Kills",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "jabv4",
+                          "name": "Head Deaths",
+                          "width": 64,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "YPx7b",
+                              "name": "Head Label",
+                              "fill": "$text-3",
+                              "content": "Deaths",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Np2Zo",
+                          "name": "Head Fame",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "b2TOgH",
+                              "name": "Head Label",
+                              "fill": "$text-3",
+                              "content": "Fame",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ktAoS",
+                      "name": "Total Wolves",
+                      "width": "fill_container",
+                      "height": 48,
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Ftcj0",
+                          "name": "Guild Cell",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "CVPZg",
+                              "name": "Guild Wolves",
+                              "gap": 12,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "wfDvt",
+                                  "name": "Mark Wolves",
+                                  "width": 24,
+                                  "height": 24,
+                                  "fill": "$g-wolves",
+                                  "cornerRadius": 5,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "dVAyw",
+                                      "name": "Mark Letter",
+                                      "fill": "#FFFFFF",
+                                      "content": "W",
+                                      "fontFamily": "$font-display",
+                                      "fontSize": 13,
+                                      "fontWeight": "700"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "g66EP",
+                                  "name": "Guild Name",
+                                  "fill": "$text",
+                                  "content": "Wolves",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 16,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "f4vuDc",
+                          "name": "Value Cell",
+                          "width": 64,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "DE5Vj",
+                              "name": "Total Value",
+                              "fill": "$text",
+                              "content": "89",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "sWdFp",
+                          "name": "Value Cell",
+                          "width": 64,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "C15WEE",
+                              "name": "Total Value",
+                              "fill": "$text-2",
+                              "content": "73",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "X7bF1",
+                          "name": "Value Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Ph6r0",
+                              "name": "Total Value",
+                              "fill": "$text-2",
+                              "content": "18.9m",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "XjRuj",
+                      "name": "Total Lions",
+                      "width": "fill_container",
+                      "height": 48,
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "z54UU",
+                          "name": "Guild Cell",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "AlOzR",
+                              "name": "Guild Lions",
+                              "gap": 12,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "EsqMM",
+                                  "name": "Mark Lions",
+                                  "width": 24,
+                                  "height": 24,
+                                  "fill": "$g-lions",
+                                  "cornerRadius": 5,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "R9bGG",
+                                      "name": "Mark Letter",
+                                      "fill": "#FFFFFF",
+                                      "content": "L",
+                                      "fontFamily": "$font-display",
+                                      "fontSize": 13,
+                                      "fontWeight": "700"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "qOT3h",
+                                  "name": "Guild Name",
+                                  "fill": "$text",
+                                  "content": "Lions",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 16,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "uvMbk",
+                          "name": "Value Cell",
+                          "width": 64,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "VPUls",
+                              "name": "Total Value",
+                              "fill": "$text",
+                              "content": "82",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "i8a4g",
+                          "name": "Value Cell",
+                          "width": 64,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "GcDWD",
+                              "name": "Total Value",
+                              "fill": "$text-2",
+                              "content": "86",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ST3oG",
+                          "name": "Value Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "xHcy9",
+                              "name": "Total Value",
+                              "fill": "$text-2",
+                              "content": "17.2m",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "X8cpay",
+                      "name": "Total Ravens",
+                      "width": "fill_container",
+                      "height": 48,
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Iy7ja",
+                          "name": "Guild Cell",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "QkTIe",
+                              "name": "Guild Ravens",
+                              "gap": 12,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "Y435hb",
+                                  "name": "Mark Ravens",
+                                  "width": 24,
+                                  "height": 24,
+                                  "fill": "$g-ravens",
+                                  "cornerRadius": 5,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "RVBiM",
+                                      "name": "Mark Letter",
+                                      "fill": "#FFFFFF",
+                                      "content": "R",
+                                      "fontFamily": "$font-display",
+                                      "fontSize": 13,
+                                      "fontWeight": "700"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "gyLAx",
+                                  "name": "Guild Name",
+                                  "fill": "$text",
+                                  "content": "Ravens",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 16,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "N4pwq",
+                          "name": "Value Cell",
+                          "width": 64,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "C0PLy",
+                              "name": "Total Value",
+                              "fill": "$text",
+                              "content": "80",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "OAf47",
+                          "name": "Value Cell",
+                          "width": 64,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "SVCbX",
+                              "name": "Total Value",
+                              "fill": "$text-2",
+                              "content": "78",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "L09Hb",
+                          "name": "Value Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "QdnMP",
+                              "name": "Total Value",
+                              "fill": "$text-2",
+                              "content": "16.4m",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "EU8F5",
+                      "name": "Total Foxes",
+                      "width": "fill_container",
+                      "height": 48,
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "xOolH",
+                          "name": "Guild Cell",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "R8vyi",
+                              "name": "Guild Foxes",
+                              "gap": 12,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "v3BHR",
+                                  "name": "Mark Foxes",
+                                  "width": 24,
+                                  "height": 24,
+                                  "fill": "$g-foxes",
+                                  "cornerRadius": 5,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "cVZZ3",
+                                      "name": "Mark Letter",
+                                      "fill": "#FFFFFF",
+                                      "content": "F",
+                                      "fontFamily": "$font-display",
+                                      "fontSize": 13,
+                                      "fontWeight": "700"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "EHLN5",
+                                  "name": "Guild Name",
+                                  "fill": "$text",
+                                  "content": "Foxes",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 16,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "NPHfU",
+                          "name": "Value Cell",
+                          "width": 64,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Yr7VI",
+                              "name": "Total Value",
+                              "fill": "$text",
+                              "content": "65",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "dZ9PA",
+                          "name": "Value Cell",
+                          "width": 64,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "fdPRd",
+                              "name": "Total Value",
+                              "fill": "$text-2",
+                              "content": "79",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "C6O5RL",
+                          "name": "Value Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "JV2aW",
+                              "name": "Total Value",
+                              "fill": "$text-2",
+                              "content": "13.1m",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "hCBNg",
+                      "name": "Total Bears",
+                      "width": "fill_container",
+                      "height": 48,
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "bgurf",
+                          "name": "Guild Cell",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "h77YKN",
+                              "name": "Guild Bears",
+                              "gap": 12,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "a8bQ5",
+                                  "name": "Mark Bears",
+                                  "width": 24,
+                                  "height": 24,
+                                  "fill": "$g-bears",
+                                  "cornerRadius": 5,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "UU8pQ",
+                                      "name": "Mark Letter",
+                                      "fill": "#FFFFFF",
+                                      "content": "B",
+                                      "fontFamily": "$font-display",
+                                      "fontSize": 13,
+                                      "fontWeight": "700"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "Mx9Z4",
+                                  "name": "Guild Name",
+                                  "fill": "$text",
+                                  "content": "Bears",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 16,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Tr1fe",
+                          "name": "Value Cell",
+                          "width": 64,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "MKygj",
+                              "name": "Total Value",
+                              "fill": "$text",
+                              "content": "51",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "CtWJd",
+                          "name": "Value Cell",
+                          "width": 64,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ufUwv",
+                              "name": "Total Value",
+                              "fill": "$text-2",
+                              "content": "51",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "M9Go9O",
+                          "name": "Value Cell",
+                          "width": 72,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ggE8l",
+                              "name": "Total Value",
+                              "fill": "$text-2",
+                              "content": "10.8m",
+                              "fontFamily": "$font-display",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "gZDlS",
+                  "name": "Records Panel",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 12,
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "padding": [
+                    28,
+                    32
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "yVe4S",
+                      "name": "Panel Head",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        0,
+                        0,
+                        12,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "leYmp",
+                          "name": "Panel Title",
+                          "fill": "$text",
+                          "content": "Season records",
+                          "fontFamily": "$font-display",
+                          "fontSize": 26,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qnq39",
+                      "name": "Record Biggest fight",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "iWtdN",
+                          "name": "Record Text",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "bkogR",
+                              "name": "Record Label",
+                              "fill": "$text",
+                              "content": "Biggest fight",
+                              "fontFamily": "$font-body",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Ki2IH",
+                              "name": "Record Detail",
+                              "fill": "$text-3",
+                              "content": "Wolves vs Lions, round 2",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "d6di8S",
+                          "name": "Record Value",
+                          "fill": "$gold",
+                          "content": "65 kills",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "h6B6Zh",
+                      "name": "Record Longest fight",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "bzsbo",
+                          "name": "Record Text",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "t4YaHG",
+                              "name": "Record Label",
+                              "fill": "$text",
+                              "content": "Longest fight",
+                              "fontFamily": "$font-body",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Rz5f2",
+                              "name": "Record Detail",
+                              "fill": "$text-3",
+                              "content": "Ravens vs Bears, round 3",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "d16zW",
+                          "name": "Record Value",
+                          "fill": "$gold",
+                          "content": "1 h 21 min",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qYJCd",
+                      "name": "Record Richest single kill",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "stroke": "$line",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "RW4Nq",
+                          "name": "Record Text",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "iJWsA",
+                              "name": "Record Label",
+                              "fill": "$text",
+                              "content": "Richest single kill",
+                              "fontFamily": "$font-body",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "ElZWm",
+                              "name": "Record Detail",
+                              "fill": "$text-3",
+                              "content": "Velmora on Corvin, round 1",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "FakcA",
+                          "name": "Record Value",
+                          "fill": "$gold",
+                          "content": "1.2m fame",
+                          "fontFamily": "$font-display",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
